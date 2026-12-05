@@ -60,7 +60,7 @@ export function gradeMath(input, answer) {
   return { ok: true };
 }
 
-export const norm = (s) => String(s == null ? '' : s).normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff\u00ad\u034f\u180e]/g, '').replace(/[\p{Cf}\p{Mn}\p{Co}\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/gu, '').toLowerCase().replace(/[’‘`´]/g, "'").replace(/：/g, ':')
+export const norm = (s) => String(s == null ? '' : s).normalize('NFKC').replace(/[\u200b-\u200f\u202a-\u202e\u2060-\u2064\ufeff\u00ad\u034f\u180e\u3164\uffa0\u115f\u1160\u2800\ufffc\u061c]/g, '').replace(/[\p{Cf}\p{Mn}\p{Co}\u0000-\u0008\u000b\u000c\u000e-\u001f\u007f]/gu, '').toLowerCase().replace(/[’‘`´]/g, "'").replace(/：/g, ':')
   .replace(/[.,!?;。，！？\s]+$/g, '').replace(/\s+/g, ' ').trim();
 
 const hasWord = (text, w) => new RegExp('(^|[^a-z0-9])' + w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + '($|[^a-z0-9])').test(text);
@@ -70,7 +70,9 @@ export function gradeQuestion(q, a) {
     case 'choice': case 'tf': return { ok: a === q.answer };
     case 'fill': {
       const arr = Array.isArray(a) ? a : [a];
-      const ok = q.answers.every((alts, i) => alts.some(x => norm(x) === norm(arr[i])));
+      // 填空比对时连中间的空格/换行也忽略：输入法常在字间夹空格，“修 车”和“修车”应当算同一个答案
+      const sq = (s) => norm(s).replace(/\s+/g, '');
+      const ok = q.answers.every((alts, i) => alts.some(x => sq(x) === sq(arr[i])));
       return { ok };
     }
     case 'short': {
