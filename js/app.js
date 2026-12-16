@@ -39,9 +39,9 @@ function showUpdate() {
 // 计时按“真实经过的时间”算：孩子看题、听听力的时候手是不动屏幕的，
 // 以前要求每秒都有操作才累加，结果学满 15 分钟也弹不出来（孩子反馈过）。
 // 所以只要页面是亮的、人在用，就一直计；切后台 / 息屏由 visibilityState 停表。
-// 唯一例外：页面亮着却半小时完全没碰过，多半是手机放一边了，这时才重新计时。
+// 唯一例外：页面亮着却一小时完全没碰过，多半是手机放一边了，这时才重新计时。
 const BRK = { active: 0, last: Date.now(), shown: false, snoozed: false, limit: 15 * 60, sec: 0 };
-const IDLE_AWAY = 30 * 60 * 1000;   // 30 分钟完全无操作：当作已经离开，重新计时（听 10 分钟听力不会再被打断）
+const IDLE_AWAY = 60 * 60 * 1000;   // 60 分钟完全无操作：当作已经离开，重新计时（要比“学满多久休息”和听力时长都长，否则长时间听音频时计时会被清零，休息提醒弹不出来）
 ['pointerdown', 'keydown', 'touchstart', 'scroll'].forEach(ev => window.addEventListener(ev, () => { BRK.last = Date.now(); }, { passive: true, capture: true }));
 function showBreak(restMin, learnMin) {
   if (document.getElementById('brkm')) return;
