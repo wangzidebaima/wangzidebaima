@@ -924,11 +924,28 @@ const speakRow = (q) => h('div', { class: 'speakrow' },
   q.ipaQ ? h('span', { class: 'ipa' }, '/' + q.ipaQ + '/') : null,
   q.bold ? h('span', { class: 'bmark' }, '★ 重点词，要会拼写') : null);
 
-function ctxDetails(meta) {
+// 错题重做时，阅读 / 听力 / 古诗文题要把原文带上，不然孩子没有原文，根本没法答。
+// auto=true：阅读题和古诗文题默认展开；古诗文类（kind 为 cn）要先看那一套题有没有原文，没有就不显示。
+function ctxDetails(meta, auto) {
   const body = h('div', { class: 'ctxbody' }); let loaded = false;
-  return h('details', { class: 'ctx', ontoggle: async (e) => {
-    if (e.target.open && !loaded) { loaded = true; try { const set = await loadSet(meta.setId); body.append(set.kind === 'listening' ? listenNode(set, true) : passageNode(set)); } catch (err) { body.textContent = '原文加载失败'; } }
-  } }, h('summary', {}, meta.kind === 'listening' ? '🎧 听力和原文' : '📖 看原文'), body);
+  const load = async () => {
+    if (loaded) return true; loaded = true;
+    try {
+      const set = await loadSet(meta.setId);
+      if (set.kind === 'listening') body.append(listenNode(set, true));
+      else if (set.passage || set.dialogue) body.append(passageNode(set));
+      else return false;
+      return true;
+    } catch (err) { body.textContent = '原文加载失败'; return true; }
+  };
+  const label = meta.kind === 'listening' ? '🎧 听力和原文' : meta.kind === 'cn' ? '📖 看原文（诗文）' : '📖 看原文';
+  const d = h('details', { class: 'ctx', ontoggle: (e) => { if (e.target.open) load(); } }, h('summary', {}, label), body);
+  if (auto && meta.kind !== 'listening') {
+    if (meta.kind === 'cn') d.hidden = true;
+    d.open = true;
+    load().then(ok => { if (!ok) d.remove(); else d.hidden = false; });
+  }
+  return d;
 }
 
 function renderQ(q, no, ans, update, restore) {
@@ -1039,7 +1056,7 @@ function renderQ(q, no, ans, update, restore) {
     if (has) { const k = saved === 'ok' ? 0 : saved === 'no' ? 1 : -1; if (k >= 0) bs[k].classList.add('on'); }
     box.append(h('p', { class: 'note' }, '这题自己评，不算星星、也不进错题本'));
   }
-  if (q._meta && (q._meta.kind === 'reading' || q._meta.kind === 'listening') && q._meta.setId) box.append(ctxDetails(q._meta));
+  if (q._meta && (q._meta.kind === 'reading' || q._meta.kind === 'listening' || q._meta.kind === 'cn') && q._meta.setId) box.append(ctxDetails(q._meta, true));
   // 低年级（config 里 readAloud:true）：孩子识字少，每题加「听题」，手机把题目和选项读出来
   const me = user();
   if (me && me.readAloud && ['choice', 'tf', 'fill', 'math'].includes(q.type)) {
@@ -1274,8 +1291,21 @@ export const reportText = (q) => {
   if (q.why) t += '\n现在的解析：' + String(q.why).replace(/\n/g, ' ');
   return t + '\n我觉得有问题的地方：';
 };
+// 阅读题 / 古诗文题的原文：问家长时一起复制，不然家长看不懂孩子在问什么
+const ctxText = (set) => {
+  if (!set || set.kind === 'listening') return '';
+  const P = set.passage || (set.dialogue || []).map(l => l.s + ': ' + l.t);
+  return P && P.length ? '\n【原文】\n' + P.join('\n') : '';
+};
+async function askCtx(q) {
+  try {
+    const sid = setOfQ(q.id), sm = setMeta(sid);
+    if (!sm || (sm.meta.kind !== 'reading' && sm.meta.kind !== 'cn')) return '';
+    return ctxText(X.sets[sid] || await loadSet(sid));
+  } catch (e) { return ''; }
+}
 export async function askForHelp(u, q, custom) {
-  const text = custom || askText(u, q);
+  const text = custom || (askText(u, q) + await askCtx(q));
   let ok = false;
   try { await navigator.clipboard.writeText(text); ok = true; } catch (e) { /* 下面兜底 */ }
   if (!ok) {
@@ -1848,6 +1878,17 @@ export function packsPage() {
       return h('a', { class: 'row', href: '#/pack/' + o.subject.id }, h('div', {}, h('b', {}, o.subject.icon + ' ' + o.subject.title), h('small', {}, `${Object.keys(o.sets).length} 课 · ${n} 道错题`)), h('span', {}, '›'));
     }))], { back: '#/errors' }));
 }
+// 打印用：这一套题是阅读题 / 古诗文题，就把原文印在题目前面；听力题印一句怎么做的提示。
+// 以前复习包和错题复习卷只印题目，孩子拿到纸上没有原文，阅读题根本没法答。
+async function printCtx(setId) {
+  try {
+    const set = await loadSet(setId);
+    if (set.kind === 'listening') return h('p', { class: 'ptip' }, '听力题：请家长朗读原文两遍（或播放 App 里的音频），孩子先看题再听。');
+    if (set.passage || set.dialogue) return h('div', { class: 'pctx' }, h('p', { class: 'ptip' }, '📖 先读短文，再做下面的题'), passageNode(set));
+  } catch (e) { /* 原文取不到就只印题目 */ }
+  return null;
+}
+const joinIntro = (a, b) => (a && b) ? h('div', {}, a, b) : (a || b || null);
 export async function packView(subjectId, withAns) {
   const u = user(), o = wrongBySubject(u)[subjectId];
   if (!o) { toast('这个科目没有错题'); location.hash = '#/packs'; return; }
@@ -1856,8 +1897,8 @@ export async function packView(subjectId, withAns) {
   for (const id of ids) {
     if (left <= 0) break;
     const qs = o.sets[id].qs.slice(0, left).map(e => ({ ...e.q })); left -= qs.length;
-    const card = await cardBlock(id);
-    sections.push({ title: o.sets[id].meta.title, questions: qs, intro: card });
+    const card = await cardBlock(id), ctx = await printCtx(id);
+    sections.push({ title: o.sets[id].meta.title, questions: qs, intro: joinIntro(ctx, card) });
   }
   const total = sections.reduce((a, s) => a + s.questions.length, 0);
   const set = { title: `${u.display}的复习包 · ${o.subject.title}`, subtitle: `${S.today()} · ${sections.length} 课 · ${total} 道错题（先看每课的要点，再做题）`, sections };
@@ -1869,7 +1910,7 @@ export async function packView(subjectId, withAns) {
 }
 
 // 每周错题复习卷：取最近 7 天做错的题（没有的话取错题本里最近的 30 题），排成一张可打印的卷子
-export function weekReview(withAns) {
+export async function weekReview(withAns) {
   const u = user(), list = Object.values(S.P(u.id).wrong).filter(e => e.q);
   const dt = new Date(); dt.setDate(dt.getDate() - 7); const pad = (n) => String(n).padStart(2, '0');
   const lim = `${dt.getFullYear()}-${pad(dt.getMonth() + 1)}-${pad(dt.getDate())}`;
@@ -1877,12 +1918,17 @@ export function weekReview(withAns) {
   if (!recent) pick = list.slice().sort((a, b) => (a.d < b.d ? 1 : -1));
   pick = pick.sort((a, b) => (a.meta.title < b.meta.title ? -1 : a.meta.title > b.meta.title ? 1 : 0)).slice(0, 30);
   if (!pick.length) { toast('错题本是空的，暂时不用出复习卷'); location.hash = '#/errors'; return; }
-  const secs = {}; pick.forEach(e => { (secs[e.meta.title] = secs[e.meta.title] || []).push({ ...e.q }); });
-  const set = { title: `${u.display}的错题复习卷`, subtitle: `${S.today()} · 共 ${pick.length} 题` + (recent ? '（本周做错的题）' : '（错题本里最近的题）'),
-    sections: Object.entries(secs).map(([title, questions]) => ({ title, questions })) };
+  // 按「哪一套题」分组（随机练习的题没有题集，仍按标题合并）；阅读题的原文跟着题集一起印
+  const secs = {};
+  pick.forEach(e => { const sid = setOfQ(e.q.id), key = setMeta(sid) ? sid : 'T:' + e.meta.title; (secs[key] = secs[key] || { title: e.meta.title, sid: setMeta(sid) ? sid : null, questions: [] }).questions.push({ ...e.q }); });
+  const sections = [];
+  for (const o of Object.values(secs)) sections.push({ title: o.title, questions: o.questions, intro: o.sid ? await printCtx(o.sid) : null });
+  const set = { title: `${u.display}的错题复习卷`, subtitle: `${S.today()} · 共 ${pick.length} 题` + (recent ? '（本周做错的题）' : '（错题本里最近的题）'), sections };
   // 错题卷同样打乱，原因同 printView；种子跟题目 id 挂钩：题变了顺序跟着变，题不变顺序稳定
   const seed = 'weekrev:' + pick.map(e => (e.q && e.q.id) || '').join('|');
-  return renderPrint(shuffleOpts(set, seededRand(seed)), withAns, '#/errors', '#/weekrev' + (withAns ? '' : '/a'));
+  const shuf = shuffleOpts(set, seededRand(seed));
+  shuf.sections.forEach((sec, i) => { sec.intro = sections[i].intro; });
+  return renderPrint(shuf, withAns, '#/errors', '#/weekrev' + (withAns ? '' : '/a'));
 }
 
 export async function printView(id, withAns) {

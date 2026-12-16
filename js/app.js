@@ -125,7 +125,7 @@ async function render() {
       case 'errors': return V.errors();
       case 'me': return V.records();
       case 'check': return await V.checkPage();
-      case 'weekrev': return V.weekReview(a === 'a');
+      case 'weekrev': return await V.weekReview(a === 'a');
       case 'tell': return await V.tellPage();
       case 'packs': return V.packsPage();
       case 'pack': return await V.packView(a, b === 'a');
