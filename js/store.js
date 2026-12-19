@@ -134,6 +134,18 @@ export function addWrong(uid, q, meta) {
   p.wrong[q.id] = { q, meta, n: old ? old.n + 1 : 1, d: t, ok: 0, okDay: null, next: shiftDay(-3), last: t };
   save(uid);
 }
+// 「蒙的」：孩子自己标了这题是蒙的，哪怕蒙对了也放进错题本，过 2 天再考一次。
+// 已经答对 1 次（今天），之后任意更晚的一天再不蒙地答对 1 次就毕业；标「蒙的」不扣星星，免得孩子不敢说实话。
+export function addGuess(uid, q, meta) {
+  const p = P(uid), old = p.wrong[q.id], t = today();
+  p.wrongHad = true;
+  if (old) { old.ok = 1; old.okDay = t; old.next = shiftDay(-2); old.last = t; old.guess = t; }
+  else p.wrong[q.id] = { q, meta, n: 0, d: t, ok: 1, okDay: t, next: shiftDay(-2), last: t, guess: t };
+  save(uid);
+}
+// 今日混合复习：记下哪些题集最近混进去过，一周内不重复抽
+export const mixSeen = (uid) => P(uid).mixSeen || {};
+export function markMixSeen(uid, ids) { const p = P(uid); p.mixSeen = p.mixSeen || {}; const t = today(); ids.forEach(i => { p.mixSeen[i] = t; }); save(uid); }
 // 答对一道错题。返回 true 表示已毕业（从错题本删掉）；false 表示还要再对一次。
 // okDay = 第一次答对那天的日期，一旦记下就不再改；只有「今天比那天晚」才算第二次。
 export function rightWrong(uid, qid) {

@@ -123,6 +123,7 @@ async function render() {
       case 'cards': return V.cardsPage(a);
       case 'card': return await V.cardPage(a);
       case 'errors': return V.errors();
+      case 'dailymix': return await V.dailyMix();
       case 'me': return V.records();
       case 'check': return await V.checkPage();
       case 'weekrev': return await V.weekReview(a === 'a');
