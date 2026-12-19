@@ -467,5 +467,3 @@ html[data-py="off"] .py { display: inline; }
 .reasons { align-items: center; } .reasons small { color: var(--muted); }
 .reasoncard { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 10px 14px; margin: 8px 0; }
 .reasoncard p { margin: 4px 0 0; }
-
-.guessb { display: flex; align-items: center; gap: 8px; margin-top: 12px; font-size: 15px; color: #666; cursor: pointer; } .guessb input { width: 20px; height: 20px; }

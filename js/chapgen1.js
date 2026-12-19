@@ -76,106 +76,11 @@ const E5 = [
     const roll = ['足球', '乒乓球', '水杯（侧放）', '罐头'], flat = ['魔方', '骰子', '牙膏盒', '鞋盒']; const a = pick(roll), bs = shuf(flat).slice(0, 3);
     return MC('m1-e5-roll', '哪一个最容易滚起来？', a, bs, ['有圆圆的面的，容易滚', '方方正正的不容易滚'], { sayText: '哪一个最容易滚起来？' }); } },
 ];
-// ================= 一年级下册（北师大版）：第一单元 20以内数与加法、图形大变身（一）、20以内数与减法、100以内数的认识、100以内数加与减（一）、有趣的平面图形（一） =================
-const say = (s) => s.replace(/\+/g, '加').replace(/−/g, '减').replace(/=\s*\?/g, '等于几').replace(/____/g, '几').replace(/○/g, '圆圈');
-const F1 = [
-  { id: 'cmp', name: '10 加几是十几', gen: () => { const b = ri(1, 9), s = `10 + ${b} = ?`;
-    return Q('m1-f1-cmp', s, 10 + b, [`10 个一和 ${b} 个一合起来，是十${CN[b]}`, `10+${b}=${10 + b}`], { sayText: say(s) }); } },
-  { id: 'comp', name: '十几的组成', gen: () => { const n = ri(11, 19), f = pick([0, 1]);
-    return f ? Q('m1-f1-comp', `${n} 里面有 ____ 个十和 ${n - 10} 个一`, 1, ['十几里面有 1 个十', `${n} = 10 + ${n - 10}`], { sayText: `${n}里面有几个十和${n - 10}个一？` })
-      : Q('m1-f1-comp', `1 个十和 ${n - 10} 个一，合起来是 ____`, n, [`10 + ${n - 10} = ${n}`], { sayText: `一个十和${n - 10}个一，合起来是几？` }); } },
-  { id: 'tens', name: '数的顺序', gen: (L) => { const s = ri(10, 17), f = pick([0, 1, 2]);
-    if (f === 0) return Q('m1-f1-tens', `${s}，____，${s + 2}`, s + 1, ['按顺序往后数', `${s}、${s + 1}、${s + 2}`], { sayText: `${s}，几，${s + 2}` });
-    if (f === 1) return Q('m1-f1-tens', `比 ${s + 2} 小 1 的数是 ____`, s + 1, [`从 ${s + 2} 往前数 1 个`, `是 ${s + 1}`], { sayText: `比${s + 2}小一的数是几？` });
-    return Q('m1-f1-tens', `比 ${s} 大 2 的数是 ____`, s + 2, [`从 ${s} 往后数 2 个`, `${s}、${s + 1}、${s + 2}`], { sayText: `比${s}大二的数是几？` }); } },
-  { id: 'add9', name: '9 加几（凑十法）', gen: (L) => { const b = ri(2, 9), s = `9 + ${b} = ?`;
-    return Q('m1-f1-add9', s, 9 + b, [`把 ${b} 分成 1 和 ${b - 1}`, `9+1=10，10+${b - 1}=${9 + b}`], { sayText: say(s) }); } },
-  { id: 'add', name: '20以内进位加法', gen: (L) => { const a = ri(L === 1 ? 7 : 5, 9), b = ri(10 - a + 1, 9), s = `${a} + ${b} = ?`, t = 10 - a;
-    return Q('m1-f1-add', s, a + b, [`凑十：${a} 要 ${t} 凑成 10，把 ${b} 分成 ${t} 和 ${b - t}`, `${a}+${t}=10，10+${b - t}=${a + b}`], { sayText: say(s) }); } },
-  { id: 'story', name: '加法应用题', gen: () => { const a = ri(6, 9), b = ri(5, 9), n = pick(['小红', '小明', '小丽']), t = pick([['有', '本书', '又买了'], ['有', '个苹果', '又摘了'], ['有', '朵花', '又开了']]);
-    const stem = `${n}${t[0]} ${a} ${t[1]}，${t[2]} ${b} ${t[1].slice(0, 1)}。一共有几${t[1].slice(0, 1)}？`;
-    return Q('m1-f1-story', stem, a + b, ['合起来，用加法', `${a}+${b}=${a + b}`], { sayText: stem }); } },
-];
-const F2 = [
-  { id: 'face', name: '立体图形的面', gen: () => { const o = pick([['正方体', '正方形'], ['长方体', '长方形'], ['圆柱', '圆']]);
-    return MC('m1-f2-face', `${o[0]}的面上，会有哪种平面图形？`, o[1], ['三角形', '五边形', '半圆'], [`摸一摸、描一描：${o[0]}有${o[1]}的面`], { sayText: `${o[0]}的面上，会有哪种平面图形？` }); } },
-  { id: 'make', name: '拼一拼', gen: () => { const a = pick([['2 个一样的三角形', '长方形'], ['2 个一样的长方形', '大一点的长方形'], ['4 个一样的小正方形', '大正方形']]);
-    return MC('m1-f2-make', `用 ${a[0]}可以拼成什么？`, a[1], ['圆', '三角形', '半圆', '星星'], ['动手拼一拼，摆一摆就能看出来'], { sayText: `用${a[0].replace(/\s/g, '')}可以拼成什么？` }); } },
-  { id: 'cnt', name: '数图形', gen: () => { const n = ri(2, 6), ic = pick(['🟦', '🔺', '🟡']), nm = { '🟦': '正方形', '🔺': '三角形', '🟡': '圆' }[ic];
-    return Q('m1-f2-cnt', `图中有几个${nm}？`, n, ['一个一个数，别漏掉'], { img: pic(row(ic, n)), sayText: `图中有几个${nm}？` }); } },
-  { id: 'dec', name: '图案找规律', gen: () => { const [a, b] = shuf(['🔴', '🔵', '🟢', '🟡']).slice(0, 2), seq = [a, b, a, b, a, b], k = ri(4, 5);
-    const ans = seq[k]; const bs = ['🔴', '🔵', '🟢', '🟡'];
-    return MC('m1-f2-dec', `接下来摆什么？`, ans, bs, [`${a}${b} 一组一组重复，接下来是${ans}`], { img: pic(seq.slice(0, k).map((c, i) => `<text x="${14 + i * 34}" y="38" font-size="26">${c}</text>`).join('') + `<text x="${14 + k * 34}" y="38" font-size="26">❓</text>`, 52), sayText: '接下来摆什么？' }); } },
-];
-const F3 = [
-  { id: 'sub9', name: '十几减 9', gen: () => { const a = ri(10, 18), s = `${a} − 9 = ?`;
-    return Q('m1-f3-sub9', s, a - 9, [`想：9 加几得 ${a}？`, `${a}−9=${a - 9}`], { sayText: say(s) }); } },
-  { id: 'sub', name: '20以内退位减法', gen: (L) => { const b = ri(L === 1 ? 7 : 3, 9), a = ri(11, 9 + b), s = `${a} − ${b} = ?`, r = a - 10;
-    return Q('m1-f3-sub', s, a - b, [`破十法：把 ${a} 分成 10 和 ${r}`, `10−${b}=${10 - b}，${10 - b}+${r}=${a - b}`], { sayText: say(s) }); } },
-  { id: 'miss', name: '想加算减', gen: () => { const b = ri(3, 9), a = ri(11, 9 + b), s = `${b} + ____ = ${a}`;
-    return Q('m1-f3-miss', s, a - b, [`${b} 加几得 ${a}？用减法：${a}−${b}`, `${a}−${b}=${a - b}`], { sayText: `${b}加几等于${a}？` }); } },
-  { id: 'cmp', name: '算一算比一比', gen: () => { const a = ri(11, 18), b = ri(2, 9), c = ri(11, 18), d = ri(2, 9); const x = a - b, y = c - d, r = x > y ? '>' : x < y ? '<' : '=';
-    return MC('m1-f3-cmp', `${a} − ${b} ○ ${c} − ${d}`, r, ['>', '<', '='], [`先算：${a}−${b}=${x}，${c}−${d}=${y}`, `${x} ${r} ${y}`], { sayText: `${a}减${b}，和${c}减${d}，比大小` }); } },
-  { id: 'story', name: '减法应用题', gen: () => { const a = ri(12, 18), b = ri(3, 9), n = pick(['小明', '小红', '小丽']), t = pick([['有', '个气球', '飞走了'], ['有', '块糖', '吃了'], ['有', '支笔', '借走了']]);
-    const stem = `${n}${t[0]} ${a} ${t[1]}，${t[2]} ${b} ${t[1].slice(0, 1)}。还剩几${t[1].slice(0, 1)}？`;
-    return Q('m1-f3-story', stem, a - b, ['去掉一部分，用减法', `${a}−${b}=${a - b}`], { sayText: stem }); } },
-  { id: 'chain', name: '加减混合', gen: () => { const a = ri(6, 9), b = ri(5, 9), c = ri(2, 9), s = `${a} + ${b} − ${c} = ?`;
-    return Q('m1-f3-chain', s, a + b - c, [`从左往右算：${a}+${b}=${a + b}`, `${a + b}−${c}=${a + b - c}`], { sayText: `${a}加${b}减${c}等于几？` }); } },
-];
-const F4 = [
-  { id: 'read', name: '数和读写', gen: () => { const n = ri(21, 99), t = Math.floor(n / 10), o = n % 10;
-    return Q('m1-f4-read', `${t} 个十和 ${o} 个一，合起来是 ____`, n, [`${t} 个十是 ${t * 10}`, `${t * 10}+${o}=${n}`], { sayText: `${t}个十和${o}个一，合起来是几？` }); } },
-  { id: 'place', name: '几十几', gen: () => { const n = ri(21, 99), t = Math.floor(n / 10), o = n % 10, f = pick([0, 1]);
-    return Q('m1-f4-place', f ? `${n} 的个位上是 ____` : `${n} 的十位上是 ____`, f ? o : t, [f ? '个位在右边' : '十位在左边', `${n} 的${f ? '个' : '十'}位是 ${f ? o : t}`], { sayText: f ? `${n}的个位上是几？` : `${n}的十位上是几？` }); } },
-  { id: 'cmp', name: '比大小', gen: () => { let a = ri(10, 99), b = ri(10, 99); if (Math.random() < 0.3) b = Math.floor(a / 10) * 10 + ri(0, 9); const r = a > b ? '>' : a < b ? '<' : '=';
-    return MC('m1-f4-cmp', `${a} ○ ${b}，圆圈里填什么？`, r, ['>', '<', '='], ['先比十位，十位大的数大', '十位一样，再比个位', `${a} ${r} ${b}`], { sayText: `${a}和${b}比，圆圈里填大于、小于还是等于？` }); } },
-  { id: 'next', name: '数一数', gen: () => { const f = pick([0, 1, 2]), s = ri(2, 9) * 10 + ri(1, 5);
-    if (f === 0) return Q('m1-f4-next', `${s}，${s + 1}，____，${s + 3}`, s + 2, ['一个一个往后数'], { sayText: `${s}，${s + 1}，几，${s + 3}` });
-    if (f === 1) { const t = ri(1, 8) * 10; return Q('m1-f4-next', `${t}，${t + 10}，${t + 20}，____`, t + 30, ['一十一十地数，十位加 1'], { sayText: `${t}，${t + 10}，${t + 20}，几？` }); }
-    return Q('m1-f4-next', `比 ${s} 大 1 的数是 ____`, s + 1, [`${s} 后面一个数是 ${s + 1}`], { sayText: `比${s}大一的数是几？` }); } },
-  { id: 'mon', name: '认识人民币', gen: () => { const f = pick([0, 1, 2]);
-    if (f === 0) return Q('m1-f4-mon', '1 元 = ____ 角', 10, ['1 元可以换 10 张 1 角'], { sayText: '一元等于几角？' });
-    if (f === 1) { const n = ri(2, 9); return Q('m1-f4-mon', `${n} 张 1 元，一共是 ____ 元`, n, [`每张 1 元，${n} 张就是 ${n} 元`], { sayText: `${n}张一元，一共是几元？` }); }
-    const n = ri(2, 9); return Q('m1-f4-mon', `${n} 个 1 角，一共是 ____ 角`, n, [`每个 1 角，${n} 个就是 ${n} 角`], { sayText: `${n}个一角，一共是几角？` }); } },
-];
-const F5 = [
-  { id: 'ten', name: '整十数加减', gen: () => { const a = ri(1, 8) * 10, b = ri(1, 9 - a / 10 + 1) * 10, add = Math.random() < 0.5; const s = add ? `${a} + ${b} = ?` : `${a + b} − ${b} = ?`; const ans = add ? a + b : a;
-    return Q('m1-f5-ten', s, ans, [add ? `${a / 10} 个十加 ${b / 10} 个十，是 ${(a + b) / 10} 个十` : `${(a + b) / 10} 个十减 ${b / 10} 个十，是 ${a / 10} 个十`, `答案是 ${ans}`], { sayText: say(s) }); } },
-  { id: 'one', name: '两位数加一位数', gen: (L) => { const o = ri(0, 4), t = ri(2, 8) * 10, a = t + o, b = ri(1, 9 - o), s = `${a} + ${b} = ?`;
-    return Q('m1-f5-one', s, a + b, [`个位加个位：${o}+${b}=${o + b}`, `${t}+${o + b}=${a + b}`], { sayText: say(s) }); } },
-  { id: 'tenadd', name: '两位数加整十数', gen: () => { const t = ri(1, 6) * 10, o = ri(1, 9), c = ri(1, 3) * 10, a = t + o, s = `${a} + ${c} = ?`;
-    return Q('m1-f5-tenadd', s, a + c, ['个位不变，十位相加', `${t / 10}+${c / 10}=${(t + c) / 10}，个位还是 ${o}`, `${a}+${c}=${a + c}`], { sayText: say(s) }); } },
-  { id: 'sub', name: '两位数减一位数、整十数', gen: () => { const f = pick([0, 1]);
-    if (f) { const a = ri(3, 9) * 10 + ri(1, 9), c = ri(1, 2) * 10, s = `${a} − ${c} = ?`; return Q('m1-f5-sub', s, a - c, ['个位不变，十位相减', `${a}−${c}=${a - c}`], { sayText: say(s) }); }
-    const o = ri(3, 9), t = ri(2, 8) * 10, b = ri(1, o), a = t + o, s = `${a} − ${b} = ?`; return Q('m1-f5-sub', s, a - b, [`个位减个位：${o}−${b}=${o - b}`, `${t}+${o - b}=${a - b}`], { sayText: say(s) }); } },
-  { id: 'story', name: '100以内应用题', gen: () => { const t = pick([['班里有', '名男生', '名女生', '共有多少名同学？', 1], ['树上有', '只小鸟', '只飞走了', '还剩多少只？', 0]]);
-    const a = ri(20, 50) + ri(1, 5), b = ri(2, 9), add = t[4], stem = add ? `${t[0]} ${a} ${t[1]}，${b} ${t[2]}。${t[3]}` : `${t[0]} ${a + b} ${t[1]}，${b} ${t[2]}。${t[3]}`;
-    return Q('m1-f5-story', stem, add ? a + b : a, [add ? '求合起来，用加法' : '去掉一部分，用减法', add ? `${a}+${b}=${a + b}` : `${a + b}−${b}=${a}`], { sayText: stem }); } },
-  { id: 'fillnum', name: '填数游戏', gen: () => { const a = ri(11, 60), b = ri(2, 9), c = a + b;
-    return Q('m1-f5-fillnum', `□ + ${b} = ${c}，□ 是几？`, a, [`求加数，用减法：${c}−${b}=${a}`], { sayText: `方框加${b}等于${c}，方框是几？` }); } },
-];
-const F6 = [
-  { id: 'know', name: '认识平面图形', gen: () => { const o = pick([['有 3 条边、3 个角', '三角形'], ['有 4 条边，4 条边一样长，4 个角都是直角', '正方形'], ['有 4 条边，两条长两条短，4 个角都是直角', '长方形'], ['圆圆的，没有角', '圆'], ['有 4 条边，对边平行且相等，但角不是直角', '平行四边形']]);
-    return MC('m1-f6-know', `${o[0]}的图形是？`, o[1], ['三角形', '正方形', '长方形', '圆', '平行四边形'], [`记住特点：${o[0]}，是${o[1]}`], { sayText: `${o[0]}的图形是什么？` }); } },
-  { id: 'real', name: '生活中的图形', gen: () => { const o = pick([['红领巾', '三角形'], ['黑板面', '长方形'], ['硬币的面', '圆'], ['魔方的一个面', '正方形'], ['课本封面', '长方形'], ['时钟的钟面', '圆']]);
-    return MC('m1-f6-real', `${o[0]}是什么形状？`, o[1], ['三角形', '长方形', '圆', '正方形'], [`${o[0]}是${o[1]}`], { sayText: `${o[0]}是什么形状？` }); } },
-  { id: 'side', name: '数边数角', gen: () => { const o = pick([['三角形', 3], ['正方形', 4], ['长方形', 4], ['平行四边形', 4]]), w = pick(['条边', '个角']);
-    return Q('m1-f6-side', `${o[0]}有几${w}？`, o[1], [`数一数：${o[0]}有 ${o[1]} ${w}`], { sayText: `${o[0]}有几${w.slice(1) === '边' ? '条边' : '个角'}？` }); } },
-  { id: 'comb', name: '数图形', gen: () => { const n = ri(2, 8), ic = pick([['🟦', '正方形'], ['🔺', '三角形'], ['🟡', '圆']]);
-    return Q('m1-f6-comb', `图中有几个${ic[1]}？`, n, ['一个一个数，别漏掉'], { img: pic(row(ic[0], n)), sayText: `图中有几个${ic[1]}？` }); } },
-];
-
 export const CH1 = [
   { id: 'e1', name: '生活中的数', types: E1 },
   { id: 'e2', name: '5以内数加与减', types: E2 },
   { id: 'e3', name: '整理与分类', types: E3 },
   { id: 'e4', name: '10以内数加与减', types: E4 },
   { id: 'e5', name: '有趣的立体图形', types: E5 },
-  { id: 'f1', name: '下册·20以内数与加法', types: F1 },
-  { id: 'f2', name: '下册·图形大变身（一）', types: F2 },
-  { id: 'f3', name: '下册·20以内数与减法', types: F3 },
-  { id: 'f4', name: '下册·100以内数的认识', types: F4 },
-  { id: 'f5', name: '下册·100以内数加与减（一）', types: F5 },
-  { id: 'f6', name: '下册·有趣的平面图形（一）', types: F6 },
 ];
 export const CHAP1_TYPES = chapTypes(CH1, 'm1-');

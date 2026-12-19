@@ -40,7 +40,7 @@ export function annotate(s) {
   return py;
 }
 
-const nopyHere = (el) => /#\/set\/(g1c-[XQ]|g2c-py)/.test(location.hash) && el.closest && el.closest('article.q');
+const nopyHere = (el) => /#\/set\/(g1c-X|g2c-py)/.test(location.hash) && el.closest && el.closest('article.q');
 function wrapNode(t) {
   const s = t.nodeValue; if (!CJK.test(s)) return;
   const par = t.parentElement; if (!par || par.closest(SKIP) || nopyHere(par)) return;

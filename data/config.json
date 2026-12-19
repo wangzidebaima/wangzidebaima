@@ -1,5 +1,5 @@
 {
-  "version": "kp-v149",
+  "version": "kp-v148",
   "audioBase": "",
   "appName": "书山小路",
   "rewards": [
@@ -34,11 +34,9 @@
       "theme": "blue",
       "subjects": [
         "g7reading",
-        "g7grammar",
         "g7listening",
         "g7speaking",
         "g7chinese",
-        "g7moxie",
         "g7bio",
         "g7hist",
         "g7poli",
@@ -133,7 +131,6 @@
         "g4speaking",
         "g4listening",
         "g4chinese",
-        "pbeiyong",
         "g4sci"
       ],
       "random": [
@@ -222,8 +219,7 @@
       ],
       "theme": "leaf",
       "subjects": [
-        "g2chinese",
-        "pbeiyong"
+        "g2chinese"
       ],
       "random": [
         "math2",
@@ -287,8 +283,7 @@
       ],
       "theme": "rose",
       "subjects": [
-        "g1chinese",
-        "pbeiyong"
+        "g1chinese"
       ],
       "random": [
         "math1",
@@ -340,7 +335,6 @@
         "g3listening",
         "g3speaking",
         "g3chinese",
-        "pbeiyong",
         "g3sci"
       ],
       "random": [
@@ -441,7 +435,6 @@
         "g5listening",
         "g5speaking",
         "g5chinese",
-        "pbeiyong",
         "g5sci"
       ],
       "random": [
@@ -542,7 +535,6 @@
         "g6listening",
         "g6speaking",
         "g6chinese",
-        "pbeiyong",
         "g6sci"
       ],
       "random": [
@@ -640,11 +632,9 @@
       "theme": "blue",
       "subjects": [
         "g8reading",
-        "g8grammar",
         "g8listening",
         "g8speaking",
         "g8chinese",
-        "g8moxie",
         "g8hist",
         "g8poli",
         "g8phy",

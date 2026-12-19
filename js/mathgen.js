@@ -375,15 +375,8 @@ const G1 = {
   ten: () => { const a = ri(1, 9); return q1('ten', `${a}+□=10`, 10 - a, `${a} 和 ${10 - a} 合起来是 10。`, `${a}加几等于十？`); },
   mix: (L) => { if (L < 3) { const a = ri(1, 4), b = ri(1, 4), c = ri(1, 4); const t = a + b + c; return q1('mix', `${a}+${b}+${c}`, t, `从左往右：${a}+${b}=${a + b}，${a + b}+${c}=${t}。`, `${a}加${b}加${c}等于几？`); }
     const a = ri(6, 10), b = ri(1, 3), c = ri(1, Math.min(3, a - b)); return q1('mix', `${a}−${b}−${c}`, a - b - c, `从左往右：${a}−${b}=${a - b}，${a - b}−${c}=${a - b - c}。`, `${a}减${b}减${c}等于几？`); },
-  // —— 下册：20以内进位加、退位减，100以内整十数与一位数加减 ——
-  add20: (L) => { const a = ri(L === 1 ? 7 : 5, 9), b = ri(10 - a + 1, 9), t = 10 - a; return q1('add20', `${a}+${b}`, a + b, `凑十：${a}+${t}=10，把 ${b} 分成 ${t} 和 ${b - t}，10+${b - t}=${a + b}。`, `${a}加${b}等于几？`); },
-  sub20: (L) => { const b = ri(L === 1 ? 7 : 3, 9), a = ri(11, 9 + b); return q1('sub20', `${a}−${b}`, a - b, `破十：${a}=10+${a - 10}，10−${b}=${10 - b}，${10 - b}+${a - 10}=${a - b}。`, `${a}减${b}等于几？`); },
-  add100: (L) => { if (L === 1 || Math.random() < 0.4) { const a = ri(1, 8) * 10, b = ri(1, 9 - a / 10 + 1) * 10; return q1('add100', `${a}+${b}`, a + b, `${a / 10} 个十加 ${b / 10} 个十是 ${(a + b) / 10} 个十。`, `${a}加${b}等于几？`); }
-    const t = ri(2, 8) * 10, o = ri(0, 4), b = ri(1, 9 - o); return q1('add100', `${t + o}+${b}`, t + o + b, `个位加个位：${o}+${b}=${o + b}，再加上 ${t}，得 ${t + o + b}。`, `${t + o}加${b}等于几？`); },
-  sub100: (L) => { if (L === 1 || Math.random() < 0.4) { const a = ri(3, 10) * 10, b = ri(1, a / 10 - 1) * 10; return q1('sub100', `${a}−${b}`, a - b, `${a / 10} 个十减 ${b / 10} 个十是 ${(a - b) / 10} 个十。`, `${a}减${b}等于几？`); }
-    const t = ri(2, 8) * 10, o = ri(3, 9), b = ri(1, o); return q1('sub100', `${t + o}−${b}`, t + o - b, `个位减个位：${o}−${b}=${o - b}，再加上 ${t}，得 ${t + o - b}。`, `${t + o}减${b}等于几？`); },
 };
-export const T1 = [{ id: 'add5', name: '5以内加法' }, { id: 'sub5', name: '5以内减法' }, { id: 'add10', name: '10以内加法' }, { id: 'sub10', name: '10以内减法' }, { id: 'ten', name: '凑十' }, { id: 'mix', name: '连加连减' }, { id: 'add20', name: '下册·20以内进位加' }, { id: 'sub20', name: '下册·20以内退位减' }, { id: 'add100', name: '下册·100以内加整十数、一位数' }, { id: 'sub100', name: '下册·100以内减整十数、一位数' }];
+export const T1 = [{ id: 'add5', name: '5以内加法' }, { id: 'sub5', name: '5以内减法' }, { id: 'add10', name: '10以内加法' }, { id: 'sub10', name: '10以内减法' }, { id: 'ten', name: '凑十' }, { id: 'mix', name: '连加连减' }];
 
 // ---------- 二年级口算 ----------
 const q2 = (typeId, stem, ans, why) => ({ type: 'math', typeId, stem, answer: String(ans), why: why + `\n答案：${ans}`, pts: 1, id: 'r-' + typeId + '-' + hash(stem), digits: true });
