@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q5-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q5-read-c-A1",
+     "type": "choice",
+     "stem": "“轻”怎么读？",
+     "options": [
+      "dǐng",
+      "tíng",
+      "zhōng",
+      "qīng"
+     ],
+     "answer": "D",
+     "why": "“轻”读 qīng（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A2",
+     "type": "choice",
+     "stem": "“教”怎么读？",
+     "options": [
+      "jì",
+      "jiāo",
+      "jiào",
+      "jié"
+     ],
+     "answer": "B",
+     "why": "“教”读 jiāo（人之初）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A3",
+     "type": "choice",
+     "stem": "“杨”怎么读？",
+     "options": [
+      "děng",
+      "yáng",
+      "dǎng",
+      "yòu"
+     ],
+     "answer": "B",
+     "why": "“杨”读 yáng（古对今）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A4",
+     "type": "choice",
+     "stem": "“泡”怎么读？",
+     "options": [
+      "gào",
+      "páo",
+      "pào",
+      "pāi"
+     ],
+     "answer": "C",
+     "why": "“泡”读 pào（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A5",
+     "type": "choice",
+     "stem": "“身”怎么读？",
+     "options": [
+      "shēn",
+      "shǒu",
+      "sī",
+      "shū"
+     ],
+     "answer": "A",
+     "why": "“身”读 shēn（操场上）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A6",
+     "type": "choice",
+     "stem": "“粮”怎么读？",
+     "options": [
+      "liáng",
+      "máng",
+      "yàng",
+      "dìng"
+     ],
+     "answer": "A",
+     "why": "“粮”读 liáng（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A7",
+     "type": "choice",
+     "stem": "“圆”怎么读？",
+     "options": [
+      "yuán",
+      "yǎn",
+      "lán",
+      "yāo"
+     ],
+     "answer": "A",
+     "why": "“圆”读 yuán（古对今）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A8",
+     "type": "choice",
+     "stem": "“房”怎么读？",
+     "options": [
+      "jiàng",
+      "bìng",
+      "lìng",
+      "fáng"
+     ],
+     "answer": "D",
+     "why": "“房”读 fáng（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A9",
+     "type": "choice",
+     "stem": "“操”怎么读？",
+     "options": [
+      "cì",
+      "chuāng",
+      "chǎo",
+      "cāo"
+     ],
+     "answer": "D",
+     "why": "“操”读 cāo（操场上）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-c-A10",
+     "type": "choice",
+     "stem": "“物”怎么读？",
+     "options": [
+      "wàng",
+      "wán",
+      "wù",
+      "wén"
+     ],
+     "answer": "C",
+     "why": "“物”读 wù（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

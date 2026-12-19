@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K2e",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K2e-A1",
+     "type": "choice",
+     "stem": "看拼音「xiàn」，是哪个字？",
+     "options": [
+      "建",
+      "莹",
+      "献",
+      "顺"
+     ],
+     "answer": "C",
+     "why": "xiàn 就是“献”（雷锋叔叔，你在哪里）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A2",
+     "type": "choice",
+     "stem": "看拼音「wù」，是哪个字？",
+     "options": [
+      "务",
+      "顺",
+      "芳",
+      "荆"
+     ],
+     "answer": "A",
+     "why": "wù 就是“务”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A3",
+     "type": "choice",
+     "stem": "看拼音「yíng」，是哪个字？",
+     "options": [
+      "确",
+      "营",
+      "糖",
+      "顺"
+     ],
+     "answer": "B",
+     "why": "yíng 就是“营”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A4",
+     "type": "choice",
+     "stem": "看拼音「zhè」，是哪个字？",
+     "options": [
+      "荆",
+      "饲",
+      "蔗",
+      "递"
+     ],
+     "answer": "C",
+     "why": "zhè 就是“蔗”（千人糕）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A5",
+     "type": "choice",
+     "stem": "看拼音「bàn」，是哪个字？",
+     "options": [
+      "瓣",
+      "递",
+      "显",
+      "判"
+     ],
+     "answer": "A",
+     "why": "bàn 就是“瓣”（雷锋叔叔，你在哪里）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A6",
+     "type": "choice",
+     "stem": "看拼音「yǎng」，是哪个字？",
+     "options": [
+      "养",
+      "莹",
+      "娇",
+      "魔"
+     ],
+     "answer": "A",
+     "why": "yǎng 就是“养”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A7",
+     "type": "choice",
+     "stem": "看拼音「jīng」，是哪个字？",
+     "options": [
+      "营",
+      "芬",
+      "亚",
+      "荆"
+     ],
+     "answer": "D",
+     "why": "jīng 就是“荆”（雷锋叔叔，你在哪里）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A8",
+     "type": "choice",
+     "stem": "看拼音「gāo」，是哪个字？",
+     "options": [
+      "弱",
+      "顺",
+      "糕",
+      "紧"
+     ],
+     "answer": "C",
+     "why": "gāo 就是“糕”（千人糕）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A9",
+     "type": "choice",
+     "stem": "看拼音「fēn」，是哪个字？",
+     "options": [
+      "窝",
+      "显",
+      "魔",
+      "芬"
+     ],
+     "answer": "D",
+     "why": "fēn 就是“芬”（我不是最弱小的）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2e-A10",
+     "type": "choice",
+     "stem": "看拼音「fěn」，是哪个字？",
+     "options": [
+      "粉",
+      "尝",
+      "拥",
+      "递"
+     ],
+     "answer": "A",
+     "why": "fěn 就是“粉”（千人糕）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

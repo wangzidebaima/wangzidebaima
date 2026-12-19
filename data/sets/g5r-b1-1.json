@@ -1,0 +1,151 @@
+{
+ "id": "g5r-b1-1",
+ "kind": "reading",
+ "title": "A Busy Monday",
+ "subtitle": "考点：日程 / 时间 / 一般现在时",
+ "unit": "E5B1",
+ "passage": [
+  "Monday is the busiest day for Kevin. He gets up at six thirty and has breakfast at seven. He walks to school with his friend Danny, and it takes them fifteen minutes.",
+  "At school, he has four classes in the morning: Chinese, maths, English and music. After lunch, he has a short rest. In the afternoon, he has art and PE. After school, he goes to the swimming club until five. He gets home at half past five and does his homework before dinner."
+ ],
+ "vocab": "busy 忙的 · walk 走路 · rest 休息 · swimming club 游泳社团 · homework 作业",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-b1-1-A1",
+     "type": "choice",
+     "stem": "What time does Kevin get up on Monday?",
+     "options": [
+      "At six thirty.",
+      "At seven.",
+      "At six.",
+      "At seven thirty."
+     ],
+     "answer": "A",
+     "why": "six thirty.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-1-A2",
+     "type": "choice",
+     "stem": "How long does it take Kevin to walk to school?",
+     "options": [
+      "Fifteen minutes.",
+      "Five minutes.",
+      "Fifty minutes.",
+      "One hour."
+     ],
+     "answer": "A",
+     "why": "fifteen minutes.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-1-A3",
+     "type": "choice",
+     "stem": "Which class does Kevin have in the afternoon?",
+     "options": [
+      "Art and PE.",
+      "Maths and music.",
+      "English and Chinese.",
+      "Science and music."
+     ],
+     "answer": "A",
+     "why": "art and PE.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-1-A4",
+     "type": "choice",
+     "stem": "What does Kevin do after school?",
+     "options": [
+      "He goes to the swimming club.",
+      "He plays football at home.",
+      "He goes to a piano class.",
+      "He watches TV in the park."
+     ],
+     "answer": "A",
+     "why": "swimming club until five.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-b1-1-B1",
+     "type": "tf",
+     "stem": "Kevin walks to school alone.",
+     "answer": "F",
+     "why": "with his friend Danny.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-1-B2",
+     "type": "tf",
+     "stem": "Kevin has four classes in the morning.",
+     "answer": "T",
+     "why": "four classes in the morning.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-1-B3",
+     "type": "tf",
+     "stem": "He does his homework after dinner.",
+     "answer": "F",
+     "why": "before dinner.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g5r-b1-1-C1",
+     "type": "fill",
+     "stem": "Monday is the ____ day for Kevin.",
+     "answers": [
+      [
+       "busiest"
+      ]
+     ],
+     "why": "busiest day.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-1-C2",
+     "type": "fill",
+     "stem": "He has a short ____ after lunch.",
+     "answers": [
+      [
+       "rest"
+      ]
+     ],
+     "why": "a short rest.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-1-C3",
+     "type": "fill",
+     "stem": "He gets home at half past ____.",
+     "answers": [
+      [
+       "five"
+      ]
+     ],
+     "why": "half past five.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

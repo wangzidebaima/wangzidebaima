@@ -1,0 +1,194 @@
+{
+ "id": "g7r-a3",
+ "kind": "reading",
+ "title": "A Colourful Lunch Box",
+ "subtitle": "考点：说明文 / 主旨大意 / 词义猜测",
+ "unit": "RA",
+ "passage": [
+  "What do you put in your lunch box? Many students take rice, meat and some fried food. But is it healthy?",
+  "Doctors say a good lunch box needs four parts. First, rice, bread or noodles give us energy. Second, meat, eggs or beans help us grow. Third, vegetables and fruit give us vitamins. They help us stay strong. Finally, we need water, not too many sweet drinks.",
+  "Lin Mei is a student in Grade 7. Her lunch box was often full of fried chicken and French fries, and she felt sleepy in the afternoon. Then her mother changed her lunch box. Now it has brown rice, an egg, some green beans and an apple. After a month, Lin Mei says, “I feel more energetic in class, and I don’t want to sleep!”",
+  "Remember: a colourful lunch box is a healthy lunch box. Try to put at least three different colours in yours!"
+ ],
+ "vocab": "energy 能量 · vitamin 维生素 · fried 油炸的 · sleepy 困倦的 · energetic 精力充沛的 · colourful 色彩丰富的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-a3-A1",
+     "type": "choice",
+     "stem": "What is the passage mainly about?",
+     "options": [
+      "How to make a healthy lunch box.",
+      "Why students like fried food.",
+      "How Lin Mei makes new friends.",
+      "What doctors eat for lunch."
+     ],
+     "answer": "A",
+     "why": "全文先讲好午餐盒的四部分，再以 Lin Mei 为例，最后给建议，主旨是如何准备健康的午餐盒。",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a3-A2",
+     "type": "choice",
+     "stem": "Which food gives us energy?",
+     "options": [
+      "Meat, eggs or beans.",
+      "Rice, bread or noodles.",
+      "Vegetables and fruit.",
+      "Sweet drinks."
+     ],
+     "answer": "B",
+     "why": "原文：rice, bread or noodles give us energy.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a3-A3",
+     "type": "choice",
+     "stem": "Why did Lin Mei feel sleepy in the afternoon?",
+     "options": [
+      "She got up too early every day.",
+      "Her lunch was often full of fried food.",
+      "She drank too much water.",
+      "She ate too many vegetables."
+     ],
+     "answer": "B",
+     "why": "原文：Her lunch box was often full of fried chicken and French fries, and she felt sleepy in the afternoon.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a3-A4",
+     "type": "choice",
+     "stem": "The word “energetic” in Paragraph 3 means “______”.",
+     "options": [
+      "very hungry",
+      "quiet and shy",
+      "full of energy",
+      "ready to sleep"
+     ],
+     "answer": "C",
+     "why": "和上文 sleepy 对比：I feel more energetic... I don’t want to sleep，说明是精力充沛。",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a3-A5",
+     "type": "choice",
+     "stem": "What does the writer advise us to do?",
+     "options": [
+      "Take only fruit to school.",
+      "Drink sweet drinks at lunch.",
+      "Eat the same food every day.",
+      "Put at least three different colours in the lunch box."
+     ],
+     "answer": "D",
+     "why": "最后一段：Try to put at least three different colours in yours!",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-a3-B1",
+     "type": "tf",
+     "stem": "Vegetables and fruit give us vitamins.",
+     "answer": "T",
+     "why": "原文：vegetables and fruit give us vitamins.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a3-B2",
+     "type": "tf",
+     "stem": "Lin Mei’s new lunch box has fried chicken in it.",
+     "answer": "F",
+     "why": "新的饭盒里是 brown rice, an egg, green beans and an apple。",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a3-B3",
+     "type": "tf",
+     "stem": "Sweet drinks are the best choice for lunch.",
+     "answer": "F",
+     "why": "原文：we need water, not too many sweet drinks.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "energy",
+    "vegetables",
+    "sleepy",
+    "colours",
+    "eggs"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g7r-a3-C1",
+     "type": "fill",
+     "stem": "Rice and bread give us ____.",
+     "answers": [
+      [
+       "energy"
+      ]
+     ],
+     "why": "原文：give us energy.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a3-C2",
+     "type": "fill",
+     "stem": "Beans, eggs and meat help us grow, and ____ and fruit help us stay strong.",
+     "answers": [
+      [
+       "vegetables"
+      ]
+     ],
+     "why": "原文：vegetables and fruit give us vitamins. They help us stay strong.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a3-C3",
+     "type": "fill",
+     "stem": "Try to put three different ____ in your lunch box.",
+     "answers": [
+      [
+       "colours",
+       "colors"
+      ]
+     ],
+     "why": "原文：at least three different colours。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g7r-a3-D1",
+     "type": "self",
+     "stem": "What do you usually put in your lunch box (or eat for lunch)? Is it healthy? （用英语写 1~2 句）",
+     "ref": "I usually eat rice, meat and some vegetables for lunch. I think it is healthy.",
+     "points": [
+      "说出吃什么",
+      "说出自己的判断，句子基本通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

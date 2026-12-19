@@ -1,0 +1,157 @@
+{
+ "id": "g3c-V7-read-a",
+ "kind": "cn",
+ "title": "看字选拼音（一）",
+ "subtitle": "生字认读，选出正确的拼音",
+ "unit": "V7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3c-V7-read-a-A1",
+     "type": "choice",
+     "stem": "“揉”怎么读？",
+     "options": [
+      "rǒng",
+      "róu",
+      "rǎn",
+      "yóu"
+     ],
+     "answer": "B",
+     "why": "“揉”读 róu（火烧云）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A2",
+     "type": "choice",
+     "stem": "“剑”怎么读？",
+     "options": [
+      "hàn",
+      "jiè",
+      "fàn",
+      "jiàn"
+     ],
+     "answer": "D",
+     "why": "“剑”读 jiàn（我们奇妙的世界）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A3",
+     "type": "choice",
+     "stem": "“盈”怎么读？",
+     "options": [
+      "yāng",
+      "shèng",
+      "cháng",
+      "yíng"
+     ],
+     "answer": "D",
+     "why": "“盈”读 yíng（火烧云）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A4",
+     "type": "choice",
+     "stem": "“略”怎么读？",
+     "options": [
+      "luó",
+      "lún",
+      "lāo",
+      "lüè"
+     ],
+     "answer": "D",
+     "why": "“略”读 lüè（我们奇妙的世界）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A5",
+     "type": "choice",
+     "stem": "“汹”怎么读？",
+     "options": [
+      "xiàn",
+      "jiàng",
+      "xián",
+      "xiōng"
+     ],
+     "answer": "D",
+     "why": "“汹”读 xiōng（暴风雨来临之前）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A6",
+     "type": "choice",
+     "stem": "“延”怎么读？",
+     "options": [
+      "yà",
+      "yāo",
+      "yuān",
+      "yán"
+     ],
+     "answer": "D",
+     "why": "“延”读 yán（暴风雨来临之前）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A7",
+     "type": "choice",
+     "stem": "“报”怎么读？",
+     "options": [
+      "bào",
+      "bó",
+      "biàn",
+      "bān"
+     ],
+     "answer": "A",
+     "why": "“报”读 bào（暴风雨来临之前）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A8",
+     "type": "choice",
+     "stem": "“镇”怎么读？",
+     "options": [
+      "zòng",
+      "zhèn",
+      "zé",
+      "bèn"
+     ],
+     "answer": "B",
+     "why": "“镇”读 zhèn（火烧云）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A9",
+     "type": "choice",
+     "stem": "“偏”怎么读？",
+     "options": [
+      "tān",
+      "pèi",
+      "yuān",
+      "piān"
+     ],
+     "answer": "D",
+     "why": "“偏”读 piān（火烧云）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V7-read-a-A10",
+     "type": "choice",
+     "stem": "“猪”怎么读？",
+     "options": [
+      "zòng",
+      "zhèn",
+      "zhí",
+      "zhū"
+     ],
+     "answer": "D",
+     "why": "“猪”读 zhū（火烧云）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

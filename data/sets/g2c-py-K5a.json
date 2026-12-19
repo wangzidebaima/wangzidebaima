@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K5a",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K5a-A1",
+     "type": "choice",
+     "stem": "“则”怎么读？",
+     "options": [
+      "zé",
+      "zhí",
+      "zhēn",
+      "zhěn"
+     ],
+     "answer": "A",
+     "why": "“则”读 zé（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A2",
+     "type": "choice",
+     "stem": "“诲”怎么读？",
+     "options": [
+      "guì",
+      "huàn",
+      "huī",
+      "huì"
+     ],
+     "answer": "D",
+     "why": "“诲”读 huì（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A3",
+     "type": "choice",
+     "stem": "“修”怎么读？",
+     "options": [
+      "xiǎo",
+      "xiū",
+      "xuàn",
+      "xū"
+     ],
+     "answer": "B",
+     "why": "“修”读 xiū（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A4",
+     "type": "choice",
+     "stem": "“截”怎么读？",
+     "options": [
+      "jié",
+      "jiǎ",
+      "jù",
+      "jīng"
+     ],
+     "answer": "A",
+     "why": "“截”读 jié（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A5",
+     "type": "choice",
+     "stem": "“刚”怎么读？",
+     "options": [
+      "sāng",
+      "tǒng",
+      "gāng",
+      "guǒ"
+     ],
+     "answer": "C",
+     "why": "“刚”读 gāng（小马过河）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A6",
+     "type": "choice",
+     "stem": "“叼”怎么读？",
+     "options": [
+      "duàn",
+      "dǒng",
+      "gāo",
+      "diāo"
+     ],
+     "answer": "D",
+     "why": "“叼”读 diāo（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A7",
+     "type": "choice",
+     "stem": "“嘻”怎么读？",
+     "options": [
+      "xié",
+      "xiàn",
+      "xiāo",
+      "xī"
+     ],
+     "answer": "D",
+     "why": "“嘻”读 xī（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A8",
+     "type": "choice",
+     "stem": "“实”怎么读？",
+     "options": [
+      "sǔn",
+      "shì",
+      "shí",
+      "suí"
+     ],
+     "answer": "C",
+     "why": "“实”读 shí（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A9",
+     "type": "choice",
+     "stem": "“窄”怎么读？",
+     "options": [
+      "zhī",
+      "zhǎi",
+      "zhí",
+      "zhōng"
+     ],
+     "answer": "B",
+     "why": "“窄”读 zhǎi（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5a-A10",
+     "type": "choice",
+     "stem": "“窟”怎么读？",
+     "options": [
+      "kuǎ",
+      "kè",
+      "kū",
+      "kǎo"
+     ],
+     "answer": "C",
+     "why": "“窟”读 kū（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

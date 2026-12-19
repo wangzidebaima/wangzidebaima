@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q3-pin-a",
+ "kind": "cn",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q3",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q3-pin-a-A1",
+     "type": "choice",
+     "stem": "看拼音「gū」，是哪个字？",
+     "options": [
+      "孤",
+      "独",
+      "跟",
+      "叫"
+     ],
+     "answer": "A",
+     "why": "gū 就是“孤”（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A2",
+     "type": "choice",
+     "stem": "看拼音「jū」，是哪个字？",
+     "options": [
+      "居",
+      "孤",
+      "跟",
+      "寸"
+     ],
+     "answer": "A",
+     "why": "jū 就是“居”（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A3",
+     "type": "choice",
+     "stem": "看拼音「lín」，是哪个字？",
+     "options": [
+      "旦",
+      "很",
+      "邻",
+      "快"
+     ],
+     "answer": "C",
+     "why": "lín 就是“邻”（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A4",
+     "type": "choice",
+     "stem": "看拼音「rán」，是哪个字？",
+     "options": [
+      "跟",
+      "当",
+      "玩",
+      "然"
+     ],
+     "answer": "D",
+     "why": "rán 就是“然”（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A5",
+     "type": "choice",
+     "stem": "看拼音「shéng」，是哪个字？",
+     "options": [
+      "很",
+      "绳",
+      "听",
+      "邻"
+     ],
+     "answer": "B",
+     "why": "shéng 就是“绳”（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A6",
+     "type": "choice",
+     "stem": "看拼音「zhāo」，是哪个字？",
+     "options": [
+      "玩",
+      "招",
+      "跳",
+      "轮"
+     ],
+     "answer": "B",
+     "why": "zhāo 就是“招”（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A7",
+     "type": "choice",
+     "stem": "看拼音「yè」，是哪个字？",
+     "options": [
+      "页",
+      "寸",
+      "急",
+      "每"
+     ],
+     "answer": "A",
+     "why": "yè 就是“页”（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A8",
+     "type": "choice",
+     "stem": "看拼音「pái」，是哪个字？",
+     "options": [
+      "快",
+      "全",
+      "羽",
+      "排"
+     ],
+     "answer": "D",
+     "why": "pái 就是“排”（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A9",
+     "type": "choice",
+     "stem": "看拼音「hěn」，是哪个字？",
+     "options": [
+      "绳",
+      "很",
+      "快",
+      "哭"
+     ],
+     "answer": "B",
+     "why": "hěn 就是“很”（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-pin-a-A10",
+     "type": "choice",
+     "stem": "看拼音「hǎn」，是哪个字？",
+     "options": [
+      "跟",
+      "喊",
+      "丁",
+      "忽"
+     ],
+     "answer": "B",
+     "why": "hǎn 就是“喊”（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

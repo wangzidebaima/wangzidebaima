@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b3-3",
+ "kind": "reading",
+ "title": "Chinese Table Manners",
+ "subtitle": "考点：餐桌礼仪 / 对比 / 文化差异",
+ "unit": "E8B3",
+ "passage": [
+  "In China, meals are usually shared. Dishes are put in the middle of the table, and everyone takes food with chopsticks. Younger people often wait for the elders to start eating first.",
+  "There are also some rules. You should not stick chopsticks straight into your rice, because this looks like the incense offered to the dead. It is also not polite to point at others with chopsticks.",
+  "In the West, each person usually has his or her own plate. People use knives and forks, and they often cut their food into small pieces. Table manners are different in different countries, so we should respect each other’s customs."
+ ],
+ "vocab": "manner 礼仪 · chopsticks 筷子 · elder 长辈 · incense 香 · polite 礼貌的 · custom 习俗",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b3-3-A1",
+     "type": "choice",
+     "stem": "How are meals usually served in China?",
+     "options": [
+      "The dishes are shared.",
+      "Each person has a plate.",
+      "Everyone eats alone.",
+      "The food is cold."
+     ],
+     "answer": "A",
+     "why": "meals are usually shared.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-3-A2",
+     "type": "choice",
+     "stem": "Who often starts eating first?",
+     "options": [
+      "The elders.",
+      "The youngest child.",
+      "The guests only.",
+      "The cook."
+     ],
+     "answer": "A",
+     "why": "wait for the elders to start eating first.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-3-A3",
+     "type": "choice",
+     "stem": "Why not stick chopsticks into rice?",
+     "options": [
+      "It looks like incense for the dead.",
+      "It breaks the rice in the bowl.",
+      "It is hard for most people.",
+      "It makes a lot of noise."
+     ],
+     "answer": "A",
+     "why": "looks like the incense offered to the dead.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-3-A4",
+     "type": "choice",
+     "stem": "What tools do Western people use?",
+     "options": [
+      "Knives and forks.",
+      "Spoons only.",
+      "Chopsticks.",
+      "Their own hands."
+     ],
+     "answer": "A",
+     "why": "knives and forks.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b3-3-B1",
+     "type": "tf",
+     "stem": "Pointing at others with chopsticks is polite.",
+     "answer": "F",
+     "why": "not polite.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-3-B2",
+     "type": "tf",
+     "stem": "Western people usually have their own plates.",
+     "answer": "T",
+     "why": "each person ... own plate.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-3-B3",
+     "type": "tf",
+     "stem": "We should respect other countries’ customs.",
+     "answer": "T",
+     "why": "respect each other’s customs.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b3-3-C1",
+     "type": "fill",
+     "stem": "Dishes are put in the ____ of the table.",
+     "answers": [
+      [
+       "middle"
+      ]
+     ],
+     "why": "in the middle.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-3-C2",
+     "type": "fill",
+     "stem": "People use chopsticks to take ____.",
+     "answers": [
+      [
+       "food"
+      ]
+     ],
+     "why": "take food.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-3-C3",
+     "type": "fill",
+     "stem": "Table manners are ____ in different countries.",
+     "answers": [
+      [
+       "different"
+      ]
+     ],
+     "why": "different.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

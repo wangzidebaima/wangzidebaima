@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b7-3",
+ "kind": "reading",
+ "title": "Our School Music Band",
+ "subtitle": "考点：社团活动 / 事件顺序 / 感受",
+ "unit": "E8B7",
+ "passage": [
+  "Our school music band was started three years ago by Mr. Green, our music teacher. At first, there were only five members and we had just two old guitars. Nobody came to our first show except our parents.",
+  "However, we did not give up. We practised after class every Tuesday and Thursday. We also learned to play songs that our schoolmates like. Slowly, more and more students began to come and listen.",
+  "This May, we played in the school’s art festival in front of six hundred people. When we finished, everyone stood up and clapped. I will never forget the happy moment. Music brings us together."
+ ],
+ "vocab": "band 乐队 · guitar 吉他 · schoolmate 同学 · clap 鼓掌 · moment 时刻",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b7-3-A1",
+     "type": "choice",
+     "stem": "Who started the school band?",
+     "options": [
+      "Mr. Green.",
+      "Mr. Brown.",
+      "A student.",
+      "The headmaster."
+     ],
+     "answer": "A",
+     "why": "started ... by Mr. Green.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-3-A2",
+     "type": "choice",
+     "stem": "How many members were there at first?",
+     "options": [
+      "Five.",
+      "Fifteen.",
+      "Fifty.",
+      "Ten."
+     ],
+     "answer": "A",
+     "why": "only five members.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-3-A3",
+     "type": "choice",
+     "stem": "When did the band practise?",
+     "options": [
+      "On Tuesdays and Thursdays.",
+      "On Sundays only.",
+      "Every morning daily.",
+      "On Fridays and Mondays."
+     ],
+     "answer": "A",
+     "why": "every Tuesday and Thursday.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-3-A4",
+     "type": "choice",
+     "stem": "What happened at the art festival?",
+     "options": [
+      "Everyone stood up and clapped.",
+      "Nobody came to listen.",
+      "The band lost its guitars.",
+      "The show was cancelled."
+     ],
+     "answer": "A",
+     "why": "everyone stood up and clapped.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b7-3-B1",
+     "type": "tf",
+     "stem": "The band had many instruments at first.",
+     "answer": "F",
+     "why": "just two old guitars.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-3-B2",
+     "type": "tf",
+     "stem": "Six hundred people watched the show.",
+     "answer": "T",
+     "why": "six hundred people.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-3-B3",
+     "type": "tf",
+     "stem": "The writer thinks music brings people together.",
+     "answer": "T",
+     "why": "Music brings us together.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b7-3-C1",
+     "type": "fill",
+     "stem": "The band has been running for ____ years.",
+     "answers": [
+      [
+       "three"
+      ]
+     ],
+     "why": "three years ago.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-3-C2",
+     "type": "fill",
+     "stem": "Only the members’ ____ came to the first show.",
+     "answers": [
+      [
+       "parents"
+      ]
+     ],
+     "why": "except our parents.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-3-C3",
+     "type": "fill",
+     "stem": "The art festival was held in ____.",
+     "answers": [
+      [
+       "May"
+      ]
+     ],
+     "why": "This May.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

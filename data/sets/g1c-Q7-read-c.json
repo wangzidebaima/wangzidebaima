@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q7-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q7-read-c-A1",
+     "type": "choice",
+     "stem": "“澡”怎么读？",
+     "options": [
+      "zǒu",
+      "zhāng",
+      "bǎo",
+      "zǎo"
+     ],
+     "answer": "D",
+     "why": "“澡”读 zǎo（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A2",
+     "type": "choice",
+     "stem": "“迟”怎么读？",
+     "options": [
+      "chí",
+      "cì",
+      "chéng",
+      "chū"
+     ],
+     "answer": "A",
+     "why": "“迟”读 chí（一分钟）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A3",
+     "type": "choice",
+     "stem": "“猴”怎么读？",
+     "options": [
+      "hóu",
+      "huān",
+      "hū",
+      "hái"
+     ],
+     "answer": "A",
+     "why": "“猴”读 hóu（小猴子下山）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A4",
+     "type": "choice",
+     "stem": "“块”怎么读？",
+     "options": [
+      "ké",
+      "kǎ",
+      "kuài",
+      "zài"
+     ],
+     "answer": "C",
+     "why": "“块”读 kuài（小猴子下山）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A5",
+     "type": "choice",
+     "stem": "“已”怎么读？",
+     "options": [
+      "yǐ",
+      "yán",
+      "yào",
+      "yè"
+     ],
+     "answer": "A",
+     "why": "“已”读 yǐ（一分钟）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A6",
+     "type": "choice",
+     "stem": "“洗”怎么读？",
+     "options": [
+      "xǐ",
+      "xiē",
+      "xiān",
+      "xiá"
+     ],
+     "answer": "A",
+     "why": "“洗”读 xǐ（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A7",
+     "type": "choice",
+     "stem": "“定”怎么读？",
+     "options": [
+      "qīng",
+      "dàn",
+      "dìng",
+      "jiàng"
+     ],
+     "answer": "C",
+     "why": "“定”读 dìng（一分钟）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A8",
+     "type": "choice",
+     "stem": "“仔”怎么读？",
+     "options": [
+      "zǐ",
+      "zhuī",
+      "zěn",
+      "zhǎn"
+     ],
+     "answer": "A",
+     "why": "“仔”读 zǐ（文具的家）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A9",
+     "type": "choice",
+     "stem": "“查”怎么读？",
+     "options": [
+      "chá",
+      "chǎo",
+      "cè",
+      "cāo"
+     ],
+     "answer": "A",
+     "why": "“查”读 chá（文具的家）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-read-c-A10",
+     "type": "choice",
+     "stem": "“遍”怎么读？",
+     "options": [
+      "bǎng",
+      "xiàn",
+      "biān",
+      "biàn"
+     ],
+     "answer": "D",
+     "why": "“遍”读 biàn（动物王国开大会）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

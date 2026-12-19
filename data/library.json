@@ -429,6 +429,302 @@
      "kind": "reading",
      "count": 10,
      "unit": "U7"
+    },
+    {
+     "id": "g7r-a1",
+     "file": "sets/g7r-a1.json",
+     "title": "Max Finds a Wallet",
+     "subtitle": "考点：一般现在时 / 细节理解 / 人物品质",
+     "kind": "reading",
+     "unit": "RA",
+     "count": 12
+    },
+    {
+     "id": "g7r-a2",
+     "file": "sets/g7r-a2.json",
+     "title": "The Club Fair",
+     "subtitle": "考点：告示类阅读 / 时间与地点 / 推理判断",
+     "kind": "reading",
+     "unit": "RA",
+     "count": 12
+    },
+    {
+     "id": "g7r-a3",
+     "file": "sets/g7r-a3.json",
+     "title": "A Colourful Lunch Box",
+     "subtitle": "考点：说明文 / 主旨大意 / 词义猜测",
+     "kind": "reading",
+     "unit": "RA",
+     "count": 12
+    },
+    {
+     "id": "g7r-a4",
+     "file": "sets/g7r-a4.json",
+     "title": "Mr Li, the Bus Driver",
+     "subtitle": "考点：人物描写 / 推断含义 / 描写品质",
+     "kind": "reading",
+     "unit": "RA",
+     "count": 12
+    },
+    {
+     "id": "g7r-a5",
+     "file": "sets/g7r-a5.json",
+     "title": "Why Do Cats Sleep So Much?",
+     "subtitle": "考点：科普说明文 / 原因理解 / 词义猜测",
+     "kind": "reading",
+     "unit": "RA",
+     "count": 12
+    },
+    {
+     "id": "g7r-b1-1",
+     "file": "sets/g7r-b1-1.json",
+     "title": "My Best Friend, Kate",
+     "subtitle": "考点：人物描写 / 细节理解 / 兴趣",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB1"
+    },
+    {
+     "id": "g7r-b1-2",
+     "file": "sets/g7r-b1-2.json",
+     "title": "A Letter to My Grandparents",
+     "subtitle": "考点：书信 / 近况 / 邀请",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB1"
+    },
+    {
+     "id": "g7r-b1-3",
+     "file": "sets/g7r-b1-3.json",
+     "title": "Family Rules",
+     "subtitle": "考点：家规 / can’t / 说明",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB1"
+    },
+    {
+     "id": "g7r-b2-1",
+     "file": "sets/g7r-b2-1.json",
+     "title": "A Day in Jim’s Life",
+     "subtitle": "考点：日常作息 / 时间 / 顺序",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB2"
+    },
+    {
+     "id": "g7r-b2-2",
+     "file": "sets/g7r-b2-2.json",
+     "title": "Shopping for a Birthday Gift",
+     "subtitle": "考点：购物 / 价格 / 选择",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB2"
+    },
+    {
+     "id": "g7r-b2-3",
+     "file": "sets/g7r-b2-3.json",
+     "title": "Weekend Plans",
+     "subtitle": "考点：计划 / 天气 / be going to",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB2"
+    },
+    {
+     "id": "g7r-b3-1",
+     "file": "sets/g7r-b3-1.json",
+     "title": "Pandas at Home",
+     "subtitle": "考点：动物介绍 / 习性 / 数字",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB3"
+    },
+    {
+     "id": "g7r-b3-2",
+     "file": "sets/g7r-b3-2.json",
+     "title": "Four Seasons in My Hometown",
+     "subtitle": "考点：季节与活动 / 对比 / 描写",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB3"
+    },
+    {
+     "id": "g7r-b3-3",
+     "file": "sets/g7r-b3-3.json",
+     "title": "A Lost Puppy",
+     "subtitle": "考点：事件叙述 / 顺序 / 品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB3"
+    },
+    {
+     "id": "g7r-b4-1",
+     "file": "sets/g7r-b4-1.json",
+     "title": "My First Day at Middle School",
+     "subtitle": "考点：校园生活 / 感受 / 描写",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB4"
+    },
+    {
+     "id": "g7r-b4-2",
+     "file": "sets/g7r-b4-2.json",
+     "title": "The School Sports Day",
+     "subtitle": "考点：运动会 / 项目 / 结果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB4"
+    },
+    {
+     "id": "g7r-b4-3",
+     "file": "sets/g7r-b4-3.json",
+     "title": "Our Class Garden",
+     "subtitle": "考点：班级活动 / 分工 / 过程",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB4"
+    },
+    {
+     "id": "g7r-b5-1",
+     "file": "sets/g7r-b5-1.json",
+     "title": "What Do You Have for Lunch?",
+     "subtitle": "考点：饮食习惯 / 对比 / 细节",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB5"
+    },
+    {
+     "id": "g7r-b5-2",
+     "file": "sets/g7r-b5-2.json",
+     "title": "Healthy Habits",
+     "subtitle": "考点：健康习惯 / 建议 / 因果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB5"
+    },
+    {
+     "id": "g7r-b5-3",
+     "file": "sets/g7r-b5-3.json",
+     "title": "Making a Fruit Salad",
+     "subtitle": "考点：步骤 / 顺序 / 食材",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB5"
+    },
+    {
+     "id": "g7r-b6-1",
+     "file": "sets/g7r-b6-1.json",
+     "title": "Learning to Play the Guitar",
+     "subtitle": "考点：学习乐器 / 过程 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB6"
+    },
+    {
+     "id": "g7r-b6-2",
+     "file": "sets/g7r-b6-2.json",
+     "title": "The Cooking Club",
+     "subtitle": "考点：社团活动 / 技能 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB6"
+    },
+    {
+     "id": "g7r-b6-3",
+     "file": "sets/g7r-b6-3.json",
+     "title": "My Hobby: Collecting Stamps",
+     "subtitle": "考点：爱好 / 原因 / 介绍",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB6"
+    },
+    {
+     "id": "g7r-b7-1",
+     "file": "sets/g7r-b7-1.json",
+     "title": "A Trip to Beijing",
+     "subtitle": "考点：旅游 / 景点 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB7"
+    },
+    {
+     "id": "g7r-b7-2",
+     "file": "sets/g7r-b7-2.json",
+     "title": "Asking the Way",
+     "subtitle": "考点：问路 / 方位 / 对话",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB7"
+    },
+    {
+     "id": "g7r-b7-3",
+     "file": "sets/g7r-b7-3.json",
+     "title": "A Visit to the Zoo",
+     "subtitle": "考点：动物园 / 描写 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB7"
+    },
+    {
+     "id": "g7r-b8-1",
+     "file": "sets/g7r-b8-1.json",
+     "title": "A Kind Bus Driver",
+     "subtitle": "考点：善举 / 事件 / 品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB8"
+    },
+    {
+     "id": "g7r-b8-2",
+     "file": "sets/g7r-b8-2.json",
+     "title": "Growing Up",
+     "subtitle": "考点：成长变化 / 对比 / 感悟",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB8"
+    },
+    {
+     "id": "g7r-b8-3",
+     "file": "sets/g7r-b8-3.json",
+     "title": "My Little Brother",
+     "subtitle": "考点：兄弟关系 / 情感 / 事件",
+     "kind": "reading",
+     "count": 10,
+     "unit": "RB8"
+    }
+   ]
+  },
+  {
+   "id": "g7grammar",
+   "title": "英语语法专项",
+   "icon": "🔤",
+   "desc": "be 动词、一般现在时、there be 等",
+   "sets": [
+    {
+     "id": "g7gram-1",
+     "file": "sets/g7gram-1.json",
+     "title": "语法专项一：be 动词与代词",
+     "subtitle": "考点：am / is / are · 人称代词 · 物主代词 · this / these",
+     "kind": "cn",
+     "unit": "GR",
+     "count": 12
+    },
+    {
+     "id": "g7gram-2",
+     "file": "sets/g7gram-2.json",
+     "title": "语法专项二：一般现在时",
+     "subtitle": "考点：第三人称单数 · do / does · don’t / doesn’t",
+     "kind": "cn",
+     "unit": "GR",
+     "count": 12
+    },
+    {
+     "id": "g7gram-3",
+     "file": "sets/g7gram-3.json",
+     "title": "语法专项三：名词复数、there be 与介词",
+     "subtitle": "考点：可数/不可数 · there is / there are · 常见介词",
+     "kind": "cn",
+     "unit": "GR",
+     "count": 12
     }
    ]
   },
@@ -1021,6 +1317,474 @@
      "kind": "reading",
      "count": 9,
      "unit": "U6"
+    },
+    {
+     "id": "g4r-a1",
+     "file": "sets/g4r-a1.json",
+     "title": "Mike’s Weekend",
+     "subtitle": "考点：周末活动 / 一般现在时 / 时间",
+     "kind": "reading",
+     "unit": "E4RA",
+     "count": 11
+    },
+    {
+     "id": "g4r-a2",
+     "file": "sets/g4r-a2.json",
+     "title": "The Four Seasons",
+     "subtitle": "考点：四季特点 / 天气 / 活动",
+     "kind": "reading",
+     "unit": "E4RA",
+     "count": 11
+    },
+    {
+     "id": "g4r-a3",
+     "file": "sets/g4r-a3.json",
+     "title": "Helping at Home",
+     "subtitle": "考点：家务 / 频率 / 一般现在时第三人称",
+     "kind": "reading",
+     "unit": "E4RA",
+     "count": 11
+    },
+    {
+     "id": "g4r-a4",
+     "file": "sets/g4r-a4.json",
+     "title": "A Trip to the Zoo",
+     "subtitle": "考点：动物 / 特征 / 喜好 / 描述",
+     "kind": "reading",
+     "unit": "E4RA",
+     "count": 11
+    },
+    {
+     "id": "g4r-b1-1",
+     "file": "sets/g4r-b1-1.json",
+     "title": "My Bedroom",
+     "subtitle": "考点：房间物品 / there be / 位置",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B1"
+    },
+    {
+     "id": "g4r-b1-2",
+     "file": "sets/g4r-b1-2.json",
+     "title": "Helping at Home",
+     "subtitle": "考点：家务 / 频率 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B1"
+    },
+    {
+     "id": "g4r-b1-3",
+     "file": "sets/g4r-b1-3.json",
+     "title": "A Picnic with Grandma",
+     "subtitle": "考点：郊游 / 食物 / 时间顺序",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B1"
+    },
+    {
+     "id": "g4r-b2-1",
+     "file": "sets/g4r-b2-1.json",
+     "title": "My New Classmate",
+     "subtitle": "考点：自我介绍 / 描述 / 兴趣",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B2"
+    },
+    {
+     "id": "g4r-b2-2",
+     "file": "sets/g4r-b2-2.json",
+     "title": "The School Library",
+     "subtitle": "考点：规则 / 活动 / 数字",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B2"
+    },
+    {
+     "id": "g4r-b2-3",
+     "file": "sets/g4r-b2-3.json",
+     "title": "Sports Day",
+     "subtitle": "考点：运动项目 / 结果 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B2"
+    },
+    {
+     "id": "g4r-b3-1",
+     "file": "sets/g4r-b3-1.json",
+     "title": "Rainy Day Fun",
+     "subtitle": "考点：天气 / 室内活动 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B3"
+    },
+    {
+     "id": "g4r-b3-2",
+     "file": "sets/g4r-b3-2.json",
+     "title": "The Smart Parrot",
+     "subtitle": "考点：动物 / 能力 / 描述",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B3"
+    },
+    {
+     "id": "g4r-b3-3",
+     "file": "sets/g4r-b3-3.json",
+     "title": "Four Seasons",
+     "subtitle": "考点：季节 / 活动 / 对比",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B3"
+    },
+    {
+     "id": "g4r-b4-1",
+     "file": "sets/g4r-b4-1.json",
+     "title": "Making Breakfast",
+     "subtitle": "考点：做饭步骤 / 食物 / 顺序",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B4"
+    },
+    {
+     "id": "g4r-b4-2",
+     "file": "sets/g4r-b4-2.json",
+     "title": "At the Fruit Shop",
+     "subtitle": "考点：购物 / 价格 / 对话",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B4"
+    },
+    {
+     "id": "g4r-b4-3",
+     "file": "sets/g4r-b4-3.json",
+     "title": "My Birthday Party",
+     "subtitle": "考点：生日 / 活动 / 礼物",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B4"
+    },
+    {
+     "id": "g4r-b5-1",
+     "file": "sets/g4r-b5-1.json",
+     "title": "Tom’s Hobby",
+     "subtitle": "考点：爱好 / 一般现在时 / 频率",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B5"
+    },
+    {
+     "id": "g4r-b5-2",
+     "file": "sets/g4r-b5-2.json",
+     "title": "A Football Match",
+     "subtitle": "考点：比赛 / 过去时 / 结果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B5"
+    },
+    {
+     "id": "g4r-b5-3",
+     "file": "sets/g4r-b5-3.json",
+     "title": "Swimming Lessons",
+     "subtitle": "考点：学游泳 / 情感 / 一般过去时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B5"
+    },
+    {
+     "id": "g4r-b6-1",
+     "file": "sets/g4r-b6-1.json",
+     "title": "The Dragon Boat Festival",
+     "subtitle": "考点：端午节 / 习俗 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B6"
+    },
+    {
+     "id": "g4r-b6-2",
+     "file": "sets/g4r-b6-2.json",
+     "title": "Christmas Around the World",
+     "subtitle": "考点：圣诞节 / 习俗 / 对比",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B6"
+    },
+    {
+     "id": "g4r-b6-3",
+     "file": "sets/g4r-b6-3.json",
+     "title": "Spring Festival Plans",
+     "subtitle": "考点：春节 / 将来时 / 计划",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B6"
+    },
+    {
+     "id": "g4r-b7-1",
+     "file": "sets/g4r-b7-1.json",
+     "title": "Spring Is Here",
+     "subtitle": "考点：季节特征 / 描写 / 现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B7"
+    },
+    {
+     "id": "g4r-b7-2",
+     "file": "sets/g4r-b7-2.json",
+     "title": "A Rainy Day",
+     "subtitle": "考点：天气 / 活动 / 因果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B7"
+    },
+    {
+     "id": "g4r-b7-3",
+     "file": "sets/g4r-b7-3.json",
+     "title": "Winter Animals",
+     "subtitle": "考点：动物冬天 / 习性 / 事实",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B7"
+    },
+    {
+     "id": "g4r-b8-1",
+     "file": "sets/g4r-b8-1.json",
+     "title": "Helping Grandma",
+     "subtitle": "考点：帮助他人 / 家务 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B8"
+    },
+    {
+     "id": "g4r-b8-2",
+     "file": "sets/g4r-b8-2.json",
+     "title": "A Lost Dog",
+     "subtitle": "考点：捡到东西 / 过去时 / 乐于助人",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B8"
+    },
+    {
+     "id": "g4r-b8-3",
+     "file": "sets/g4r-b8-3.json",
+     "title": "Share a Book",
+     "subtitle": "考点：分享 / 图书角 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4B8"
+    },
+    {
+     "id": "g4r-u7-1",
+     "file": "sets/g4r-u7-1.json",
+     "title": "Our Class Rules",
+     "subtitle": "考点：班规 / 祈使句 / 否定祈使",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U7"
+    },
+    {
+     "id": "g4r-u7-2",
+     "file": "sets/g4r-u7-2.json",
+     "title": "Who Is on Duty Today?",
+     "subtitle": "考点：值日 / 情态动词 can / 动作",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U7"
+    },
+    {
+     "id": "g4r-u7-3",
+     "file": "sets/g4r-u7-3.json",
+     "title": "Don’t Be Late!",
+     "subtitle": "考点：迟到 / 时间 / 否定祈使",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U7"
+    },
+    {
+     "id": "g4r-u7-4",
+     "file": "sets/g4r-u7-4.json",
+     "title": "A Quiet Library",
+     "subtitle": "考点：图书馆规则 / 祈使句 / 提示语",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U7"
+    },
+    {
+     "id": "g4r-u8-1",
+     "file": "sets/g4r-u8-1.json",
+     "title": "Rules at Home",
+     "subtitle": "考点：家规 / have to / 先后顺序",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U8"
+    },
+    {
+     "id": "g4r-u8-2",
+     "file": "sets/g4r-u8-2.json",
+     "title": "Be Careful, Jack!",
+     "subtitle": "考点：安全 / 否定祈使 / 原因",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U8"
+    },
+    {
+     "id": "g4r-u8-3",
+     "file": "sets/g4r-u8-3.json",
+     "title": "No TV Before Homework",
+     "subtitle": "考点：能不能 / 理由 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U8"
+    },
+    {
+     "id": "g4r-u8-4",
+     "file": "sets/g4r-u8-4.json",
+     "title": "Good Words",
+     "subtitle": "考点：礼貌 / 不说脏话 / 听父母的话",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U8"
+    },
+    {
+     "id": "g4r-u9-1",
+     "file": "sets/g4r-u9-1.json",
+     "title": "What Time Is It?",
+     "subtitle": "考点：时间 / 日常作息 / 介词 at",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U9"
+    },
+    {
+     "id": "g4r-u9-2",
+     "file": "sets/g4r-u9-2.json",
+     "title": "A School Day",
+     "subtitle": "考点：课程表 / 时间顺序 / 午饭",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U9"
+    },
+    {
+     "id": "g4r-u9-3",
+     "file": "sets/g4r-u9-3.json",
+     "title": "Time for Breakfast",
+     "subtitle": "考点：该做什么了 / It’s time for / 家庭",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U9"
+    },
+    {
+     "id": "g4r-u9-4",
+     "file": "sets/g4r-u9-4.json",
+     "title": "Sam Is Late",
+     "subtitle": "考点：时间 / 公交 / 原因 / 一般过去时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U9"
+    },
+    {
+     "id": "g4r-u10-1",
+     "file": "sets/g4r-u10-1.json",
+     "title": "A New Pair of Shoes",
+     "subtitle": "考点：购物 / Can I…? / 颜色尺码",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U10"
+    },
+    {
+     "id": "g4r-u10-2",
+     "file": "sets/g4r-u10-2.json",
+     "title": "Too Many Shorts",
+     "subtitle": "考点：买衣服 / too many / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U10"
+    },
+    {
+     "id": "g4r-u10-3",
+     "file": "sets/g4r-u10-3.json",
+     "title": "Mum’s Pink Dress",
+     "subtitle": "考点：描述衣服 / 价格 / How much",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U10"
+    },
+    {
+     "id": "g4r-u10-4",
+     "file": "sets/g4r-u10-4.json",
+     "title": "At the Fruit Shop",
+     "subtitle": "考点：买水果 / 数量 / 计算",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U10"
+    },
+    {
+     "id": "g4r-u11-1",
+     "file": "sets/g4r-u11-1.json",
+     "title": "Uncle Wang’s Farm",
+     "subtitle": "考点：农场 / 动物 / What animals…",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U11"
+    },
+    {
+     "id": "g4r-u11-2",
+     "file": "sets/g4r-u11-2.json",
+     "title": "What Are These?",
+     "subtitle": "考点：蔬菜 / These are / 单复数",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U11"
+    },
+    {
+     "id": "g4r-u11-3",
+     "file": "sets/g4r-u11-3.json",
+     "title": "Animals on the Farm",
+     "subtitle": "考点：动物特征 / 用途 / 喂养",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U11"
+    },
+    {
+     "id": "g4r-u11-4",
+     "file": "sets/g4r-u11-4.json",
+     "title": "A Day on the Farm",
+     "subtitle": "考点：农场体验 / 一般现在时 / 先后",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U11"
+    },
+    {
+     "id": "g4r-u12-1",
+     "file": "sets/g4r-u12-1.json",
+     "title": "From Rice to Table",
+     "subtitle": "考点：农作物到餐桌 / 顺序 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U12"
+    },
+    {
+     "id": "g4r-u12-2",
+     "file": "sets/g4r-u12-2.json",
+     "title": "Eating with Chopsticks",
+     "subtitle": "考点：餐桌礼仪 / 餐具 / would you like",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U12"
+    },
+    {
+     "id": "g4r-u12-3",
+     "file": "sets/g4r-u12-3.json",
+     "title": "Don’t Waste Food",
+     "subtitle": "考点：节约粮食 / please / 祈使句",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U12"
+    },
+    {
+     "id": "g4r-u12-4",
+     "file": "sets/g4r-u12-4.json",
+     "title": "Making Dumplings",
+     "subtitle": "考点：做饭步骤 / first, then / 食物",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E4U12"
     }
    ]
   },
@@ -1982,6 +2746,132 @@
      "unit": "Z7"
     },
     {
+     "id": "g7c-r21",
+     "file": "sets/g7c-r21.json",
+     "title": "奶奶的藤椅",
+     "subtitle": "进阶·记叙文（借物写人）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g7c-r22",
+     "file": "sets/g7c-r22.json",
+     "title": "最后一圈",
+     "subtitle": "进阶·记叙文（心理描写）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g7c-r23",
+     "file": "sets/g7c-r23.json",
+     "title": "一本旧课本",
+     "subtitle": "进阶·记叙文（以小见大）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g7c-r24",
+     "file": "sets/g7c-r24.json",
+     "title": "会“唱歌”的沙丘",
+     "subtitle": "进阶·说明文（科普）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g7c-r25",
+     "file": "sets/g7c-r25.json",
+     "title": "竹子的“蹲苗”",
+     "subtitle": "进阶·说明文（生活科普）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g7c-r26",
+     "file": "sets/g7c-r26.json",
+     "title": "说“慢”",
+     "subtitle": "进阶·议论文（议论风格）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g7c-r27",
+     "file": "sets/g7c-r27.json",
+     "title": "读书要“得法”",
+     "subtitle": "进阶·议论文（议论文结构）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g7c-r28",
+     "file": "sets/g7c-r28.json",
+     "title": "曾子杀彘",
+     "subtitle": "进阶·文言文（言传身教）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
+    },
+    {
+     "id": "g7c-r29",
+     "file": "sets/g7c-r29.json",
+     "title": "一碗热汤面",
+     "subtitle": "进阶·记叙文（感恩与友情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g7c-r30",
+     "file": "sets/g7c-r30.json",
+     "title": "歪脖子树",
+     "subtitle": "进阶·记叙文（借物喻人）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g7c-r31",
+     "file": "sets/g7c-r31.json",
+     "title": "蚂蚁的“王国”",
+     "subtitle": "进阶·说明文（动物社会）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g7c-r32",
+     "file": "sets/g7c-r32.json",
+     "title": "雨是怎样形成的",
+     "subtitle": "进阶·说明文（自然现象）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g7c-r33",
+     "file": "sets/g7c-r33.json",
+     "title": "诚实是做人的根本",
+     "subtitle": "进阶·议论文（事实论证）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g7c-r34",
+     "file": "sets/g7c-r34.json",
+     "title": "杯弓蛇影",
+     "subtitle": "进阶·文言文（《晋书》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
+    },
+    {
      "id": "g7c-e1",
      "file": "sets/g7c-e1.json",
      "title": "《一盏灯的陪伴》",
@@ -2340,6 +3230,518 @@
      "kind": "essay",
      "count": 4,
      "unit": "E"
+    },
+    {
+     "id": "g7c-e41",
+     "file": "sets/g7c-e41.json",
+     "title": "《一把旧钥匙》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e42",
+     "file": "sets/g7c-e42.json",
+     "title": "《老校门》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e43",
+     "file": "sets/g7c-e43.json",
+     "title": "《暮色中的归鸟》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e44",
+     "file": "sets/g7c-e44.json",
+     "title": "《补鞋匠》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e45",
+     "file": "sets/g7c-e45.json",
+     "title": "《初雪》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e46",
+     "file": "sets/g7c-e46.json",
+     "title": "《雨后的操场》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e47",
+     "file": "sets/g7c-e47.json",
+     "title": "《外婆的针线》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e48",
+     "file": "sets/g7c-e48.json",
+     "title": "《站台》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e49",
+     "file": "sets/g7c-e49.json",
+     "title": "《冬夜的炉火》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e50",
+     "file": "sets/g7c-e50.json",
+     "title": "《一次失败的演讲》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e51",
+     "file": "sets/g7c-e51.json",
+     "title": "《山路》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e52",
+     "file": "sets/g7c-e52.json",
+     "title": "《旧书摊》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e53",
+     "file": "sets/g7c-e53.json",
+     "title": "《春天的第一朵花》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e54",
+     "file": "sets/g7c-e54.json",
+     "title": "《清明的雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e55",
+     "file": "sets/g7c-e55.json",
+     "title": "《厨房里的光》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e56",
+     "file": "sets/g7c-e56.json",
+     "title": "《陌生人的善意》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e57",
+     "file": "sets/g7c-e57.json",
+     "title": "《父亲的沉默》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e58",
+     "file": "sets/g7c-e58.json",
+     "title": "《夏日的海》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e59",
+     "file": "sets/g7c-e59.json",
+     "title": "《未寄出的信》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e60",
+     "file": "sets/g7c-e60.json",
+     "title": "《夜读》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e61",
+     "file": "sets/g7c-e61.json",
+     "title": "《老井旁的树》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e62",
+     "file": "sets/g7c-e62.json",
+     "title": "《课间的走廊》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e63",
+     "file": "sets/g7c-e63.json",
+     "title": "《一碗热汤》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e64",
+     "file": "sets/g7c-e64.json",
+     "title": "《雨天的公交站》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e65",
+     "file": "sets/g7c-e65.json",
+     "title": "《风筝线》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e66",
+     "file": "sets/g7c-e66.json",
+     "title": "《篮球场上的少年》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e67",
+     "file": "sets/g7c-e67.json",
+     "title": "《晨跑》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e68",
+     "file": "sets/g7c-e68.json",
+     "title": "《外婆的老花镜》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e69",
+     "file": "sets/g7c-e69.json",
+     "title": "《暴雨将至》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e70",
+     "file": "sets/g7c-e70.json",
+     "title": "《旧照片》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e71",
+     "file": "sets/g7c-e71.json",
+     "title": "《深夜的灯》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e72",
+     "file": "sets/g7c-e72.json",
+     "title": "《校门口的早餐摊》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e73",
+     "file": "sets/g7c-e73.json",
+     "title": "《沙漠里的胡杨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e74",
+     "file": "sets/g7c-e74.json",
+     "title": "《桥》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e75",
+     "file": "sets/g7c-e75.json",
+     "title": "《一杯凉茶》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e76",
+     "file": "sets/g7c-e76.json",
+     "title": "《秋天的田野》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e77",
+     "file": "sets/g7c-e77.json",
+     "title": "《第一次独自远行》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e78",
+     "file": "sets/g7c-e78.json",
+     "title": "《书桌上的仙人掌》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e79",
+     "file": "sets/g7c-e79.json",
+     "title": "《黄昏的操场》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g7c-e80",
+     "file": "sets/g7c-e80.json",
+     "title": "《年夜饭》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    }
+   ]
+  },
+  {
+   "id": "g7moxie",
+   "title": "古诗文默写",
+   "icon": "✍️",
+   "desc": "七年级古诗文，按篇默写",
+   "sets": [
+    {
+     "id": "g7moxie-1",
+     "file": "sets/g7moxie-1.json",
+     "title": "默写 观沧海",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M71",
+     "count": 6
+    },
+    {
+     "id": "g7moxie-2",
+     "file": "sets/g7moxie-2.json",
+     "title": "默写 次北固山下",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M72",
+     "count": 8
+    },
+    {
+     "id": "g7moxie-3",
+     "file": "sets/g7moxie-3.json",
+     "title": "默写 闻王昌龄左迁龙标遥有此寄",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M73",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-4",
+     "file": "sets/g7moxie-4.json",
+     "title": "默写 天净沙·秋思",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M74",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-5",
+     "file": "sets/g7moxie-5.json",
+     "title": "默写 峨眉山月歌",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M75",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-6",
+     "file": "sets/g7moxie-6.json",
+     "title": "默写 江南逢李龟年",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M76",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-7",
+     "file": "sets/g7moxie-7.json",
+     "title": "默写 夜雨寄北",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M77",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-8",
+     "file": "sets/g7moxie-8.json",
+     "title": "默写 秋词（其一）",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M78",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-9",
+     "file": "sets/g7moxie-9.json",
+     "title": "默写 夜上受降城闻笛",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M79",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-10",
+     "file": "sets/g7moxie-10.json",
+     "title": "默写 十一月四日风雨大作（其二）",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M710",
+     "count": 4
+    },
+    {
+     "id": "g7moxie-11",
+     "file": "sets/g7moxie-11.json",
+     "title": "默写 咏雪",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M711",
+     "count": 3
+    },
+    {
+     "id": "g7moxie-12",
+     "file": "sets/g7moxie-12.json",
+     "title": "默写 陈太丘与友期行",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M712",
+     "count": 8
+    },
+    {
+     "id": "g7moxie-13",
+     "file": "sets/g7moxie-13.json",
+     "title": "默写 论语十二章（节选）",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M713",
+     "count": 8
+    },
+    {
+     "id": "g7moxie-14",
+     "file": "sets/g7moxie-14.json",
+     "title": "默写 诫子书",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M714",
+     "count": 8
+    },
+    {
+     "id": "g7moxie-15",
+     "file": "sets/g7moxie-15.json",
+     "title": "默写 穿井得一人",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M715",
+     "count": 5
+    },
+    {
+     "id": "g7moxie-16",
+     "file": "sets/g7moxie-16.json",
+     "title": "默写 杞人忧天",
+     "subtitle": "七年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M716",
+     "count": 8
     }
    ]
   },
@@ -3365,6 +4767,366 @@
      "kind": "essay",
      "count": 4,
      "unit": "E"
+    },
+    {
+     "id": "g4c-e41",
+     "file": "sets/g4c-e41.json",
+     "title": "《春笋》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e42",
+     "file": "sets/g4c-e42.json",
+     "title": "《燕子归来》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e43",
+     "file": "sets/g4c-e43.json",
+     "title": "《清明雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e44",
+     "file": "sets/g4c-e44.json",
+     "title": "《雨中漫步》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e45",
+     "file": "sets/g4c-e45.json",
+     "title": "《田野里的春天》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e46",
+     "file": "sets/g4c-e46.json",
+     "title": "《我的植物朋友》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e47",
+     "file": "sets/g4c-e47.json",
+     "title": "《蒲公英》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e48",
+     "file": "sets/g4c-e48.json",
+     "title": "《小蜗牛》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e49",
+     "file": "sets/g4c-e49.json",
+     "title": "《蜜蜂的舞蹈》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e50",
+     "file": "sets/g4c-e50.json",
+     "title": "《池塘夏夜》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e51",
+     "file": "sets/g4c-e51.json",
+     "title": "《雷雨过后》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e52",
+     "file": "sets/g4c-e52.json",
+     "title": "《荷叶上的露珠》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e53",
+     "file": "sets/g4c-e53.json",
+     "title": "《西瓜地》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e54",
+     "file": "sets/g4c-e54.json",
+     "title": "《知了》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e55",
+     "file": "sets/g4c-e55.json",
+     "title": "《游泳课》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e56",
+     "file": "sets/g4c-e56.json",
+     "title": "《暑假的菜园》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e57",
+     "file": "sets/g4c-e57.json",
+     "title": "《一场暴雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e58",
+     "file": "sets/g4c-e58.json",
+     "title": "《夏日黄昏》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e59",
+     "file": "sets/g4c-e59.json",
+     "title": "《蝉蜕》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e60",
+     "file": "sets/g4c-e60.json",
+     "title": "《端午的粽香》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e61",
+     "file": "sets/g4c-e61.json",
+     "title": "《母亲节的礼物》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e62",
+     "file": "sets/g4c-e62.json",
+     "title": "《学骑自行车》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e63",
+     "file": "sets/g4c-e63.json",
+     "title": "《第一次煮饭》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e64",
+     "file": "sets/g4c-e64.json",
+     "title": "《植树》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e65",
+     "file": "sets/g4c-e65.json",
+     "title": "《校园运动会》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e66",
+     "file": "sets/g4c-e66.json",
+     "title": "《图书角的故事》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e67",
+     "file": "sets/g4c-e67.json",
+     "title": "《一次小实验》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e68",
+     "file": "sets/g4c-e68.json",
+     "title": "《参观科技馆》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e69",
+     "file": "sets/g4c-e69.json",
+     "title": "《爷爷的藤椅》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e70",
+     "file": "sets/g4c-e70.json",
+     "title": "《奶奶的故事》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e71",
+     "file": "sets/g4c-e71.json",
+     "title": "《小区的老槐树》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e72",
+     "file": "sets/g4c-e72.json",
+     "title": "《公交车上》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e73",
+     "file": "sets/g4c-e73.json",
+     "title": "《路灯》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e74",
+     "file": "sets/g4c-e74.json",
+     "title": "《爸爸的手》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e75",
+     "file": "sets/g4c-e75.json",
+     "title": "《门前的小河》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e76",
+     "file": "sets/g4c-e76.json",
+     "title": "《山村的早晨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e77",
+     "file": "sets/g4c-e77.json",
+     "title": "《放学路上的小摊》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e78",
+     "file": "sets/g4c-e78.json",
+     "title": "《一只受伤的小鸟》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e79",
+     "file": "sets/g4c-e79.json",
+     "title": "《成长的烦恼》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g4c-e80",
+     "file": "sets/g4c-e80.json",
+     "title": "《六一联欢会》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
     }
    ]
   },
@@ -4165,6 +5927,834 @@
      "kind": "essay",
      "count": 4,
      "unit": "E"
+    },
+    {
+     "id": "g1c-r1",
+     "file": "sets/g1c-r1.json",
+     "title": "小鸟找家",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r2",
+     "file": "sets/g1c-r2.json",
+     "title": "小花猫和小鱼",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r3",
+     "file": "sets/g1c-r3.json",
+     "title": "下雨了",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r4",
+     "file": "sets/g1c-r4.json",
+     "title": "小蚂蚁",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r5",
+     "file": "sets/g1c-r5.json",
+     "title": "秋天的树叶",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r6",
+     "file": "sets/g1c-r6.json",
+     "title": "我的小书包",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r7",
+     "file": "sets/g1c-r7.json",
+     "title": "小白兔拔萝卜",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r8",
+     "file": "sets/g1c-r8.json",
+     "title": "月亮和星星",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r9",
+     "file": "sets/g1c-r9.json",
+     "title": "我和妈妈",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-r10",
+     "file": "sets/g1c-r10.json",
+     "title": "小松鼠的新家",
+     "subtitle": "阅读·小故事",
+     "kind": "reading",
+     "count": 4,
+     "unit": "R1"
+    },
+    {
+     "id": "g1c-Q1-listen-a",
+     "file": "sets/g1c-Q1-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-listen-b",
+     "file": "sets/g1c-Q1-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-listen-c",
+     "file": "sets/g1c-Q1-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-pin-a",
+     "file": "sets/g1c-Q1-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-pin-b",
+     "file": "sets/g1c-Q1-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-pin-c",
+     "file": "sets/g1c-Q1-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-read-a",
+     "file": "sets/g1c-Q1-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-read-b",
+     "file": "sets/g1c-Q1-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q1-read-c",
+     "file": "sets/g1c-Q1-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q1"
+    },
+    {
+     "id": "g1c-Q2-listen-a",
+     "file": "sets/g1c-Q2-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-listen-b",
+     "file": "sets/g1c-Q2-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-listen-c",
+     "file": "sets/g1c-Q2-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-pin-a",
+     "file": "sets/g1c-Q2-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-pin-b",
+     "file": "sets/g1c-Q2-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-pin-c",
+     "file": "sets/g1c-Q2-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-read-a",
+     "file": "sets/g1c-Q2-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-read-b",
+     "file": "sets/g1c-Q2-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q2-read-c",
+     "file": "sets/g1c-Q2-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q2"
+    },
+    {
+     "id": "g1c-Q3-listen-a",
+     "file": "sets/g1c-Q3-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-listen-b",
+     "file": "sets/g1c-Q3-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-listen-c",
+     "file": "sets/g1c-Q3-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-pin-a",
+     "file": "sets/g1c-Q3-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-pin-b",
+     "file": "sets/g1c-Q3-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-pin-c",
+     "file": "sets/g1c-Q3-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-read-a",
+     "file": "sets/g1c-Q3-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-read-b",
+     "file": "sets/g1c-Q3-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q3-read-c",
+     "file": "sets/g1c-Q3-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q3"
+    },
+    {
+     "id": "g1c-Q4-listen-a",
+     "file": "sets/g1c-Q4-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-listen-b",
+     "file": "sets/g1c-Q4-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-listen-c",
+     "file": "sets/g1c-Q4-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-pin-a",
+     "file": "sets/g1c-Q4-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-pin-b",
+     "file": "sets/g1c-Q4-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-pin-c",
+     "file": "sets/g1c-Q4-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-read-a",
+     "file": "sets/g1c-Q4-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-read-b",
+     "file": "sets/g1c-Q4-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q4-read-c",
+     "file": "sets/g1c-Q4-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q4"
+    },
+    {
+     "id": "g1c-Q5-listen-a",
+     "file": "sets/g1c-Q5-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-listen-b",
+     "file": "sets/g1c-Q5-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-listen-c",
+     "file": "sets/g1c-Q5-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-pin-a",
+     "file": "sets/g1c-Q5-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-pin-b",
+     "file": "sets/g1c-Q5-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-pin-c",
+     "file": "sets/g1c-Q5-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-read-a",
+     "file": "sets/g1c-Q5-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-read-b",
+     "file": "sets/g1c-Q5-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q5-read-c",
+     "file": "sets/g1c-Q5-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q5"
+    },
+    {
+     "id": "g1c-Q6-listen-a",
+     "file": "sets/g1c-Q6-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-listen-b",
+     "file": "sets/g1c-Q6-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-listen-c",
+     "file": "sets/g1c-Q6-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-pin-a",
+     "file": "sets/g1c-Q6-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-pin-b",
+     "file": "sets/g1c-Q6-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-pin-c",
+     "file": "sets/g1c-Q6-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-read-a",
+     "file": "sets/g1c-Q6-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-read-b",
+     "file": "sets/g1c-Q6-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q6-read-c",
+     "file": "sets/g1c-Q6-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q6"
+    },
+    {
+     "id": "g1c-Q7-listen-a",
+     "file": "sets/g1c-Q7-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-listen-b",
+     "file": "sets/g1c-Q7-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-listen-c",
+     "file": "sets/g1c-Q7-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-pin-a",
+     "file": "sets/g1c-Q7-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-pin-b",
+     "file": "sets/g1c-Q7-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-pin-c",
+     "file": "sets/g1c-Q7-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-read-a",
+     "file": "sets/g1c-Q7-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-read-b",
+     "file": "sets/g1c-Q7-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q7-read-c",
+     "file": "sets/g1c-Q7-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q7"
+    },
+    {
+     "id": "g1c-Q8-listen-a",
+     "file": "sets/g1c-Q8-listen-a.json",
+     "title": "听音选字（一）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-listen-b",
+     "file": "sets/g1c-Q8-listen-b.json",
+     "title": "听音选字（二）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-listen-c",
+     "file": "sets/g1c-Q8-listen-c.json",
+     "title": "听音选字（三）",
+     "subtitle": "听手机读一个字，选出来",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-pin-a",
+     "file": "sets/g1c-Q8-pin-a.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-pin-b",
+     "file": "sets/g1c-Q8-pin-b.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-pin-c",
+     "file": "sets/g1c-Q8-pin-c.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-read-a",
+     "file": "sets/g1c-Q8-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-read-b",
+     "file": "sets/g1c-Q8-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-Q8-read-c",
+     "file": "sets/g1c-Q8-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "Q8"
+    },
+    {
+     "id": "g1c-e11",
+     "file": "sets/g1c-e11.json",
+     "title": "《风》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e12",
+     "file": "sets/g1c-e12.json",
+     "title": "《小鸭子》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e13",
+     "file": "sets/g1c-e13.json",
+     "title": "《太阳公公》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e14",
+     "file": "sets/g1c-e14.json",
+     "title": "《种豆子》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e15",
+     "file": "sets/g1c-e15.json",
+     "title": "《我的小床》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e16",
+     "file": "sets/g1c-e16.json",
+     "title": "《上学去》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e17",
+     "file": "sets/g1c-e17.json",
+     "title": "《小猫咪》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e18",
+     "file": "sets/g1c-e18.json",
+     "title": "《雪人》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e19",
+     "file": "sets/g1c-e19.json",
+     "title": "《彩虹》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g1c-e20",
+     "file": "sets/g1c-e20.json",
+     "title": "《月亮》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
     }
    ]
   },
@@ -4893,6 +7483,1005 @@
      "kind": "reading",
      "count": 6,
      "unit": "W6"
+    },
+    {
+     "id": "g2c-r9",
+     "file": "sets/g2c-r9.json",
+     "title": "小熊的雨伞",
+     "subtitle": "进阶·童话",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R51"
+    },
+    {
+     "id": "g2c-r10",
+     "file": "sets/g2c-r10.json",
+     "title": "三只小鸟学飞",
+     "subtitle": "进阶·童话",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g2c-r11",
+     "file": "sets/g2c-r11.json",
+     "title": "我和爷爷下象棋",
+     "subtitle": "进阶·记叙文（家人）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R51"
+    },
+    {
+     "id": "g2c-r12",
+     "file": "sets/g2c-r12.json",
+     "title": "小明的新书包",
+     "subtitle": "进阶·记叙文（爱惜）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g2c-r13",
+     "file": "sets/g2c-r13.json",
+     "title": "种子旅行记",
+     "subtitle": "进阶·说明文（科普小短文）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R52"
+    },
+    {
+     "id": "g2c-r14",
+     "file": "sets/g2c-r14.json",
+     "title": "小蜜蜂的一天",
+     "subtitle": "进阶·说明文（动物小常识）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R52"
+    },
+    {
+     "id": "g2c-py-K1a",
+     "file": "sets/g2c-py-K1a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K1b",
+     "file": "sets/g2c-py-K1b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K1c",
+     "file": "sets/g2c-py-K1c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K1d",
+     "file": "sets/g2c-py-K1d.json",
+     "title": "看字选拼音（四）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K1e",
+     "file": "sets/g2c-py-K1e.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K1f",
+     "file": "sets/g2c-py-K1f.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-py-K2a",
+     "file": "sets/g2c-py-K2a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K2b",
+     "file": "sets/g2c-py-K2b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K2c",
+     "file": "sets/g2c-py-K2c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K2d",
+     "file": "sets/g2c-py-K2d.json",
+     "title": "看字选拼音（四）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K2e",
+     "file": "sets/g2c-py-K2e.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K2f",
+     "file": "sets/g2c-py-K2f.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-py-K3a",
+     "file": "sets/g2c-py-K3a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3b",
+     "file": "sets/g2c-py-K3b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3c",
+     "file": "sets/g2c-py-K3c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3d",
+     "file": "sets/g2c-py-K3d.json",
+     "title": "看字选拼音（四）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3e",
+     "file": "sets/g2c-py-K3e.json",
+     "title": "看字选拼音（五）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 2,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3f",
+     "file": "sets/g2c-py-K3f.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3g",
+     "file": "sets/g2c-py-K3g.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K3h",
+     "file": "sets/g2c-py-K3h.json",
+     "title": "看拼音选字（三）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-py-K4a",
+     "file": "sets/g2c-py-K4a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-py-K4b",
+     "file": "sets/g2c-py-K4b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-py-K4c",
+     "file": "sets/g2c-py-K4c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-py-K4d",
+     "file": "sets/g2c-py-K4d.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-py-K4e",
+     "file": "sets/g2c-py-K4e.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-py-K5a",
+     "file": "sets/g2c-py-K5a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-py-K5b",
+     "file": "sets/g2c-py-K5b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-py-K5c",
+     "file": "sets/g2c-py-K5c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-py-K5d",
+     "file": "sets/g2c-py-K5d.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-py-K5e",
+     "file": "sets/g2c-py-K5e.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-py-K6a",
+     "file": "sets/g2c-py-K6a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K6b",
+     "file": "sets/g2c-py-K6b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K6c",
+     "file": "sets/g2c-py-K6c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K6d",
+     "file": "sets/g2c-py-K6d.json",
+     "title": "看字选拼音（四）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K6e",
+     "file": "sets/g2c-py-K6e.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K6f",
+     "file": "sets/g2c-py-K6f.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-py-K7a",
+     "file": "sets/g2c-py-K7a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-py-K7b",
+     "file": "sets/g2c-py-K7b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-py-K7c",
+     "file": "sets/g2c-py-K7c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-py-K7d",
+     "file": "sets/g2c-py-K7d.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-py-K7e",
+     "file": "sets/g2c-py-K7e.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-py-K8a",
+     "file": "sets/g2c-py-K8a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-py-K8b",
+     "file": "sets/g2c-py-K8b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-py-K8c",
+     "file": "sets/g2c-py-K8c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-py-K8d",
+     "file": "sets/g2c-py-K8d.json",
+     "title": "看字选拼音（四）",
+     "subtitle": "认识的字，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-py-K8e",
+     "file": "sets/g2c-py-K8e.json",
+     "title": "看拼音选字（一）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-py-K8f",
+     "file": "sets/g2c-py-K8f.json",
+     "title": "看拼音选字（二）",
+     "subtitle": "看拼音，选出对应的字",
+     "kind": "cn",
+     "count": 10,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-kk1",
+     "file": "sets/g2c-kk1.json",
+     "title": "下册第一单元·课文小测",
+     "subtitle": "古诗二首 / 找春天 / 开满鲜花的小路 / 邓小平爷爷植树",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-kk2",
+     "file": "sets/g2c-kk2.json",
+     "title": "下册第二单元·课文小测",
+     "subtitle": "雷锋叔叔，你在哪里 / 千人糕 / 我不是最弱小的",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K2"
+    },
+    {
+     "id": "g2c-kk3",
+     "file": "sets/g2c-kk3.json",
+     "title": "下册第三单元·课文小测",
+     "subtitle": "神州谣 / 传统节日 / “贝”的故事 / 中国美食",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K3"
+    },
+    {
+     "id": "g2c-kk4",
+     "file": "sets/g2c-kk4.json",
+     "title": "下册第四单元·课文小测",
+     "subtitle": "彩色的梦 / 一匹出色的马 / 枫树上的喜鹊",
+     "kind": "cn",
+     "count": 8,
+     "unit": "K4"
+    },
+    {
+     "id": "g2c-kk5",
+     "file": "sets/g2c-kk5.json",
+     "title": "下册第五单元·课文小测",
+     "subtitle": "寓言二则 / 画杨桃 / 小马过河",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K5"
+    },
+    {
+     "id": "g2c-kk6",
+     "file": "sets/g2c-kk6.json",
+     "title": "下册第六单元·课文小测",
+     "subtitle": "古诗二首 / 雷雨 / 要是你在野外迷了路 / 太空生活趣事多",
+     "kind": "cn",
+     "count": 9,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-kk7",
+     "file": "sets/g2c-kk7.json",
+     "title": "下册第七单元·课文小测",
+     "subtitle": "大象的耳朵 / 蜘蛛开店 / 青蛙卖泥塘 / 小毛虫",
+     "kind": "cn",
+     "count": 8,
+     "unit": "K7"
+    },
+    {
+     "id": "g2c-kk8",
+     "file": "sets/g2c-kk8.json",
+     "title": "下册第八单元·课文小测",
+     "subtitle": "羿射九日 / 黄帝的传说 / 大禹治水",
+     "kind": "cn",
+     "count": 8,
+     "unit": "K8"
+    },
+    {
+     "id": "g2c-yl-a",
+     "file": "sets/g2c-yl-a.json",
+     "title": "《咏柳》理解",
+     "subtitle": "唐贺知章 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-yl-b",
+     "file": "sets/g2c-yl-b.json",
+     "title": "《咏柳》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-cj-a",
+     "file": "sets/g2c-cj-a.json",
+     "title": "《村居》理解",
+     "subtitle": "清高鼎 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-cj-b",
+     "file": "sets/g2c-cj-b.json",
+     "title": "《村居》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K1"
+    },
+    {
+     "id": "g2c-jj-a",
+     "file": "sets/g2c-jj-a.json",
+     "title": "《绝句》理解",
+     "subtitle": "唐杜甫 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-jj-b",
+     "file": "sets/g2c-jj-b.json",
+     "title": "《绝句》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-xc-a",
+     "file": "sets/g2c-xc-a.json",
+     "title": "《晓出净慈寺送林子方》理解",
+     "subtitle": "宋杨万里 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-xc-b",
+     "file": "sets/g2c-xc-b.json",
+     "title": "《晓出净慈寺送林子方》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "K6"
+    },
+    {
+     "id": "g2c-e41",
+     "file": "sets/g2c-e41.json",
+     "title": "《春雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e42",
+     "file": "sets/g2c-e42.json",
+     "title": "《柳树发芽》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e43",
+     "file": "sets/g2c-e43.json",
+     "title": "《燕子回来了》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e44",
+     "file": "sets/g2c-e44.json",
+     "title": "《放风筝》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e45",
+     "file": "sets/g2c-e45.json",
+     "title": "《植树节》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e46",
+     "file": "sets/g2c-e46.json",
+     "title": "《小蝌蚪长大了》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e47",
+     "file": "sets/g2c-e47.json",
+     "title": "《蒲公英的旅行》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e48",
+     "file": "sets/g2c-e48.json",
+     "title": "《野花》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e49",
+     "file": "sets/g2c-e49.json",
+     "title": "《池塘边》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e50",
+     "file": "sets/g2c-e50.json",
+     "title": "《夏天的雷雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e51",
+     "file": "sets/g2c-e51.json",
+     "title": "《西瓜》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e52",
+     "file": "sets/g2c-e52.json",
+     "title": "《蝉》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e53",
+     "file": "sets/g2c-e53.json",
+     "title": "《荷花》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e54",
+     "file": "sets/g2c-e54.json",
+     "title": "《游泳》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e55",
+     "file": "sets/g2c-e55.json",
+     "title": "《萤火虫》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e56",
+     "file": "sets/g2c-e56.json",
+     "title": "《夏夜》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e57",
+     "file": "sets/g2c-e57.json",
+     "title": "《吃冰棍》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e58",
+     "file": "sets/g2c-e58.json",
+     "title": "《晚霞》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e59",
+     "file": "sets/g2c-e59.json",
+     "title": "《中秋月》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e60",
+     "file": "sets/g2c-e60.json",
+     "title": "《落叶》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e61",
+     "file": "sets/g2c-e61.json",
+     "title": "《菊花》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e62",
+     "file": "sets/g2c-e62.json",
+     "title": "《大雁南飞》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e63",
+     "file": "sets/g2c-e63.json",
+     "title": "《柿子红了》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e64",
+     "file": "sets/g2c-e64.json",
+     "title": "《第一场雪》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e65",
+     "file": "sets/g2c-e65.json",
+     "title": "《冬天的早晨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e66",
+     "file": "sets/g2c-e66.json",
+     "title": "《堆雪人》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e67",
+     "file": "sets/g2c-e67.json",
+     "title": "《小熊冬眠》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e68",
+     "file": "sets/g2c-e68.json",
+     "title": "《腊梅》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e69",
+     "file": "sets/g2c-e69.json",
+     "title": "《过年》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e70",
+     "file": "sets/g2c-e70.json",
+     "title": "《元宵节》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e71",
+     "file": "sets/g2c-e71.json",
+     "title": "《端午节》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e72",
+     "file": "sets/g2c-e72.json",
+     "title": "《我的奶奶》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e73",
+     "file": "sets/g2c-e73.json",
+     "title": "《爸爸的背》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e74",
+     "file": "sets/g2c-e74.json",
+     "title": "《小狗旺旺》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e75",
+     "file": "sets/g2c-e75.json",
+     "title": "《我们的教室》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e76",
+     "file": "sets/g2c-e76.json",
+     "title": "《课间十分钟》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e77",
+     "file": "sets/g2c-e77.json",
+     "title": "《值日生》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e78",
+     "file": "sets/g2c-e78.json",
+     "title": "《图书角》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e79",
+     "file": "sets/g2c-e79.json",
+     "title": "《种向日葵》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-e80",
+     "file": "sets/g2c-e80.json",
+     "title": "《养小蚕》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g2c-r15",
+     "file": "sets/g2c-r15.json",
+     "title": "小鸭子学游泳",
+     "subtitle": "进阶·童话（故事）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g2c-r16",
+     "file": "sets/g2c-r16.json",
+     "title": "会变色的变色龙",
+     "subtitle": "进阶·说明文（动物小常识）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R52"
     }
    ]
   },
@@ -5711,6 +9300,86 @@
    ]
   },
   {
+   "id": "pbeiyong",
+   "title": "必背古诗词",
+   "icon": "📜",
+   "desc": "小学阶段常见古诗，补句、认出处、认作者",
+   "sets": [
+    {
+     "id": "pb-1",
+     "file": "sets/pb-1.json",
+     "title": "必背古诗词·第一组",
+     "subtitle": "《咏鹅》、《静夜思》、《春晓》、《悯农（其二）》、《悯农（其一）》",
+     "kind": "cn",
+     "unit": "PB1",
+     "count": 14
+    },
+    {
+     "id": "pb-2",
+     "file": "sets/pb-2.json",
+     "title": "必背古诗词·第二组",
+     "subtitle": "《村居》、《咏柳》、《赠汪伦》、《绝句》、《所见》",
+     "kind": "cn",
+     "unit": "PB2",
+     "count": 14
+    },
+    {
+     "id": "pb-3",
+     "file": "sets/pb-3.json",
+     "title": "必背古诗词·第三组",
+     "subtitle": "《小池》、《晓出净慈寺送林子方》、《黄鹤楼送孟浩然之广陵》、《早发白帝城》、《清明》",
+     "kind": "cn",
+     "unit": "PB3",
+     "count": 14
+    },
+    {
+     "id": "pb-4",
+     "file": "sets/pb-4.json",
+     "title": "必背古诗词·第四组",
+     "subtitle": "《江南春》、《枫桥夜泊》、《凉州词》、《游子吟》、《竹枝词》",
+     "kind": "cn",
+     "unit": "PB4",
+     "count": 14
+    },
+    {
+     "id": "pb-5",
+     "file": "sets/pb-5.json",
+     "title": "必背古诗词·第五组",
+     "subtitle": "《相思》、《鹿柴》、《送元二使安西》、《夏日绝句》、《出塞》",
+     "kind": "cn",
+     "unit": "PB5",
+     "count": 14
+    },
+    {
+     "id": "pb-6",
+     "file": "sets/pb-6.json",
+     "title": "必背古诗词·第六组",
+     "subtitle": "《九月九日忆山东兄弟》、《石灰吟》、《梅花》、《惠崇春江晚景》",
+     "kind": "cn",
+     "unit": "PB6",
+     "count": 12
+    },
+    {
+     "id": "pb-7",
+     "file": "sets/pb-7.json",
+     "title": "必背古诗词·第七组",
+     "subtitle": "《春日》、《泊船瓜洲》、《元日》、《回乡偶书》",
+     "kind": "cn",
+     "unit": "PB7",
+     "count": 12
+    },
+    {
+     "id": "pb-8",
+     "file": "sets/pb-8.json",
+     "title": "必背古诗词·第八组",
+     "subtitle": "《小儿垂钓》、《池上》、《江畔独步寻花》、《夜雨寄北》",
+     "kind": "cn",
+     "unit": "PB8",
+     "count": 12
+    }
+   ]
+  },
+  {
    "id": "g3chinese",
    "title": "语文练习",
    "icon": "📖",
@@ -5895,6 +9564,60 @@
      "kind": "reading",
      "count": 6,
      "unit": "T8"
+    },
+    {
+     "id": "g3c-r13",
+     "file": "sets/g3c-r13.json",
+     "title": "种豆子",
+     "subtitle": "进阶·记叙文（观察日记）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r14",
+     "file": "sets/g3c-r14.json",
+     "title": "小刺猬的苹果",
+     "subtitle": "进阶·童话（想象与品质）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r15",
+     "file": "sets/g3c-r15.json",
+     "title": "谁是第一",
+     "subtitle": "进阶·记叙文（校园）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r16",
+     "file": "sets/g3c-r16.json",
+     "title": "会“变身”的小蝌蚪",
+     "subtitle": "进阶·说明文（动物成长）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g3c-r17",
+     "file": "sets/g3c-r17.json",
+     "title": "雨是怎样形成的",
+     "subtitle": "进阶·说明文（自然现象）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g3c-r18",
+     "file": "sets/g3c-r18.json",
+     "title": "守株待兔",
+     "subtitle": "进阶·小古文（寓言）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
     },
     {
      "id": "g3c-e1",
@@ -6120,6 +9843,564 @@
      "kind": "cn",
      "count": 9,
      "unit": "T0"
+    },
+    {
+     "id": "g3c-kv1",
+     "file": "sets/g3c-kv1.json",
+     "title": "第一单元·课文小测",
+     "subtitle": "古诗三首 / 燕子 / 荷花 / 昆虫备忘录",
+     "kind": "cn",
+     "count": 8,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-V1-read-a",
+     "file": "sets/g3c-V1-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-V1-read-b",
+     "file": "sets/g3c-V1-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-V1-read-c",
+     "file": "sets/g3c-V1-read-c.json",
+     "title": "看字选拼音（三）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-kv2",
+     "file": "sets/g3c-kv2.json",
+     "title": "第二单元·课文小测",
+     "subtitle": "守株待兔 / 会摇尾巴的狼 / 鹿角和鹿腿 / 池子与河流",
+     "kind": "cn",
+     "count": 7,
+     "unit": "V2"
+    },
+    {
+     "id": "g3c-V2-read-a",
+     "file": "sets/g3c-V2-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V2"
+    },
+    {
+     "id": "g3c-V2-read-b",
+     "file": "sets/g3c-V2-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V2"
+    },
+    {
+     "id": "g3c-kv3",
+     "file": "sets/g3c-kv3.json",
+     "title": "第三单元·课文小测",
+     "subtitle": "海底世界 / 石缝 / 小虾",
+     "kind": "cn",
+     "count": 4,
+     "unit": "V3"
+    },
+    {
+     "id": "g3c-V3-read-a",
+     "file": "sets/g3c-V3-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V3"
+    },
+    {
+     "id": "g3c-kv4",
+     "file": "sets/g3c-kv4.json",
+     "title": "第四单元·课文小测",
+     "subtitle": "古诗三首 / 纸的发明 / 赵州桥 / 一幅名扬中外的画",
+     "kind": "cn",
+     "count": 8,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-V4-read-a",
+     "file": "sets/g3c-V4-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-V4-read-b",
+     "file": "sets/g3c-V4-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-kv5",
+     "file": "sets/g3c-kv5.json",
+     "title": "第五单元·课文小测",
+     "subtitle": "胡萝卜先生的长胡子 / 我变成了一棵树",
+     "kind": "cn",
+     "count": 4,
+     "unit": "V5"
+    },
+    {
+     "id": "g3c-V5-read-a",
+     "file": "sets/g3c-V5-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 9,
+     "unit": "V5"
+    },
+    {
+     "id": "g3c-kv6",
+     "file": "sets/g3c-kv6.json",
+     "title": "第六单元·课文小测",
+     "subtitle": "童年的水墨画 / 肥皂泡 / 灰雀 / 我不能失信",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V6"
+    },
+    {
+     "id": "g3c-V6-read-a",
+     "file": "sets/g3c-V6-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V6"
+    },
+    {
+     "id": "g3c-V6-read-b",
+     "file": "sets/g3c-V6-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V6"
+    },
+    {
+     "id": "g3c-kv7",
+     "file": "sets/g3c-kv7.json",
+     "title": "第七单元·课文小测",
+     "subtitle": "火烧云 / 暴风雨来临之前 / 我们奇妙的世界",
+     "kind": "cn",
+     "count": 4,
+     "unit": "V7"
+    },
+    {
+     "id": "g3c-V7-read-a",
+     "file": "sets/g3c-V7-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V7"
+    },
+    {
+     "id": "g3c-kv8",
+     "file": "sets/g3c-kv8.json",
+     "title": "第八单元·课文小测",
+     "subtitle": "慢性子裁缝和急性子顾客 / 漏 / 枣核",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V8"
+    },
+    {
+     "id": "g3c-V8-read-a",
+     "file": "sets/g3c-V8-read-a.json",
+     "title": "看字选拼音（一）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V8"
+    },
+    {
+     "id": "g3c-V8-read-b",
+     "file": "sets/g3c-V8-read-b.json",
+     "title": "看字选拼音（二）",
+     "subtitle": "生字认读，选出正确的拼音",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V8"
+    },
+    {
+     "id": "g3c-ci1",
+     "file": "sets/g3c-ci1.json",
+     "title": "第一单元·词语表·选写对的词",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 3,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-ci2",
+     "file": "sets/g3c-ci2.json",
+     "title": "第二单元·词语表·选写对的词",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 9,
+     "unit": "V2"
+    },
+    {
+     "id": "g3c-ci3a",
+     "file": "sets/g3c-ci3a.json",
+     "title": "第三单元·词语表·选写对的词（一）",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 9,
+     "unit": "V3"
+    },
+    {
+     "id": "g3c-ci3b",
+     "file": "sets/g3c-ci3b.json",
+     "title": "第三单元·词语表·选写对的词（二）",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 8,
+     "unit": "V3"
+    },
+    {
+     "id": "g3c-ci4",
+     "file": "sets/g3c-ci4.json",
+     "title": "第四单元·词语表·选写对的词",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-ci6",
+     "file": "sets/g3c-ci6.json",
+     "title": "第六单元·词语表·选写对的词",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V6"
+    },
+    {
+     "id": "g3c-ci7",
+     "file": "sets/g3c-ci7.json",
+     "title": "第七单元·词语表·选写对的词",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V7"
+    },
+    {
+     "id": "g3c-ci8a",
+     "file": "sets/g3c-ci8a.json",
+     "title": "第八单元·词语表·选写对的词（一）",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 7,
+     "unit": "V8"
+    },
+    {
+     "id": "g3c-ci8b",
+     "file": "sets/g3c-ci8b.json",
+     "title": "第八单元·词语表·选写对的词（二）",
+     "subtitle": "词语表词语，选出没有错别字的",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V8"
+    },
+    {
+     "id": "g3c-jx1",
+     "file": "sets/g3c-jx1.json",
+     "title": "下册词语积累·近义词反义词",
+     "subtitle": "词语小练习",
+     "kind": "cn",
+     "count": 10,
+     "unit": "V0"
+    },
+    {
+     "id": "g3c-jx2",
+     "file": "sets/g3c-jx2.json",
+     "title": "下册句子积累·修辞手法",
+     "subtitle": "比喻 / 拟人 / 排比 / 夸张",
+     "kind": "cn",
+     "count": 9,
+     "unit": "V0"
+    },
+    {
+     "id": "g3c-jx3",
+     "file": "sets/g3c-jx3.json",
+     "title": "下册标点与关联词",
+     "subtitle": "标点符号 / 关联词语",
+     "kind": "cn",
+     "count": 9,
+     "unit": "V0"
+    },
+    {
+     "id": "g3c-jj-a",
+     "file": "sets/g3c-jj-a.json",
+     "title": "《绝句》理解",
+     "subtitle": "唐杜甫 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-jj-b",
+     "file": "sets/g3c-jj-b.json",
+     "title": "《绝句》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-hc-a",
+     "file": "sets/g3c-hc-a.json",
+     "title": "《惠崇春江晚景》理解",
+     "subtitle": "宋苏轼 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-hc-b",
+     "file": "sets/g3c-hc-b.json",
+     "title": "《惠崇春江晚景》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-sq-a",
+     "file": "sets/g3c-sq-a.json",
+     "title": "《三衢道中》理解",
+     "subtitle": "宋曾几 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-sq-b",
+     "file": "sets/g3c-sq-b.json",
+     "title": "《三衢道中》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V1"
+    },
+    {
+     "id": "g3c-yr-a",
+     "file": "sets/g3c-yr-a.json",
+     "title": "《元日》理解",
+     "subtitle": "宋王安石 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-yr-b",
+     "file": "sets/g3c-yr-b.json",
+     "title": "《元日》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-qm-a",
+     "file": "sets/g3c-qm-a.json",
+     "title": "《清明》理解",
+     "subtitle": "唐杜牧 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-qm-b",
+     "file": "sets/g3c-qm-b.json",
+     "title": "《清明》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-jsj-a",
+     "file": "sets/g3c-jsj-a.json",
+     "title": "《九月九日忆山东兄弟》理解",
+     "subtitle": "唐王维 · 古诗",
+     "kind": "cn",
+     "count": 6,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-jsj-b",
+     "file": "sets/g3c-jsj-b.json",
+     "title": "《九月九日忆山东兄弟》默写",
+     "subtitle": "先背一背，再默写（不显示原诗）",
+     "kind": "cn",
+     "count": 5,
+     "unit": "V4"
+    },
+    {
+     "id": "g3c-e11",
+     "file": "sets/g3c-e11.json",
+     "title": "《春风》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e12",
+     "file": "sets/g3c-e12.json",
+     "title": "《池塘的早晨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e13",
+     "file": "sets/g3c-e13.json",
+     "title": "《小蚂蚁运粮》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e14",
+     "file": "sets/g3c-e14.json",
+     "title": "《我家的小院》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e15",
+     "file": "sets/g3c-e15.json",
+     "title": "《校园里的桂花》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e16",
+     "file": "sets/g3c-e16.json",
+     "title": "《雷阵雨》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e17",
+     "file": "sets/g3c-e17.json",
+     "title": "《奶奶的针线筐》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e18",
+     "file": "sets/g3c-e18.json",
+     "title": "《一碗热面》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e19",
+     "file": "sets/g3c-e19.json",
+     "title": "《雪后的校园》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-e20",
+     "file": "sets/g3c-e20.json",
+     "title": "《星星》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 4,
+     "unit": "E"
+    },
+    {
+     "id": "g3c-r19",
+     "file": "sets/g3c-r19.json",
+     "title": "第一次洗碗",
+     "subtitle": "进阶·记叙文（生活小事）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r20",
+     "file": "sets/g3c-r20.json",
+     "title": "爷爷的老花镜",
+     "subtitle": "进阶·记叙文（亲情）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r21",
+     "file": "sets/g3c-r21.json",
+     "title": "小云朵的旅行",
+     "subtitle": "进阶·童话（水的循环）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g3c-r22",
+     "file": "sets/g3c-r22.json",
+     "title": "蝙蝠和雷达",
+     "subtitle": "进阶·说明文（仿生）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R52"
+    },
+    {
+     "id": "g3c-r23",
+     "file": "sets/g3c-r23.json",
+     "title": "萤火虫为什么会发光",
+     "subtitle": "进阶·说明文（动物小常识）",
+     "kind": "reading",
+     "count": 8,
+     "unit": "R52"
+    },
+    {
+     "id": "g3c-r24",
+     "file": "sets/g3c-r24.json",
+     "title": "司马光",
+     "subtitle": "进阶·小古文（历史故事）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
     }
    ]
   },
@@ -6308,6 +10589,195 @@
      "kind": "cn",
      "unit": "TS5",
      "count": 11
+    },
+    {
+     "id": "g3sci-21",
+     "file": "sets/g3sci-21.json",
+     "title": "第1课 气温有多高",
+     "subtitle": "下册 第一单元 观测天气",
+     "kind": "cn",
+     "unit": "TS6",
+     "count": 10
+    },
+    {
+     "id": "g3sci-22",
+     "file": "sets/g3sci-22.json",
+     "title": "第2课 雨有多大",
+     "subtitle": "下册 第一单元 观测天气",
+     "kind": "cn",
+     "unit": "TS6",
+     "count": 10
+    },
+    {
+     "id": "g3sci-23",
+     "file": "sets/g3sci-23.json",
+     "title": "第3课 刮什么风",
+     "subtitle": "下册 第一单元 观测天气",
+     "kind": "cn",
+     "unit": "TS6",
+     "count": 10
+    },
+    {
+     "id": "g3sci-24",
+     "file": "sets/g3sci-24.json",
+     "title": "第4课 天气预报",
+     "subtitle": "下册 第一单元 观测天气",
+     "kind": "cn",
+     "unit": "TS6",
+     "count": 10
+    },
+    {
+     "id": "g3sci-25",
+     "file": "sets/g3sci-25.json",
+     "title": "第5课 种子发芽了",
+     "subtitle": "下册 第二单元 植物的一生",
+     "kind": "cn",
+     "unit": "TS7",
+     "count": 10
+    },
+    {
+     "id": "g3sci-26",
+     "file": "sets/g3sci-26.json",
+     "title": "第6课 幼苗长大了",
+     "subtitle": "下册 第二单元 植物的一生",
+     "kind": "cn",
+     "unit": "TS7",
+     "count": 10
+    },
+    {
+     "id": "g3sci-27",
+     "file": "sets/g3sci-27.json",
+     "title": "第7课 植物开花了",
+     "subtitle": "下册 第二单元 植物的一生",
+     "kind": "cn",
+     "unit": "TS7",
+     "count": 10
+    },
+    {
+     "id": "g3sci-28",
+     "file": "sets/g3sci-28.json",
+     "title": "第8课 植物结果了",
+     "subtitle": "下册 第二单元 植物的一生",
+     "kind": "cn",
+     "unit": "TS7",
+     "count": 10
+    },
+    {
+     "id": "g3sci-29",
+     "file": "sets/g3sci-29.json",
+     "title": "第9课 形态各异的植物",
+     "subtitle": "下册 第三单元 不同环境里的植物",
+     "kind": "cn",
+     "unit": "TS8",
+     "count": 10
+    },
+    {
+     "id": "g3sci-30",
+     "file": "sets/g3sci-30.json",
+     "title": "第10课 水里的植物",
+     "subtitle": "下册 第三单元 不同环境里的植物",
+     "kind": "cn",
+     "unit": "TS8",
+     "count": 10
+    },
+    {
+     "id": "g3sci-31",
+     "file": "sets/g3sci-31.json",
+     "title": "第11课 沙漠中的植物",
+     "subtitle": "下册 第三单元 不同环境里的植物",
+     "kind": "cn",
+     "unit": "TS8",
+     "count": 10
+    },
+    {
+     "id": "g3sci-32",
+     "file": "sets/g3sci-32.json",
+     "title": "第12课 石头上的植物",
+     "subtitle": "下册 第三单元 不同环境里的植物",
+     "kind": "cn",
+     "unit": "TS8",
+     "count": 10
+    },
+    {
+     "id": "g3sci-33",
+     "file": "sets/g3sci-33.json",
+     "title": "第13课 声音的产生",
+     "subtitle": "下册 第四单元 声音的奥秘",
+     "kind": "cn",
+     "unit": "TS9",
+     "count": 10
+    },
+    {
+     "id": "g3sci-34",
+     "file": "sets/g3sci-34.json",
+     "title": "第14课 声音的传播",
+     "subtitle": "下册 第四单元 声音的奥秘",
+     "kind": "cn",
+     "unit": "TS9",
+     "count": 10
+    },
+    {
+     "id": "g3sci-35",
+     "file": "sets/g3sci-35.json",
+     "title": "第15课 不同的声音",
+     "subtitle": "下册 第四单元 声音的奥秘",
+     "kind": "cn",
+     "unit": "TS9",
+     "count": 10
+    },
+    {
+     "id": "g3sci-36",
+     "file": "sets/g3sci-36.json",
+     "title": "第16课 保护听力",
+     "subtitle": "下册 第四单元 声音的奥秘",
+     "kind": "cn",
+     "unit": "TS9",
+     "count": 10
+    },
+    {
+     "id": "g3sci-37",
+     "file": "sets/g3sci-37.json",
+     "title": "第17课 人的呼吸器官",
+     "subtitle": "下册 第五单元 人的呼吸和消化",
+     "kind": "cn",
+     "unit": "TS10",
+     "count": 10
+    },
+    {
+     "id": "g3sci-38",
+     "file": "sets/g3sci-38.json",
+     "title": "第18课 测量脉搏和肺活量",
+     "subtitle": "下册 第五单元 人的呼吸和消化",
+     "kind": "cn",
+     "unit": "TS10",
+     "count": 10
+    },
+    {
+     "id": "g3sci-39",
+     "file": "sets/g3sci-39.json",
+     "title": "第19课 人的消化器官",
+     "subtitle": "下册 第五单元 人的呼吸和消化",
+     "kind": "cn",
+     "unit": "TS10",
+     "count": 10
+    },
+    {
+     "id": "g3sci-40",
+     "file": "sets/g3sci-40.json",
+     "title": "第20课 食物的作用",
+     "subtitle": "下册 第五单元 人的呼吸和消化",
+     "kind": "cn",
+     "unit": "TS10",
+     "count": 10
+    },
+    {
+     "id": "g3sci-41",
+     "file": "sets/g3sci-41.json",
+     "title": "像科学家那样",
+     "subtitle": "下册 专项学习",
+     "kind": "cn",
+     "unit": "TS11",
+     "count": 10
     }
    ]
   },
@@ -6496,6 +10966,60 @@
      "kind": "reading",
      "count": 8,
      "unit": "F4"
+    },
+    {
+     "id": "g5c-r13",
+     "file": "sets/g5c-r13.json",
+     "title": "巷口的早点铺",
+     "subtitle": "进阶·记叙文（人物与环境）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g5c-r14",
+     "file": "sets/g5c-r14.json",
+     "title": "一把雨伞",
+     "subtitle": "进阶·记叙文（成长）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g5c-r15",
+     "file": "sets/g5c-r15.json",
+     "title": "蚂蚁的“王国”",
+     "subtitle": "进阶·说明文（动物）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g5c-r16",
+     "file": "sets/g5c-r16.json",
+     "title": "云的家族",
+     "subtitle": "进阶·说明文（天气）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g5c-r17",
+     "file": "sets/g5c-r17.json",
+     "title": "说“坚持”",
+     "subtitle": "进阶·议论文（初步）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g5c-r18",
+     "file": "sets/g5c-r18.json",
+     "title": "刻舟求剑",
+     "subtitle": "进阶·小古文（寓言）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
     },
     {
      "id": "g5c-e1",
@@ -6721,6 +11245,150 @@
      "kind": "cn",
      "count": 9,
      "unit": "F0"
+    },
+    {
+     "id": "g5c-e11",
+     "file": "sets/g5c-e11.json",
+     "title": "《春晨的操场》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e12",
+     "file": "sets/g5c-e12.json",
+     "title": "《老屋的燕子》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e13",
+     "file": "sets/g5c-e13.json",
+     "title": "《母亲的灯》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e14",
+     "file": "sets/g5c-e14.json",
+     "title": "《雨巷里的伞》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e15",
+     "file": "sets/g5c-e15.json",
+     "title": "《赛龙舟》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e16",
+     "file": "sets/g5c-e16.json",
+     "title": "《晒谷场》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e17",
+     "file": "sets/g5c-e17.json",
+     "title": "《一场足球赛》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e18",
+     "file": "sets/g5c-e18.json",
+     "title": "《深夜的台灯》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e19",
+     "file": "sets/g5c-e19.json",
+     "title": "《冬日的暖阳》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-e20",
+     "file": "sets/g5c-e20.json",
+     "title": "《外婆的蒲扇》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g5c-r19",
+     "file": "sets/g5c-r19.json",
+     "title": "一棵柿子树",
+     "subtitle": "进阶·记叙文（童年趣事）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g5c-r20",
+     "file": "sets/g5c-r20.json",
+     "title": "外公的磨刀石",
+     "subtitle": "进阶·记叙文（做人做事）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g5c-r21",
+     "file": "sets/g5c-r21.json",
+     "title": "第一次独自坐公交",
+     "subtitle": "进阶·记叙文（成长）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g5c-r22",
+     "file": "sets/g5c-r22.json",
+     "title": "北斗七星找北极星",
+     "subtitle": "进阶·说明文（天文）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g5c-r23",
+     "file": "sets/g5c-r23.json",
+     "title": "珊瑚不是植物",
+     "subtitle": "进阶·说明文（海洋生物）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g5c-r24",
+     "file": "sets/g5c-r24.json",
+     "title": "叶公好龙",
+     "subtitle": "进阶·小古文（《新序》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
     }
    ]
   },
@@ -7099,6 +11767,60 @@
      "unit": "L8"
     },
     {
+     "id": "g6c-r13",
+     "file": "sets/g6c-r13.json",
+     "title": "校门口的修车师傅",
+     "subtitle": "进阶·记叙文（小人物）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g6c-r14",
+     "file": "sets/g6c-r14.json",
+     "title": "台灯下的约定",
+     "subtitle": "进阶·记叙文（亲情）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g6c-r15",
+     "file": "sets/g6c-r15.json",
+     "title": "月亮的“变脸”",
+     "subtitle": "进阶·说明文（天文常识）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g6c-r16",
+     "file": "sets/g6c-r16.json",
+     "title": "候鸟的“导航”",
+     "subtitle": "进阶·说明文（动物行为）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g6c-r17",
+     "file": "sets/g6c-r17.json",
+     "title": "勤能补拙",
+     "subtitle": "进阶·议论文（短论）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g6c-r18",
+     "file": "sets/g6c-r18.json",
+     "title": "狐假虎威",
+     "subtitle": "进阶·小古文（寓言）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
+    },
+    {
      "id": "g6c-e1",
      "file": "sets/g6c-e1.json",
      "title": "《秋天的银杏》",
@@ -7340,6 +12062,150 @@
      "kind": "cn",
      "count": 10,
      "unit": "L0"
+    },
+    {
+     "id": "g6c-e11",
+     "file": "sets/g6c-e11.json",
+     "title": "《春风里的告别》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e12",
+     "file": "sets/g6c-e12.json",
+     "title": "《母亲的白发》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e13",
+     "file": "sets/g6c-e13.json",
+     "title": "《雨夜的路灯》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e14",
+     "file": "sets/g6c-e14.json",
+     "title": "《老街》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e15",
+     "file": "sets/g6c-e15.json",
+     "title": "《毕业季的合影》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e16",
+     "file": "sets/g6c-e16.json",
+     "title": "《一碗阳春面》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e17",
+     "file": "sets/g6c-e17.json",
+     "title": "《夏日的蝉声》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e18",
+     "file": "sets/g6c-e18.json",
+     "title": "《故乡的桥》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e19",
+     "file": "sets/g6c-e19.json",
+     "title": "《初冬的炊烟》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-e20",
+     "file": "sets/g6c-e20.json",
+     "title": "《我的小书房》",
+     "subtitle": "听美文 · 学好词好句",
+     "kind": "essay",
+     "count": 5,
+     "unit": "E"
+    },
+    {
+     "id": "g6c-r19",
+     "file": "sets/g6c-r19.json",
+     "title": "向日葵的约定",
+     "subtitle": "进阶·记叙文（成长）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g6c-r20",
+     "file": "sets/g6c-r20.json",
+     "title": "老街的钟表匠",
+     "subtitle": "进阶·记叙文（人物）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g6c-r21",
+     "file": "sets/g6c-r21.json",
+     "title": "一次失败的演讲",
+     "subtitle": "进阶·记叙文（勇气）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g6c-r22",
+     "file": "sets/g6c-r22.json",
+     "title": "回声是怎么回事",
+     "subtitle": "进阶·说明文（声音）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g6c-r23",
+     "file": "sets/g6c-r23.json",
+     "title": "水的三种“模样”",
+     "subtitle": "进阶·说明文（科学）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g6c-r24",
+     "file": "sets/g6c-r24.json",
+     "title": "鹬蚌相争",
+     "subtitle": "进阶·小古文（《战国策》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
     }
    ]
   },
@@ -7716,6 +12582,177 @@
      "kind": "cn",
      "count": 12,
      "unit": "JH8"
+    },
+    {
+     "id": "g8hist-23",
+     "file": "sets/g8hist-23.json",
+     "title": "第1课 中华人民共和国成立",
+     "subtitle": "八下 第一单元 中华人民共和国的成立和巩固",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH9"
+    },
+    {
+     "id": "g8hist-24",
+     "file": "sets/g8hist-24.json",
+     "title": "第2课 抗美援朝",
+     "subtitle": "八下 第一单元 中华人民共和国的成立和巩固",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH9"
+    },
+    {
+     "id": "g8hist-25",
+     "file": "sets/g8hist-25.json",
+     "title": "第3课 土地改革",
+     "subtitle": "八下 第一单元 中华人民共和国的成立和巩固",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH9"
+    },
+    {
+     "id": "g8hist-26",
+     "file": "sets/g8hist-26.json",
+     "title": "第4课 新中国工业化的起步和人民代表大会制度的确立",
+     "subtitle": "八下 第一单元 中华人民共和国的成立和巩固",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH9"
+    },
+    {
+     "id": "g8hist-27",
+     "file": "sets/g8hist-27.json",
+     "title": "第5课 三大改造",
+     "subtitle": "八下 第二单元 社会主义制度的建立与社会主义建设的探索",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH10"
+    },
+    {
+     "id": "g8hist-28",
+     "file": "sets/g8hist-28.json",
+     "title": "第6课 艰辛探索与建设成就",
+     "subtitle": "八下 第二单元 社会主义制度的建立与社会主义建设的探索",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH10"
+    },
+    {
+     "id": "g8hist-29",
+     "file": "sets/g8hist-29.json",
+     "title": "第7课 伟大的历史转折",
+     "subtitle": "八下 第三单元 中国特色社会主义道路",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH11"
+    },
+    {
+     "id": "g8hist-30",
+     "file": "sets/g8hist-30.json",
+     "title": "第8课 经济体制改革",
+     "subtitle": "八下 第三单元 中国特色社会主义道路",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH11"
+    },
+    {
+     "id": "g8hist-31",
+     "file": "sets/g8hist-31.json",
+     "title": "第9课 对外开放",
+     "subtitle": "八下 第三单元 中国特色社会主义道路",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH11"
+    },
+    {
+     "id": "g8hist-32",
+     "file": "sets/g8hist-32.json",
+     "title": "第10课 建设中国特色社会主义",
+     "subtitle": "八下 第三单元 中国特色社会主义道路",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH11"
+    },
+    {
+     "id": "g8hist-33",
+     "file": "sets/g8hist-33.json",
+     "title": "第11课 为实现中国梦而努力奋斗",
+     "subtitle": "八下 第三单元 中国特色社会主义道路",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH11"
+    },
+    {
+     "id": "g8hist-34",
+     "file": "sets/g8hist-34.json",
+     "title": "第12课 民族大团结",
+     "subtitle": "八下 第四单元 民族团结与祖国统一",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH12"
+    },
+    {
+     "id": "g8hist-35",
+     "file": "sets/g8hist-35.json",
+     "title": "第13课 香港和澳门回归祖国",
+     "subtitle": "八下 第四单元 民族团结与祖国统一",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH12"
+    },
+    {
+     "id": "g8hist-36",
+     "file": "sets/g8hist-36.json",
+     "title": "第14课 海峡两岸的交往",
+     "subtitle": "八下 第四单元 民族团结与祖国统一",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH12"
+    },
+    {
+     "id": "g8hist-37",
+     "file": "sets/g8hist-37.json",
+     "title": "第15课 钢铁长城",
+     "subtitle": "八下 第五单元 国防建设与外交成就",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH13"
+    },
+    {
+     "id": "g8hist-38",
+     "file": "sets/g8hist-38.json",
+     "title": "第16课 独立自主的和平外交",
+     "subtitle": "八下 第五单元 国防建设与外交成就",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH13"
+    },
+    {
+     "id": "g8hist-39",
+     "file": "sets/g8hist-39.json",
+     "title": "第17课 外交事业的发展",
+     "subtitle": "八下 第五单元 国防建设与外交成就",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH13"
+    },
+    {
+     "id": "g8hist-40",
+     "file": "sets/g8hist-40.json",
+     "title": "第18课 科技文化成就",
+     "subtitle": "八下 第六单元 科技文化与社会生活",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH14"
+    },
+    {
+     "id": "g8hist-41",
+     "file": "sets/g8hist-41.json",
+     "title": "第19课 社会生活的变迁",
+     "subtitle": "八下 第六单元 科技文化与社会生活",
+     "kind": "cn",
+     "count": 10,
+     "unit": "JH14"
     }
    ]
   },
@@ -8182,6 +13219,186 @@
      "kind": "cn",
      "count": 10,
      "unit": "WL5"
+    },
+    {
+     "id": "g8phy-26",
+     "file": "sets/g8phy-26.json",
+     "title": "第1节 物体的质量",
+     "subtitle": "第六章 物质的物理属性",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL6"
+    },
+    {
+     "id": "g8phy-27",
+     "file": "sets/g8phy-27.json",
+     "title": "第2节 测量物体的质量",
+     "subtitle": "第六章 物质的物理属性",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL6"
+    },
+    {
+     "id": "g8phy-28",
+     "file": "sets/g8phy-28.json",
+     "title": "第3节 物质的密度",
+     "subtitle": "第六章 物质的物理属性",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL6"
+    },
+    {
+     "id": "g8phy-29",
+     "file": "sets/g8phy-29.json",
+     "title": "第4节 密度知识的应用",
+     "subtitle": "第六章 物质的物理属性",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL6"
+    },
+    {
+     "id": "g8phy-30",
+     "file": "sets/g8phy-30.json",
+     "title": "第5节 物质的物理属性",
+     "subtitle": "第六章 物质的物理属性",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL6"
+    },
+    {
+     "id": "g8phy-31",
+     "file": "sets/g8phy-31.json",
+     "title": "第1节 走进分子世界",
+     "subtitle": "第七章 从粒子到宇宙",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL7"
+    },
+    {
+     "id": "g8phy-32",
+     "file": "sets/g8phy-32.json",
+     "title": "第2节 静电现象",
+     "subtitle": "第七章 从粒子到宇宙",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL7"
+    },
+    {
+     "id": "g8phy-33",
+     "file": "sets/g8phy-33.json",
+     "title": "第3节 探索更小的微粒",
+     "subtitle": "第七章 从粒子到宇宙",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL7"
+    },
+    {
+     "id": "g8phy-34",
+     "file": "sets/g8phy-34.json",
+     "title": "第4节 宇宙探秘",
+     "subtitle": "第七章 从粒子到宇宙",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL7"
+    },
+    {
+     "id": "g8phy-35",
+     "file": "sets/g8phy-35.json",
+     "title": "第1节 力 弹力",
+     "subtitle": "第八章 力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL8"
+    },
+    {
+     "id": "g8phy-36",
+     "file": "sets/g8phy-36.json",
+     "title": "第2节 重力 力的示意图",
+     "subtitle": "第八章 力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL8"
+    },
+    {
+     "id": "g8phy-37",
+     "file": "sets/g8phy-37.json",
+     "title": "第3节 摩擦力",
+     "subtitle": "第八章 力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL8"
+    },
+    {
+     "id": "g8phy-38",
+     "file": "sets/g8phy-38.json",
+     "title": "第1节 二力平衡",
+     "subtitle": "第九章 力与运动",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL9"
+    },
+    {
+     "id": "g8phy-39",
+     "file": "sets/g8phy-39.json",
+     "title": "第2节 牛顿第一定律",
+     "subtitle": "第九章 力与运动",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL9"
+    },
+    {
+     "id": "g8phy-40",
+     "file": "sets/g8phy-40.json",
+     "title": "第3节 力与运动的关系",
+     "subtitle": "第九章 力与运动",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL9"
+    },
+    {
+     "id": "g8phy-41",
+     "file": "sets/g8phy-41.json",
+     "title": "第1节 压强",
+     "subtitle": "第十章 压强和浮力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL10"
+    },
+    {
+     "id": "g8phy-42",
+     "file": "sets/g8phy-42.json",
+     "title": "第2节 液体的压强",
+     "subtitle": "第十章 压强和浮力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL10"
+    },
+    {
+     "id": "g8phy-43",
+     "file": "sets/g8phy-43.json",
+     "title": "第3节 气体的压强",
+     "subtitle": "第十章 压强和浮力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL10"
+    },
+    {
+     "id": "g8phy-44",
+     "file": "sets/g8phy-44.json",
+     "title": "第4节 浮力",
+     "subtitle": "第十章 压强和浮力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL10"
+    },
+    {
+     "id": "g8phy-45",
+     "file": "sets/g8phy-45.json",
+     "title": "第5节 物体的浮与沉",
+     "subtitle": "第十章 压强和浮力",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL10"
     }
    ]
   },
@@ -8748,6 +13965,213 @@
      "unit": "YW7"
     },
     {
+     "id": "g8chinese-34",
+     "file": "sets/g8chinese-34.json",
+     "title": "第1课 社戏",
+     "subtitle": "八下 第一单元 小说与现代诗",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B1"
+    },
+    {
+     "id": "g8chinese-35",
+     "file": "sets/g8chinese-35.json",
+     "title": "第2课 回延安",
+     "subtitle": "八下 第一单元 小说与现代诗",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B1"
+    },
+    {
+     "id": "g8chinese-36",
+     "file": "sets/g8chinese-36.json",
+     "title": "第4课 安塞腰鼓",
+     "subtitle": "八下 第一单元 小说与现代诗",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B1"
+    },
+    {
+     "id": "g8chinese-37",
+     "file": "sets/g8chinese-37.json",
+     "title": "第5课 大自然的语言",
+     "subtitle": "八下 第二单元 科学小品",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B2"
+    },
+    {
+     "id": "g8chinese-38",
+     "file": "sets/g8chinese-38.json",
+     "title": "第6课 阿西莫夫短文两篇",
+     "subtitle": "八下 第二单元 科学小品",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B2"
+    },
+    {
+     "id": "g8chinese-39",
+     "file": "sets/g8chinese-39.json",
+     "title": "第7课 大雁归来",
+     "subtitle": "八下 第二单元 科学小品",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B2"
+    },
+    {
+     "id": "g8chinese-40",
+     "file": "sets/g8chinese-40.json",
+     "title": "第9课 桃花源记",
+     "subtitle": "八下 第三单元 文言文与诗经",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B3"
+    },
+    {
+     "id": "g8chinese-41",
+     "file": "sets/g8chinese-41.json",
+     "title": "第10课 小石潭记",
+     "subtitle": "八下 第三单元 文言文与诗经",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B3"
+    },
+    {
+     "id": "g8chinese-42",
+     "file": "sets/g8chinese-42.json",
+     "title": "第11课 核舟记",
+     "subtitle": "八下 第三单元 文言文与诗经",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B3"
+    },
+    {
+     "id": "g8chinese-43",
+     "file": "sets/g8chinese-43.json",
+     "title": "第12课 诗经二首",
+     "subtitle": "八下 第三单元 文言文与诗经",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B3"
+    },
+    {
+     "id": "g8chinese-44",
+     "file": "sets/g8chinese-44.json",
+     "title": "第13课 最后一次讲演",
+     "subtitle": "八下 第四单元 演讲词",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B4"
+    },
+    {
+     "id": "g8chinese-45",
+     "file": "sets/g8chinese-45.json",
+     "title": "第14课 应有格物致知的精神",
+     "subtitle": "八下 第四单元 演讲词",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B4"
+    },
+    {
+     "id": "g8chinese-46",
+     "file": "sets/g8chinese-46.json",
+     "title": "第15课 我一生中的重要抉择",
+     "subtitle": "八下 第四单元 演讲词",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B4"
+    },
+    {
+     "id": "g8chinese-47",
+     "file": "sets/g8chinese-47.json",
+     "title": "第16课 庆祝奥林匹克运动复兴二十五周年",
+     "subtitle": "八下 第四单元 演讲词",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B4"
+    },
+    {
+     "id": "g8chinese-48",
+     "file": "sets/g8chinese-48.json",
+     "title": "第17课 壶口瀑布",
+     "subtitle": "八下 第五单元 游记与散文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B5"
+    },
+    {
+     "id": "g8chinese-49",
+     "file": "sets/g8chinese-49.json",
+     "title": "第18课 在长江源头各拉丹冬",
+     "subtitle": "八下 第五单元 游记与散文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B5"
+    },
+    {
+     "id": "g8chinese-50",
+     "file": "sets/g8chinese-50.json",
+     "title": "第20课 一滴水经过丽江",
+     "subtitle": "八下 第五单元 游记与散文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B5"
+    },
+    {
+     "id": "g8chinese-51",
+     "file": "sets/g8chinese-51.json",
+     "title": "第21课 庄子二则",
+     "subtitle": "八下 第六单元 古诗文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B6"
+    },
+    {
+     "id": "g8chinese-52",
+     "file": "sets/g8chinese-52.json",
+     "title": "第22课 礼记二则",
+     "subtitle": "八下 第六单元 古诗文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B6"
+    },
+    {
+     "id": "g8chinese-53",
+     "file": "sets/g8chinese-53.json",
+     "title": "第23课 马说",
+     "subtitle": "八下 第六单元 古诗文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B6"
+    },
+    {
+     "id": "g8chinese-54",
+     "file": "sets/g8chinese-54.json",
+     "title": "第24课 唐诗三首",
+     "subtitle": "八下 第六单元 古诗文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B6"
+    },
+    {
+     "id": "g8chinese-55",
+     "file": "sets/g8chinese-55.json",
+     "title": "《傅雷家书》",
+     "subtitle": "八下 名著导读",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B7"
+    },
+    {
+     "id": "g8chinese-56",
+     "file": "sets/g8chinese-56.json",
+     "title": "《钢铁是怎样炼成的》",
+     "subtitle": "八下 名著导读",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW8B7"
+    },
+    {
      "id": "g8c-r1",
      "file": "sets/g8c-r1.json",
      "title": "六十八分",
@@ -8926,6 +14350,302 @@
      "kind": "reading",
      "count": 6,
      "unit": "YWR"
+    },
+    {
+     "id": "g8c-r21",
+     "file": "sets/g8c-r21.json",
+     "title": "父亲的算盘",
+     "subtitle": "进阶·记叙文（细节描写）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g8c-r22",
+     "file": "sets/g8c-r22.json",
+     "title": "独自远行",
+     "subtitle": "进阶·记叙文（成长感悟）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g8c-r23",
+     "file": "sets/g8c-r23.json",
+     "title": "邻座",
+     "subtitle": "进阶·记叙文（人物与对话）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R51"
+    },
+    {
+     "id": "g8c-r24",
+     "file": "sets/g8c-r24.json",
+     "title": "树木的年轮",
+     "subtitle": "进阶·说明文（事理说明）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g8c-r25",
+     "file": "sets/g8c-r25.json",
+     "title": "彩虹是怎样形成的",
+     "subtitle": "进阶·说明文（科学原理）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R52"
+    },
+    {
+     "id": "g8c-r26",
+     "file": "sets/g8c-r26.json",
+     "title": "说“细节”",
+     "subtitle": "进阶·议论文（论证方法）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g8c-r27",
+     "file": "sets/g8c-r27.json",
+     "title": "自信与谦虚",
+     "subtitle": "进阶·议论文（辩证思维）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R53"
+    },
+    {
+     "id": "g8c-r28",
+     "file": "sets/g8c-r28.json",
+     "title": "扁鹊见蔡桓公",
+     "subtitle": "进阶·文言文（防微杜渐）",
+     "kind": "reading",
+     "count": 9,
+     "unit": "R54"
+    },
+    {
+     "id": "g8c-r29",
+     "file": "sets/g8c-r29.json",
+     "title": "同桌",
+     "subtitle": "进阶·记叙文（人物与友情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g8c-r30",
+     "file": "sets/g8c-r30.json",
+     "title": "第一次下厨",
+     "subtitle": "进阶·记叙文（描写与感悟）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g8c-r31",
+     "file": "sets/g8c-r31.json",
+     "title": "会“说话”的蜜蜂",
+     "subtitle": "进阶·说明文（动物行为）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g8c-r32",
+     "file": "sets/g8c-r32.json",
+     "title": "一粒种子的旅行",
+     "subtitle": "进阶·说明文（植物传播）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g8c-r33",
+     "file": "sets/g8c-r33.json",
+     "title": "坚持的力量",
+     "subtitle": "进阶·议论文（论证方法）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g8c-r34",
+     "file": "sets/g8c-r34.json",
+     "title": "郑人买履",
+     "subtitle": "进阶·文言文（《韩非子》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
+    }
+   ]
+  },
+  {
+   "id": "g8moxie",
+   "title": "古诗文默写",
+   "icon": "✍️",
+   "desc": "八年级古诗文，按篇默写",
+   "sets": [
+    {
+     "id": "g8moxie-1",
+     "file": "sets/g8moxie-1.json",
+     "title": "默写 使至塞上",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M81",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-2",
+     "file": "sets/g8moxie-2.json",
+     "title": "默写 黄鹤楼",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M82",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-3",
+     "file": "sets/g8moxie-3.json",
+     "title": "默写 钱塘湖春行",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M83",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-4",
+     "file": "sets/g8moxie-4.json",
+     "title": "默写 渡荆门送别",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M84",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-5",
+     "file": "sets/g8moxie-5.json",
+     "title": "默写 野望",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M85",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-6",
+     "file": "sets/g8moxie-6.json",
+     "title": "默写 答谢中书书",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M86",
+     "count": 7
+    },
+    {
+     "id": "g8moxie-7",
+     "file": "sets/g8moxie-7.json",
+     "title": "默写 记承天寺夜游",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M87",
+     "count": 5
+    },
+    {
+     "id": "g8moxie-8",
+     "file": "sets/g8moxie-8.json",
+     "title": "默写 三峡",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "unit": "M88",
+     "count": 8
+    },
+    {
+     "id": "g8moxie-9",
+     "file": "sets/g8moxie-9.json",
+     "title": "默写 关雎",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M89"
+    },
+    {
+     "id": "g8moxie-10",
+     "file": "sets/g8moxie-10.json",
+     "title": "默写 蒹葭",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M810"
+    },
+    {
+     "id": "g8moxie-11",
+     "file": "sets/g8moxie-11.json",
+     "title": "默写 桃花源记",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M811"
+    },
+    {
+     "id": "g8moxie-12",
+     "file": "sets/g8moxie-12.json",
+     "title": "默写 小石潭记",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M812"
+    },
+    {
+     "id": "g8moxie-13",
+     "file": "sets/g8moxie-13.json",
+     "title": "默写 马说",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M813"
+    },
+    {
+     "id": "g8moxie-14",
+     "file": "sets/g8moxie-14.json",
+     "title": "默写 石壕吏",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M814"
+    },
+    {
+     "id": "g8moxie-15",
+     "file": "sets/g8moxie-15.json",
+     "title": "默写 茅屋为秋风所破歌",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M815"
+    },
+    {
+     "id": "g8moxie-16",
+     "file": "sets/g8moxie-16.json",
+     "title": "默写 卖炭翁",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M816"
+    },
+    {
+     "id": "g8moxie-17",
+     "file": "sets/g8moxie-17.json",
+     "title": "默写 虽有嘉肴",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M817"
+    },
+    {
+     "id": "g8moxie-18",
+     "file": "sets/g8moxie-18.json",
+     "title": "默写 大道之行也",
+     "subtitle": "八年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "M818"
     }
    ]
   },
@@ -9249,6 +14969,240 @@
      "kind": "cn",
      "count": 10,
      "unit": "YW97"
+    },
+    {
+     "id": "g9chinese-36",
+     "file": "sets/g9chinese-36.json",
+     "title": "第1课 祖国啊，我亲爱的祖国",
+     "subtitle": "九下 第一单元 诗歌",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B1"
+    },
+    {
+     "id": "g9chinese-37",
+     "file": "sets/g9chinese-37.json",
+     "title": "第2课 梅岭三章",
+     "subtitle": "九下 第一单元 诗歌",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B1"
+    },
+    {
+     "id": "g9chinese-38",
+     "file": "sets/g9chinese-38.json",
+     "title": "第4课 海燕",
+     "subtitle": "九下 第一单元 诗歌",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B1"
+    },
+    {
+     "id": "g9chinese-39",
+     "file": "sets/g9chinese-39.json",
+     "title": "第5课 孔乙己",
+     "subtitle": "九下 第二单元 小说",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B2"
+    },
+    {
+     "id": "g9chinese-40",
+     "file": "sets/g9chinese-40.json",
+     "title": "第6课 变色龙",
+     "subtitle": "九下 第二单元 小说",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B2"
+    },
+    {
+     "id": "g9chinese-41",
+     "file": "sets/g9chinese-41.json",
+     "title": "第9课 鱼我所欲也",
+     "subtitle": "九下 第三单元 文言文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B3"
+    },
+    {
+     "id": "g9chinese-42",
+     "file": "sets/g9chinese-42.json",
+     "title": "第10课 唐雎不辱使命",
+     "subtitle": "九下 第三单元 文言文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B3"
+    },
+    {
+     "id": "g9chinese-43",
+     "file": "sets/g9chinese-43.json",
+     "title": "第11课 送东阳马生序",
+     "subtitle": "九下 第三单元 文言文",
+     "kind": "cn",
+     "count": 10,
+     "unit": "YW9B3"
+    },
+    {
+     "id": "g9c-r1",
+     "file": "sets/g9c-r1.json",
+     "title": "补鞋匠老周",
+     "subtitle": "进阶·记叙文（细节描写）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r2",
+     "file": "sets/g9c-r2.json",
+     "title": "雨夜的伞",
+     "subtitle": "进阶·记叙文（小事见情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r3",
+     "file": "sets/g9c-r3.json",
+     "title": "祖父的菜园",
+     "subtitle": "进阶·记叙文（借物抒情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r4",
+     "file": "sets/g9c-r4.json",
+     "title": "月亮为什么会“变脸”",
+     "subtitle": "进阶·说明文（月相）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g9c-r5",
+     "file": "sets/g9c-r5.json",
+     "title": "读书的“无用”之用",
+     "subtitle": "进阶·议论文（论证方法）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g9c-r6",
+     "file": "sets/g9c-r6.json",
+     "title": "杨震拒金",
+     "subtitle": "进阶·文言文（《后汉书》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
+    },
+    {
+     "id": "g9c-r7",
+     "file": "sets/g9c-r7.json",
+     "title": "老屋的钟",
+     "subtitle": "进阶·记叙文（借物写情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r8",
+     "file": "sets/g9c-r8.json",
+     "title": "考场外的父亲",
+     "subtitle": "进阶·记叙文（细节中的亲情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r9",
+     "file": "sets/g9c-r9.json",
+     "title": "二十四节气",
+     "subtitle": "进阶·说明文（传统文化）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g9c-r10",
+     "file": "sets/g9c-r10.json",
+     "title": "允许自己“慢”一点",
+     "subtitle": "进阶·议论文（论据与结构）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g9c-r11",
+     "file": "sets/g9c-r11.json",
+     "title": "学会倾听",
+     "subtitle": "进阶·议论文（对比论证）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g9c-r12",
+     "file": "sets/g9c-r12.json",
+     "title": "孙叔敖杀两头蛇",
+     "subtitle": "进阶·文言文（《新序》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
+    },
+    {
+     "id": "g9c-r13",
+     "file": "sets/g9c-r13.json",
+     "title": "父亲的旧自行车",
+     "subtitle": "进阶·记叙文（亲情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r14",
+     "file": "sets/g9c-r14.json",
+     "title": "外婆的针线筐",
+     "subtitle": "进阶·记叙文（亲情）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R51"
+    },
+    {
+     "id": "g9c-r15",
+     "file": "sets/g9c-r15.json",
+     "title": "潮汐：海洋的呼吸",
+     "subtitle": "进阶·说明文（地理）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g9c-r16",
+     "file": "sets/g9c-r16.json",
+     "title": "指南针的故事",
+     "subtitle": "进阶·说明文（科技史）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R52"
+    },
+    {
+     "id": "g9c-r17",
+     "file": "sets/g9c-r17.json",
+     "title": "宽容是一种智慧",
+     "subtitle": "进阶·议论文（品德）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R53"
+    },
+    {
+     "id": "g9c-r18",
+     "file": "sets/g9c-r18.json",
+     "title": "杨布打狗",
+     "subtitle": "进阶·文言文（《列子》）",
+     "kind": "reading",
+     "count": 10,
+     "unit": "R54"
     }
    ]
   },
@@ -9419,6 +15373,132 @@
      "kind": "cn",
      "count": 10,
      "unit": "WL94"
+    },
+    {
+     "id": "g9phy-19",
+     "file": "sets/g9phy-19.json",
+     "title": "第1节 电能表与电功",
+     "subtitle": "第十五章 电功和电热",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL95"
+    },
+    {
+     "id": "g9phy-20",
+     "file": "sets/g9phy-20.json",
+     "title": "第2节 电功率",
+     "subtitle": "第十五章 电功和电热",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL95"
+    },
+    {
+     "id": "g9phy-21",
+     "file": "sets/g9phy-21.json",
+     "title": "第3节 电热器 电流的热效应",
+     "subtitle": "第十五章 电功和电热",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL95"
+    },
+    {
+     "id": "g9phy-22",
+     "file": "sets/g9phy-22.json",
+     "title": "第4节 家庭电路与安全用电",
+     "subtitle": "第十五章 电功和电热",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL95"
+    },
+    {
+     "id": "g9phy-23",
+     "file": "sets/g9phy-23.json",
+     "title": "第1节 磁体与磁场",
+     "subtitle": "第十六章 电磁转换",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL96"
+    },
+    {
+     "id": "g9phy-24",
+     "file": "sets/g9phy-24.json",
+     "title": "第2节 电流的磁场",
+     "subtitle": "第十六章 电磁转换",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL96"
+    },
+    {
+     "id": "g9phy-25",
+     "file": "sets/g9phy-25.json",
+     "title": "第3节 电磁铁与自动控制",
+     "subtitle": "第十六章 电磁转换",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL96"
+    },
+    {
+     "id": "g9phy-26",
+     "file": "sets/g9phy-26.json",
+     "title": "第4节 电磁感应 发电机",
+     "subtitle": "第十六章 电磁转换",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL96"
+    },
+    {
+     "id": "g9phy-27",
+     "file": "sets/g9phy-27.json",
+     "title": "第5节 磁场对电流的作用 电动机",
+     "subtitle": "第十六章 电磁转换",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL96"
+    },
+    {
+     "id": "g9phy-28",
+     "file": "sets/g9phy-28.json",
+     "title": "第1节 电磁波",
+     "subtitle": "第十七章 电磁波与现代通信",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL97"
+    },
+    {
+     "id": "g9phy-29",
+     "file": "sets/g9phy-29.json",
+     "title": "第2节 现代通信",
+     "subtitle": "第十七章 电磁波与现代通信",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL97"
+    },
+    {
+     "id": "g9phy-30",
+     "file": "sets/g9phy-30.json",
+     "title": "第1节 能源",
+     "subtitle": "第十八章 能源与可持续发展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL98"
+    },
+    {
+     "id": "g9phy-31",
+     "file": "sets/g9phy-31.json",
+     "title": "第2节 核能 太阳能",
+     "subtitle": "第十八章 能源与可持续发展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL98"
+    },
+    {
+     "id": "g9phy-32",
+     "file": "sets/g9phy-32.json",
+     "title": "第3节 能源与可持续发展",
+     "subtitle": "第十八章 能源与可持续发展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "WL98"
     }
    ]
   },
@@ -9625,6 +15705,204 @@
      "kind": "cn",
      "count": 10,
      "unit": "LS97"
+    },
+    {
+     "id": "g9hist-23",
+     "file": "sets/g9hist-23.json",
+     "title": "第1课 殖民地人民的反抗斗争",
+     "subtitle": "九下 第一单元 殖民地人民的反抗与资本主义制度的扩展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS98"
+    },
+    {
+     "id": "g9hist-24",
+     "file": "sets/g9hist-24.json",
+     "title": "第2课 俄国的改革",
+     "subtitle": "九下 第一单元 殖民地人民的反抗与资本主义制度的扩展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS98"
+    },
+    {
+     "id": "g9hist-25",
+     "file": "sets/g9hist-25.json",
+     "title": "第3课 美国内战",
+     "subtitle": "九下 第一单元 殖民地人民的反抗与资本主义制度的扩展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS98"
+    },
+    {
+     "id": "g9hist-26",
+     "file": "sets/g9hist-26.json",
+     "title": "第4课 日本明治维新",
+     "subtitle": "九下 第一单元 殖民地人民的反抗与资本主义制度的扩展",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS98"
+    },
+    {
+     "id": "g9hist-27",
+     "file": "sets/g9hist-27.json",
+     "title": "第5课 第二次工业革命",
+     "subtitle": "九下 第二单元 第二次工业革命和近代科学文化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS99"
+    },
+    {
+     "id": "g9hist-28",
+     "file": "sets/g9hist-28.json",
+     "title": "第6课 工业化国家的社会变化",
+     "subtitle": "九下 第二单元 第二次工业革命和近代科学文化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS99"
+    },
+    {
+     "id": "g9hist-29",
+     "file": "sets/g9hist-29.json",
+     "title": "第7课 近代科学和文化",
+     "subtitle": "九下 第二单元 第二次工业革命和近代科学文化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS99"
+    },
+    {
+     "id": "g9hist-30",
+     "file": "sets/g9hist-30.json",
+     "title": "第8课 第一次世界大战",
+     "subtitle": "九下 第三单元 第一次世界大战和战后初期的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS100"
+    },
+    {
+     "id": "g9hist-31",
+     "file": "sets/g9hist-31.json",
+     "title": "第9课 列宁与十月革命",
+     "subtitle": "九下 第三单元 第一次世界大战和战后初期的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS100"
+    },
+    {
+     "id": "g9hist-32",
+     "file": "sets/g9hist-32.json",
+     "title": "第10课 《凡尔赛条约》和《九国公约》",
+     "subtitle": "九下 第三单元 第一次世界大战和战后初期的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS100"
+    },
+    {
+     "id": "g9hist-33",
+     "file": "sets/g9hist-33.json",
+     "title": "第11课 苏联的社会主义建设",
+     "subtitle": "九下 第三单元 第一次世界大战和战后初期的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS100"
+    },
+    {
+     "id": "g9hist-34",
+     "file": "sets/g9hist-34.json",
+     "title": "第12课 亚非拉民族民主运动的高涨",
+     "subtitle": "九下 第三单元 第一次世界大战和战后初期的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS100"
+    },
+    {
+     "id": "g9hist-35",
+     "file": "sets/g9hist-35.json",
+     "title": "第13课 罗斯福新政",
+     "subtitle": "九下 第四单元 经济大危机和第二次世界大战",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS101"
+    },
+    {
+     "id": "g9hist-36",
+     "file": "sets/g9hist-36.json",
+     "title": "第14课 法西斯国家的侵略扩张",
+     "subtitle": "九下 第四单元 经济大危机和第二次世界大战",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS101"
+    },
+    {
+     "id": "g9hist-37",
+     "file": "sets/g9hist-37.json",
+     "title": "第15课 第二次世界大战",
+     "subtitle": "九下 第四单元 经济大危机和第二次世界大战",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS101"
+    },
+    {
+     "id": "g9hist-38",
+     "file": "sets/g9hist-38.json",
+     "title": "第16课 冷战",
+     "subtitle": "九下 第五单元 二战后的世界变化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS102"
+    },
+    {
+     "id": "g9hist-39",
+     "file": "sets/g9hist-39.json",
+     "title": "第17课 二战后资本主义的新变化",
+     "subtitle": "九下 第五单元 二战后的世界变化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS102"
+    },
+    {
+     "id": "g9hist-40",
+     "file": "sets/g9hist-40.json",
+     "title": "第18课 社会主义的发展与挫折",
+     "subtitle": "九下 第五单元 二战后的世界变化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS102"
+    },
+    {
+     "id": "g9hist-41",
+     "file": "sets/g9hist-41.json",
+     "title": "第19课 亚非拉国家的新发展",
+     "subtitle": "九下 第五单元 二战后的世界变化",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS102"
+    },
+    {
+     "id": "g9hist-42",
+     "file": "sets/g9hist-42.json",
+     "title": "第20课 联合国与世界贸易组织",
+     "subtitle": "九下 第六单元 走向和平发展的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS103"
+    },
+    {
+     "id": "g9hist-43",
+     "file": "sets/g9hist-43.json",
+     "title": "第21课 冷战后的世界格局",
+     "subtitle": "九下 第六单元 走向和平发展的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS103"
+    },
+    {
+     "id": "g9hist-44",
+     "file": "sets/g9hist-44.json",
+     "title": "第22课 不断发展的现代社会",
+     "subtitle": "九下 第六单元 走向和平发展的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "LS103"
     }
    ]
   },
@@ -9849,6 +16127,114 @@
      "kind": "cn",
      "count": 10,
      "unit": "DF94"
+    },
+    {
+     "id": "g9poli-25",
+     "file": "sets/g9poli-25.json",
+     "title": "第1课 开放互动的世界",
+     "subtitle": "九下 第一单元 我们共同的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF95"
+    },
+    {
+     "id": "g9poli-26",
+     "file": "sets/g9poli-26.json",
+     "title": "第1课 复杂多变的关系",
+     "subtitle": "九下 第一单元 我们共同的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF95"
+    },
+    {
+     "id": "g9poli-27",
+     "file": "sets/g9poli-27.json",
+     "title": "第2课 推动和平与发展",
+     "subtitle": "九下 第一单元 我们共同的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF95"
+    },
+    {
+     "id": "g9poli-28",
+     "file": "sets/g9poli-28.json",
+     "title": "第2课 谋求互利共赢",
+     "subtitle": "九下 第一单元 我们共同的世界",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF95"
+    },
+    {
+     "id": "g9poli-29",
+     "file": "sets/g9poli-29.json",
+     "title": "第3课 中国担当",
+     "subtitle": "九下 第二单元 世界舞台上的中国",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF96"
+    },
+    {
+     "id": "g9poli-30",
+     "file": "sets/g9poli-30.json",
+     "title": "第3课 世界舞台上的中国",
+     "subtitle": "九下 第二单元 世界舞台上的中国",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF96"
+    },
+    {
+     "id": "g9poli-31",
+     "file": "sets/g9poli-31.json",
+     "title": "第4课 中国的机遇与挑战",
+     "subtitle": "九下 第二单元 世界舞台上的中国",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF96"
+    },
+    {
+     "id": "g9poli-32",
+     "file": "sets/g9poli-32.json",
+     "title": "第4课 携手促发展",
+     "subtitle": "九下 第二单元 世界舞台上的中国",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF96"
+    },
+    {
+     "id": "g9poli-33",
+     "file": "sets/g9poli-33.json",
+     "title": "第5课 少年的责任",
+     "subtitle": "九下 第三单元 走向未来的少年",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF97"
+    },
+    {
+     "id": "g9poli-34",
+     "file": "sets/g9poli-34.json",
+     "title": "第5课 走向未来",
+     "subtitle": "九下 第三单元 走向未来的少年",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF97"
+    },
+    {
+     "id": "g9poli-35",
+     "file": "sets/g9poli-35.json",
+     "title": "第6课 多彩的职业",
+     "subtitle": "九下 第三单元 走向未来的少年",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF97"
+    },
+    {
+     "id": "g9poli-36",
+     "file": "sets/g9poli-36.json",
+     "title": "第6课 回望成长",
+     "subtitle": "九下 第三单元 走向未来的少年",
+     "kind": "cn",
+     "count": 10,
+     "unit": "DF97"
     }
    ]
   },
@@ -10028,6 +16414,123 @@
      "kind": "cn",
      "count": 10,
      "unit": "HX97"
+    },
+    {
+     "id": "g9chem-20",
+     "file": "sets/g9chem-20.json",
+     "title": "课题1 金属材料",
+     "subtitle": "第八单元 金属和金属材料",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX98"
+    },
+    {
+     "id": "g9chem-21",
+     "file": "sets/g9chem-21.json",
+     "title": "课题2 金属的化学性质",
+     "subtitle": "第八单元 金属和金属材料",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX98"
+    },
+    {
+     "id": "g9chem-22",
+     "file": "sets/g9chem-22.json",
+     "title": "课题3 金属资源的利用和保护",
+     "subtitle": "第八单元 金属和金属材料",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX98"
+    },
+    {
+     "id": "g9chem-23",
+     "file": "sets/g9chem-23.json",
+     "title": "课题1 溶液及其应用",
+     "subtitle": "第九单元 溶液",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX99"
+    },
+    {
+     "id": "g9chem-24",
+     "file": "sets/g9chem-24.json",
+     "title": "课题2 溶解度",
+     "subtitle": "第九单元 溶液",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX99"
+    },
+    {
+     "id": "g9chem-25",
+     "file": "sets/g9chem-25.json",
+     "title": "课题3 溶质的质量分数",
+     "subtitle": "第九单元 溶液",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX99"
+    },
+    {
+     "id": "g9chem-26",
+     "file": "sets/g9chem-26.json",
+     "title": "课题1 常见的酸和碱",
+     "subtitle": "第十单元 酸和碱",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX100"
+    },
+    {
+     "id": "g9chem-27",
+     "file": "sets/g9chem-27.json",
+     "title": "课题2 酸和碱的中和反应",
+     "subtitle": "第十单元 酸和碱",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX100"
+    },
+    {
+     "id": "g9chem-28",
+     "file": "sets/g9chem-28.json",
+     "title": "课题1 生活中常见的盐",
+     "subtitle": "第十一单元 盐 化肥",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX101"
+    },
+    {
+     "id": "g9chem-29",
+     "file": "sets/g9chem-29.json",
+     "title": "课题2 化学肥料",
+     "subtitle": "第十一单元 盐 化肥",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX101"
+    },
+    {
+     "id": "g9chem-30",
+     "file": "sets/g9chem-30.json",
+     "title": "课题1 人类重要的营养物质",
+     "subtitle": "第十二单元 化学与生活",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX102"
+    },
+    {
+     "id": "g9chem-31",
+     "file": "sets/g9chem-31.json",
+     "title": "课题2 化学元素与人体健康",
+     "subtitle": "第十二单元 化学与生活",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX102"
+    },
+    {
+     "id": "g9chem-32",
+     "file": "sets/g9chem-32.json",
+     "title": "课题3 有机合成材料",
+     "subtitle": "第十二单元 化学与生活",
+     "kind": "cn",
+     "count": 10,
+     "unit": "HX102"
     }
    ]
   },
@@ -10252,6 +16755,294 @@
      "kind": "reading",
      "count": 9,
      "unit": "E3U6"
+    },
+    {
+     "id": "g3r-u7-1",
+     "file": "sets/g3r-u7-1.json",
+     "title": "Welcome, Tom!",
+     "subtitle": "考点：新同学 / Where are you from? / I am from ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3r-u7-2",
+     "file": "sets/g3r-u7-2.json",
+     "title": "Where Are You From?",
+     "subtitle": "考点：国家 / Where are you from? / I am from ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3r-u7-3",
+     "file": "sets/g3r-u7-3.json",
+     "title": "After You!",
+     "subtitle": "考点：礼貌用语 / After you. / Thank you.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3r-u7-4",
+     "file": "sets/g3r-u7-4.json",
+     "title": "My Teachers",
+     "subtitle": "考点：老师 / 科目 / He is ... She is ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3r-u8-1",
+     "file": "sets/g3r-u8-1.json",
+     "title": "My Dog",
+     "subtitle": "考点：宠物 / 动作 / It can ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3r-u8-2",
+     "file": "sets/g3r-u8-2.json",
+     "title": "I Love My Mum",
+     "subtitle": "考点：家人 / 爱 / 感谢",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3r-u8-3",
+     "file": "sets/g3r-u8-3.json",
+     "title": "We Can Sing and Dance",
+     "subtitle": "考点：能力 / Can you ...? / Yes, I can.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3r-u8-4",
+     "file": "sets/g3r-u8-4.json",
+     "title": "A Gift for Grandma",
+     "subtitle": "考点：礼物 / 祝福 / What a nice ...!",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3r-u9-1",
+     "file": "sets/g3r-u9-1.json",
+     "title": "Can I Use Your Eraser?",
+     "subtitle": "考点：借东西 / Can I use ...? / Sure.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3r-u9-2",
+     "file": "sets/g3r-u9-2.json",
+     "title": "In My Bag",
+     "subtitle": "考点：文具 / What is in your bag? / There is ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3r-u9-3",
+     "file": "sets/g3r-u9-3.json",
+     "title": "I Can See and Hear",
+     "subtitle": "考点：感官 / see / hear / smell",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3r-u9-4",
+     "file": "sets/g3r-u9-4.json",
+     "title": "We Learn in Class",
+     "subtitle": "考点：课堂 / 课堂用语 / Please ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3r-u10-1",
+     "file": "sets/g3r-u10-1.json",
+     "title": "Breakfast Time",
+     "subtitle": "考点：早餐 / What do you have for breakfast?",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3r-u10-2",
+     "file": "sets/g3r-u10-2.json",
+     "title": "A Healthy Lunch",
+     "subtitle": "考点：健康饮食 / vegetables / fruit",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3r-u10-3",
+     "file": "sets/g3r-u10-3.json",
+     "title": "A Colourful Plate",
+     "subtitle": "考点：颜色 / 食物 / It is red / yellow / green",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3r-u10-4",
+     "file": "sets/g3r-u10-4.json",
+     "title": "Noodles and Juice",
+     "subtitle": "考点：点餐 / What would you like? / I'd like ...",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3r-u11-1",
+     "file": "sets/g3r-u11-1.json",
+     "title": "Do You Have Old Things?",
+     "subtitle": "考点：旧物 / Do you have ...? / Yes, I do.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3r-u11-2",
+     "file": "sets/g3r-u11-2.json",
+     "title": "Where Is My Cap?",
+     "subtitle": "考点：位置 / Where is ...? / on, in, under",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3r-u11-3",
+     "file": "sets/g3r-u11-3.json",
+     "title": "My Doll and My Car",
+     "subtitle": "考点：玩具 / mine / yours / Whose ...?",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3r-u11-4",
+     "file": "sets/g3r-u11-4.json",
+     "title": "Old Things at Home",
+     "subtitle": "考点：旧物新用 / reuse / We can use it again.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3r-u12-1",
+     "file": "sets/g3r-u12-1.json",
+     "title": "How Many Books?",
+     "subtitle": "考点：数量 / How many ...? / 数字 11-20",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3r-u12-2",
+     "file": "sets/g3r-u12-2.json",
+     "title": "How Much Is It?",
+     "subtitle": "考点：价格 / How much is it? / It is ... yuan.",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3r-u12-3",
+     "file": "sets/g3r-u12-3.json",
+     "title": "My Piggy Bank",
+     "subtitle": "考点：存钱 / save money / 数字",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3r-u12-4",
+     "file": "sets/g3r-u12-4.json",
+     "title": "How Many Boxes?",
+     "subtitle": "考点：数量 / 整理 / How many boxes?",
+     "kind": "reading",
+     "count": 9,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3r-a1",
+     "file": "sets/g3r-a1.json",
+     "title": "My Pet Dog",
+     "subtitle": "考点：宠物 / 颜色 / 喜好 / can",
+     "kind": "reading",
+     "unit": "E3RA",
+     "count": 10
+    },
+    {
+     "id": "g3r-a2",
+     "file": "sets/g3r-a2.json",
+     "title": "At the Fruit Shop",
+     "subtitle": "考点：水果 / 数量 / How many / 买东西",
+     "kind": "reading",
+     "unit": "E3RA",
+     "count": 10
+    },
+    {
+     "id": "g3r-a3",
+     "file": "sets/g3r-a3.json",
+     "title": "My Classroom",
+     "subtitle": "考点：教室物品 / There be / 位置 in on under",
+     "kind": "reading",
+     "unit": "E3RA",
+     "count": 10
+    },
+    {
+     "id": "g3r-a4",
+     "file": "sets/g3r-a4.json",
+     "title": "A Rainy Day",
+     "subtitle": "考点：天气 / 穿着 / 心情",
+     "kind": "reading",
+     "unit": "E3RA",
+     "count": 10
+    },
+    {
+     "id": "g3r-b1",
+     "file": "sets/g3r-b1.json",
+     "title": "Our Class Party",
+     "subtitle": "考点：班级聚会 / 才艺 / 礼貌用语",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E3RB"
+    },
+    {
+     "id": "g3r-b2",
+     "file": "sets/g3r-b2.json",
+     "title": "A Healthy Day",
+     "subtitle": "考点：健康饮食 / 作息 / 三餐",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E3RB"
+    },
+    {
+     "id": "g3r-b3",
+     "file": "sets/g3r-b3.json",
+     "title": "Grandpa's Old Watch",
+     "subtitle": "考点：旧物 / 家人 / 爱惜物品",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E3RB"
+    },
+    {
+     "id": "g3r-b4",
+     "file": "sets/g3r-b4.json",
+     "title": "Shopping with Mum",
+     "subtitle": "考点：购物 / 价格 / 数字",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E3RB"
     }
    ]
   },
@@ -10476,6 +17267,222 @@
      "kind": "listening",
      "count": 5,
      "unit": "E3U6"
+    },
+    {
+     "id": "g3l-v7-1",
+     "file": "sets/g3l-v7-1.json",
+     "title": "A New Student",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3l-v7-2",
+     "file": "sets/g3l-v7-2.json",
+     "title": "Where Are You From?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3l-v7-3",
+     "file": "sets/g3l-v7-3.json",
+     "title": "After You!",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3l-v7-4",
+     "file": "sets/g3l-v7-4.json",
+     "title": "My Teachers",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3l-v8-1",
+     "file": "sets/g3l-v8-1.json",
+     "title": "My Dog",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3l-v8-2",
+     "file": "sets/g3l-v8-2.json",
+     "title": "I Love My Mum",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3l-v8-3",
+     "file": "sets/g3l-v8-3.json",
+     "title": "We Can Sing and Dance",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3l-v8-4",
+     "file": "sets/g3l-v8-4.json",
+     "title": "A Gift for Grandma",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3l-v9-1",
+     "file": "sets/g3l-v9-1.json",
+     "title": "Can I Use Your Eraser?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3l-v9-2",
+     "file": "sets/g3l-v9-2.json",
+     "title": "In My Bag",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3l-v9-3",
+     "file": "sets/g3l-v9-3.json",
+     "title": "I Can See and Hear",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3l-v9-4",
+     "file": "sets/g3l-v9-4.json",
+     "title": "We Learn in Class",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3l-v10-1",
+     "file": "sets/g3l-v10-1.json",
+     "title": "Breakfast Time",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3l-v10-2",
+     "file": "sets/g3l-v10-2.json",
+     "title": "A Healthy Lunch",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3l-v10-3",
+     "file": "sets/g3l-v10-3.json",
+     "title": "A Colourful Plate",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3l-v10-4",
+     "file": "sets/g3l-v10-4.json",
+     "title": "Noodles and Juice",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3l-v11-1",
+     "file": "sets/g3l-v11-1.json",
+     "title": "Do You Have Old Things?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3l-v11-2",
+     "file": "sets/g3l-v11-2.json",
+     "title": "Where Is My Cap?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3l-v11-3",
+     "file": "sets/g3l-v11-3.json",
+     "title": "My Doll and My Car",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3l-v11-4",
+     "file": "sets/g3l-v11-4.json",
+     "title": "Old Things at Home",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3l-v12-1",
+     "file": "sets/g3l-v12-1.json",
+     "title": "How Many Books?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3l-v12-2",
+     "file": "sets/g3l-v12-2.json",
+     "title": "How Much Is It?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3l-v12-3",
+     "file": "sets/g3l-v12-3.json",
+     "title": "My Piggy Bank",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U12"
+    },
+    {
+     "id": "g3l-v12-4",
+     "file": "sets/g3l-v12-4.json",
+     "title": "How Many Boxes?",
+     "subtitle": "对话",
+     "kind": "listening",
+     "count": 5,
+     "unit": "E3U12"
     }
    ]
   },
@@ -10538,6 +17545,60 @@
      "kind": "speaking",
      "count": 5,
      "unit": "E3U6"
+    },
+    {
+     "id": "g3sp-v1",
+     "file": "sets/g3sp-v1.json",
+     "title": "Unit 1 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U7"
+    },
+    {
+     "id": "g3sp-v2",
+     "file": "sets/g3sp-v2.json",
+     "title": "Unit 2 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U8"
+    },
+    {
+     "id": "g3sp-v3",
+     "file": "sets/g3sp-v3.json",
+     "title": "Unit 3 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U9"
+    },
+    {
+     "id": "g3sp-v4",
+     "file": "sets/g3sp-v4.json",
+     "title": "Unit 4 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U10"
+    },
+    {
+     "id": "g3sp-v5",
+     "file": "sets/g3sp-v5.json",
+     "title": "Unit 5 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U11"
+    },
+    {
+     "id": "g3sp-v6",
+     "file": "sets/g3sp-v6.json",
+     "title": "Unit 6 口语（下册）",
+     "subtitle": "每天 10 分钟 · 共 5 天",
+     "kind": "speaking",
+     "count": 5,
+     "unit": "E3U12"
     }
    ]
   },
@@ -10762,6 +17823,150 @@
      "kind": "reading",
      "count": 9,
      "unit": "E5U6"
+    },
+    {
+     "id": "g5r-a1",
+     "file": "sets/g5r-a1.json",
+     "title": "Tom's Busy Saturday",
+     "subtitle": "考点：日常作息 / 时间表达 / 一般现在时",
+     "kind": "reading",
+     "unit": "E5RA",
+     "count": 11
+    },
+    {
+     "id": "g5r-a2",
+     "file": "sets/g5r-a2.json",
+     "title": "My Favourite Season",
+     "subtitle": "考点：四季 / 天气与活动 / 原因（because）",
+     "kind": "reading",
+     "unit": "E5RA",
+     "count": 11
+    },
+    {
+     "id": "g5r-a3",
+     "file": "sets/g5r-a3.json",
+     "title": "The School Sports Day",
+     "subtitle": "考点：月份与日期 / 活动安排 / 序数词",
+     "kind": "reading",
+     "unit": "E5RA",
+     "count": 11
+    },
+    {
+     "id": "g5r-a4",
+     "file": "sets/g5r-a4.json",
+     "title": "Quiet in the Library",
+     "subtitle": "考点：现在进行时 / 公共场所规则 / 祈使句",
+     "kind": "reading",
+     "unit": "E5RA",
+     "count": 11
+    },
+    {
+     "id": "g5r-b1-1",
+     "file": "sets/g5r-b1-1.json",
+     "title": "A Busy Monday",
+     "subtitle": "考点：日程 / 时间 / 一般现在时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B1"
+    },
+    {
+     "id": "g5r-b1-2",
+     "file": "sets/g5r-b1-2.json",
+     "title": "Our New Apartment",
+     "subtitle": "考点：搬家 / 房间描述 / 比较",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B1"
+    },
+    {
+     "id": "g5r-b1-3",
+     "file": "sets/g5r-b1-3.json",
+     "title": "A Phone Call to Grandpa",
+     "subtitle": "考点：电话对话 / 近况 / 计划",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B1"
+    },
+    {
+     "id": "g5r-b2-1",
+     "file": "sets/g5r-b2-1.json",
+     "title": "Learning to Swim",
+     "subtitle": "考点：学习技能 / 过程 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B2"
+    },
+    {
+     "id": "g5r-b2-2",
+     "file": "sets/g5r-b2-2.json",
+     "title": "The Class Talent Show",
+     "subtitle": "考点：节目 / 活动 / 评价",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B2"
+    },
+    {
+     "id": "g5r-b2-3",
+     "file": "sets/g5r-b2-3.json",
+     "title": "Why I Love Reading",
+     "subtitle": "考点：阅读习惯 / 原因 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B2"
+    },
+    {
+     "id": "g5r-b3-1",
+     "file": "sets/g5r-b3-1.json",
+     "title": "Dolphins Are Smart",
+     "subtitle": "考点：动物科普 / 能力 / 事实",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B3"
+    },
+    {
+     "id": "g5r-b3-2",
+     "file": "sets/g5r-b3-2.json",
+     "title": "A Walk in the Forest",
+     "subtitle": "考点：自然观察 / 感官描写 / 规则",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B3"
+    },
+    {
+     "id": "g5r-b3-3",
+     "file": "sets/g5r-b3-3.json",
+     "title": "Saving Water",
+     "subtitle": "考点：环保建议 / 数据 / 行动",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B3"
+    },
+    {
+     "id": "g5r-b4-1",
+     "file": "sets/g5r-b4-1.json",
+     "title": "A Trip to Hong Kong",
+     "subtitle": "考点：旅行 / 活动 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B4"
+    },
+    {
+     "id": "g5r-b4-2",
+     "file": "sets/g5r-b4-2.json",
+     "title": "Festivals Around the World",
+     "subtitle": "考点：节日 / 国家 / 对比",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B4"
+    },
+    {
+     "id": "g5r-b4-3",
+     "file": "sets/g5r-b4-3.json",
+     "title": "The Panda Base in Chengdu",
+     "subtitle": "考点：参观 / 观察 / 保护",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E5B4"
     }
    ]
   },
@@ -11272,6 +18477,150 @@
      "kind": "reading",
      "count": 9,
      "unit": "E6U6"
+    },
+    {
+     "id": "g6r-a1",
+     "file": "sets/g6r-a1.json",
+     "title": "Who Is Taller?",
+     "subtitle": "考点：比较级 / 身高体重对比 / 数据信息",
+     "kind": "reading",
+     "unit": "E6RA",
+     "count": 11
+    },
+    {
+     "id": "g6r-a2",
+     "file": "sets/g6r-a2.json",
+     "title": "A Weekend at Grandma’s",
+     "subtitle": "考点：一般过去时 / 规则与不规则动词 / 细节理解",
+     "kind": "reading",
+     "unit": "E6RA",
+     "count": 11
+    },
+    {
+     "id": "g6r-a3",
+     "file": "sets/g6r-a3.json",
+     "title": "Then and Now",
+     "subtitle": "考点：过去与现在对比 / then 和 now / 句型转换",
+     "kind": "reading",
+     "unit": "E6RA",
+     "count": 11
+    },
+    {
+     "id": "g6r-a4",
+     "file": "sets/g6r-a4.json",
+     "title": "My Summer Camp Diary",
+     "subtitle": "考点：日记体 / 一般过去时与一般将来时 / 时间顺序",
+     "kind": "reading",
+     "unit": "E6RA",
+     "count": 11
+    },
+    {
+     "id": "g6r-b1-1",
+     "file": "sets/g6r-b1-1.json",
+     "title": "My Primary School Years",
+     "subtitle": "考点：一般过去时 / 回忆 / 时间顺序",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B1"
+    },
+    {
+     "id": "g6r-b1-2",
+     "file": "sets/g6r-b1-2.json",
+     "title": "Summer Camp Plan",
+     "subtitle": "考点：一般将来时 / 计划 / 活动安排",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B1"
+    },
+    {
+     "id": "g6r-b1-3",
+     "file": "sets/g6r-b1-3.json",
+     "title": "A Letter to My Future Self",
+     "subtitle": "考点：书信 / 愿望 / 一般将来时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B1"
+    },
+    {
+     "id": "g6r-b2-1",
+     "file": "sets/g6r-b2-1.json",
+     "title": "Pen Pal from Australia",
+     "subtitle": "考点：邮件交流 / 南北半球 / 季节",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B2"
+    },
+    {
+     "id": "g6r-b2-2",
+     "file": "sets/g6r-b2-2.json",
+     "title": "A Trip to Xi’an",
+     "subtitle": "考点：旅行见闻 / 过去时 / 景点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B2"
+    },
+    {
+     "id": "g6r-b2-3",
+     "file": "sets/g6r-b2-3.json",
+     "title": "World Food Festival",
+     "subtitle": "考点：多国饮食 / 文化交流 / 一般过去时",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B2"
+    },
+    {
+     "id": "g6r-b3-1",
+     "file": "sets/g6r-b3-1.json",
+     "title": "Save the Earth",
+     "subtitle": "考点：环保 / 因果 / 倡议句",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B3"
+    },
+    {
+     "id": "g6r-b3-2",
+     "file": "sets/g6r-b3-2.json",
+     "title": "Robots at Home",
+     "subtitle": "考点：科技 / 优缺点 / 情态动词",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B3"
+    },
+    {
+     "id": "g6r-b3-3",
+     "file": "sets/g6r-b3-3.json",
+     "title": "A Day Without Electricity",
+     "subtitle": "考点：事件叙述 / 感受变化 / 反思",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B3"
+    },
+    {
+     "id": "g6r-b4-1",
+     "file": "sets/g6r-b4-1.json",
+     "title": "The Boy Who Cried Wolf",
+     "subtitle": "考点：寓言 / 因果 / 寓意",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B4"
+    },
+    {
+     "id": "g6r-b4-2",
+     "file": "sets/g6r-b4-2.json",
+     "title": "Learning from Everyone",
+     "subtitle": "考点：名言 / 谦虚学习 / 议论短文",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B4"
+    },
+    {
+     "id": "g6r-b4-3",
+     "file": "sets/g6r-b4-3.json",
+     "title": "Slow and Steady",
+     "subtitle": "考点：寓言 / 顺序 / 寓意",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E6B4"
     }
    ]
   },
@@ -11782,6 +19131,293 @@
      "kind": "reading",
      "count": 10,
      "unit": "E8U8"
+    },
+    {
+     "id": "g8r-a1",
+     "file": "sets/g8r-a1.json",
+     "title": "The Last Bus Home",
+     "subtitle": "考点：一般过去时 / 过去进行时 / 推理判断 / 人物品质",
+     "kind": "reading",
+     "unit": "E8RA",
+     "count": 12
+    },
+    {
+     "id": "g8r-a2",
+     "file": "sets/g8r-a2.json",
+     "title": "Do Robots Make Our Lives Better?",
+     "subtitle": "考点：说明文 / 观点态度 / 作者意图 / 词义猜测",
+     "kind": "reading",
+     "unit": "E8RA",
+     "count": 12
+    },
+    {
+     "id": "g8r-a3",
+     "file": "sets/g8r-a3.json",
+     "title": "A Letter to My Future Self",
+     "subtitle": "考点：书信体 / 现在完成时 / 主旨大意 / 情感态度",
+     "kind": "reading",
+     "unit": "E8RA",
+     "count": 12
+    },
+    {
+     "id": "g8r-a4",
+     "file": "sets/g8r-a4.json",
+     "title": "The Secret of Sleep",
+     "subtitle": "考点：科普说明文 / 数字信息 / 因果关系 / 建议",
+     "kind": "reading",
+     "unit": "E8RA",
+     "count": 12
+    },
+    {
+     "id": "g8r-b1-1",
+     "file": "sets/g8r-b1-1.json",
+     "title": "Breakfast Matters",
+     "subtitle": "考点：健康饮食 / because / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B1"
+    },
+    {
+     "id": "g8r-b1-2",
+     "file": "sets/g8r-b1-2.json",
+     "title": "Sleep and Screens",
+     "subtitle": "考点：科普 / 因果 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B1"
+    },
+    {
+     "id": "g8r-b1-3",
+     "file": "sets/g8r-b1-3.json",
+     "title": "Running for Fun",
+     "subtitle": "考点：运动与习惯 / 时间顺序 / 目标",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B1"
+    },
+    {
+     "id": "g8r-b2-1",
+     "file": "sets/g8r-b2-1.json",
+     "title": "The Volunteer Club",
+     "subtitle": "考点：志愿服务 / 活动安排 / 数字",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B2"
+    },
+    {
+     "id": "g8r-b2-2",
+     "file": "sets/g8r-b2-2.json",
+     "title": "A Lost Wallet",
+     "subtitle": "考点：诚实 / 事件顺序 / 人物品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B2"
+    },
+    {
+     "id": "g8r-b2-3",
+     "file": "sets/g8r-b2-3.json",
+     "title": "Clean Up the Beach",
+     "subtitle": "考点：环保行动 / 因果 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B2"
+    },
+    {
+     "id": "g8r-b3-1",
+     "file": "sets/g8r-b3-1.json",
+     "title": "The Dragon Boat Festival",
+     "subtitle": "考点：传统节日 / 习俗 / 来源",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B3"
+    },
+    {
+     "id": "g8r-b3-2",
+     "file": "sets/g8r-b3-2.json",
+     "title": "Paper Cutting",
+     "subtitle": "考点：民间艺术 / 细节理解 / 用途",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B3"
+    },
+    {
+     "id": "g8r-b3-3",
+     "file": "sets/g8r-b3-3.json",
+     "title": "Chinese Table Manners",
+     "subtitle": "考点：餐桌礼仪 / 对比 / 文化差异",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B3"
+    },
+    {
+     "id": "g8r-b4-1",
+     "file": "sets/g8r-b4-1.json",
+     "title": "How Does a Smartphone Know Where You Are?",
+     "subtitle": "考点：科普 / 原理 / 因果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B4"
+    },
+    {
+     "id": "g8r-b4-2",
+     "file": "sets/g8r-b4-2.json",
+     "title": "The Story of the Light Bulb",
+     "subtitle": "考点：发明故事 / 数字 / 品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B4"
+    },
+    {
+     "id": "g8r-b4-3",
+     "file": "sets/g8r-b4-3.json",
+     "title": "Robots in Our Homes",
+     "subtitle": "考点：科技与生活 / 观点 / 优缺点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B4"
+    },
+    {
+     "id": "g8r-b5-1",
+     "file": "sets/g8r-b5-1.json",
+     "title": "Why Are Bees Important?",
+     "subtitle": "考点：科普 / 因果 / 数据",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B5"
+    },
+    {
+     "id": "g8r-b5-2",
+     "file": "sets/g8r-b5-2.json",
+     "title": "The Last Northern White Rhino",
+     "subtitle": "考点：濒危动物 / 事实 / 态度",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B5"
+    },
+    {
+     "id": "g8r-b5-3",
+     "file": "sets/g8r-b5-3.json",
+     "title": "Living with Less Plastic",
+     "subtitle": "考点：环保生活 / 建议 / 对比",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B5"
+    },
+    {
+     "id": "g8r-b6-1",
+     "file": "sets/g8r-b6-1.json",
+     "title": "The Great Wall",
+     "subtitle": "考点：历史古迹 / 数字 / 原因",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B6"
+    },
+    {
+     "id": "g8r-b6-2",
+     "file": "sets/g8r-b6-2.json",
+     "title": "A Day in Ancient Rome",
+     "subtitle": "考点：世界历史 / 细节 / 对比",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B6"
+    },
+    {
+     "id": "g8r-b6-3",
+     "file": "sets/g8r-b6-3.json",
+     "title": "Traveling by Train",
+     "subtitle": "考点：出行 / 优缺点 / 观点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B6"
+    },
+    {
+     "id": "g8r-b7-1",
+     "file": "sets/g8r-b7-1.json",
+     "title": "Why I Love Basketball",
+     "subtitle": "考点：兴趣爱好 / 因果 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B7"
+    },
+    {
+     "id": "g8r-b7-2",
+     "file": "sets/g8r-b7-2.json",
+     "title": "A Chess Champion at Twelve",
+     "subtitle": "考点：人物故事 / 数字 / 品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B7"
+    },
+    {
+     "id": "g8r-b7-3",
+     "file": "sets/g8r-b7-3.json",
+     "title": "Our School Music Band",
+     "subtitle": "考点：社团活动 / 事件顺序 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B7"
+    },
+    {
+     "id": "g8r-b8-1",
+     "file": "sets/g8r-b8-1.json",
+     "title": "Learning to Learn",
+     "subtitle": "考点：学习方法 / 建议 / 因果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B8"
+    },
+    {
+     "id": "g8r-b8-2",
+     "file": "sets/g8r-b8-2.json",
+     "title": "My Dream Job",
+     "subtitle": "考点：职业与梦想 / 对比 / 观点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B8"
+    },
+    {
+     "id": "g8r-b8-3",
+     "file": "sets/g8r-b8-3.json",
+     "title": "A Letter from a High School Student",
+     "subtitle": "考点：书信 / 建议 / 过渡期",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E8B8"
+    }
+   ]
+  },
+  {
+   "id": "g8grammar",
+   "title": "英语语法专项",
+   "icon": "🔤",
+   "desc": "be 动词、一般现在时、there be 等",
+   "sets": [
+    {
+     "id": "g8gram-1",
+     "file": "sets/g8gram-1.json",
+     "title": "语法专项一：比较级与最高级",
+     "subtitle": "考点：-er / -est · more / most · as ... as · 不规则变化",
+     "kind": "cn",
+     "unit": "GR8",
+     "count": 12
+    },
+    {
+     "id": "g8gram-2",
+     "file": "sets/g8gram-2.json",
+     "title": "语法专项二：一般过去时与过去进行时",
+     "subtitle": "考点：规则/不规则动词 · did · was/were doing · when / while",
+     "kind": "cn",
+     "unit": "GR8",
+     "count": 12
+    },
+    {
+     "id": "g8gram-3",
+     "file": "sets/g8gram-3.json",
+     "title": "语法专项三：现在完成时",
+     "subtitle": "考点：have/has done · for / since · have been to / have gone to · already / yet / ever",
+     "kind": "cn",
+     "unit": "GR8",
+     "count": 12
     }
    ]
   },
@@ -12310,6 +19946,222 @@
      "kind": "reading",
      "count": 10,
      "unit": "E9U8"
+    },
+    {
+     "id": "g9r-b1-1",
+     "file": "sets/g9r-b1-1.json",
+     "title": "Can AI Be Your Teacher?",
+     "subtitle": "考点：科技观点 / 因果 / 态度",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B1"
+    },
+    {
+     "id": "g9r-b1-2",
+     "file": "sets/g9r-b1-2.json",
+     "title": "The Cashless City",
+     "subtitle": "考点：生活变化 / 对比 / 影响",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B1"
+    },
+    {
+     "id": "g9r-b1-3",
+     "file": "sets/g9r-b1-3.json",
+     "title": "A Day Without the Internet",
+     "subtitle": "考点：生活体验 / 事件顺序 / 感悟",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B1"
+    },
+    {
+     "id": "g9r-b2-1",
+     "file": "sets/g9r-b2-1.json",
+     "title": "Tu Youyou and the Gift of Nature",
+     "subtitle": "考点：人物故事 / 数字 / 品质",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B2"
+    },
+    {
+     "id": "g9r-b2-2",
+     "file": "sets/g9r-b2-2.json",
+     "title": "The Man Who Planted a Forest",
+     "subtitle": "考点：环保人物 / 因果 / 坚持",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B2"
+    },
+    {
+     "id": "g9r-b2-3",
+     "file": "sets/g9r-b2-3.json",
+     "title": "A Teacher Who Changed Lives",
+     "subtitle": "考点：教师故事 / 细节 / 情感",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B2"
+    },
+    {
+     "id": "g9r-b3-1",
+     "file": "sets/g9r-b3-1.json",
+     "title": "Growing Through Failure",
+     "subtitle": "考点：成长 / 议论 / 举例",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B3"
+    },
+    {
+     "id": "g9r-b3-2",
+     "file": "sets/g9r-b3-2.json",
+     "title": "The Marshmallow Test",
+     "subtitle": "考点：心理实验 / 数字 / 结论",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B3"
+    },
+    {
+     "id": "g9r-b3-3",
+     "file": "sets/g9r-b3-3.json",
+     "title": "Choosing Between Two Clubs",
+     "subtitle": "考点：选择与规划 / 对话 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B3"
+    },
+    {
+     "id": "g9r-b4-1",
+     "file": "sets/g9r-b4-1.json",
+     "title": "The Silk Road Then and Now",
+     "subtitle": "考点：历史文化 / 因果 / 比较",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B4"
+    },
+    {
+     "id": "g9r-b4-2",
+     "file": "sets/g9r-b4-2.json",
+     "title": "Why Do We Celebrate Different Festivals?",
+     "subtitle": "考点：节日文化 / 对比 / 观点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B4"
+    },
+    {
+     "id": "g9r-b4-3",
+     "file": "sets/g9r-b4-3.json",
+     "title": "Learning a Foreign Language",
+     "subtitle": "考点：语言学习 / 建议 / 益处",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B4"
+    },
+    {
+     "id": "g9r-b5-1",
+     "file": "sets/g9r-b5-1.json",
+     "title": "Dealing with Exam Stress",
+     "subtitle": "考点：心理健康 / 建议 / 因果",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B5"
+    },
+    {
+     "id": "g9r-b5-2",
+     "file": "sets/g9r-b5-2.json",
+     "title": "The Power of a Smile",
+     "subtitle": "考点：情绪与健康 / 研究 / 观点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B5"
+    },
+    {
+     "id": "g9r-b5-3",
+     "file": "sets/g9r-b5-3.json",
+     "title": "Eating Well on a Busy Day",
+     "subtitle": "考点：饮食健康 / 对比 / 建议",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B5"
+    },
+    {
+     "id": "g9r-b6-1",
+     "file": "sets/g9r-b6-1.json",
+     "title": "Life on the Moon?",
+     "subtitle": "考点：航天科普 / 困难与方案 / 推理",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B6"
+    },
+    {
+     "id": "g9r-b6-2",
+     "file": "sets/g9r-b6-2.json",
+     "title": "Why Is the Sky Blue?",
+     "subtitle": "考点：科普说明 / 因果 / 解释",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B6"
+    },
+    {
+     "id": "g9r-b6-3",
+     "file": "sets/g9r-b6-3.json",
+     "title": "The Cleaner of the Sea",
+     "subtitle": "考点：科技环保 / 因果 / 数字",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B6"
+    },
+    {
+     "id": "g9r-b7-1",
+     "file": "sets/g9r-b7-1.json",
+     "title": "The Delivery Rider",
+     "subtitle": "考点：职业故事 / 观察 / 态度",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B7"
+    },
+    {
+     "id": "g9r-b7-2",
+     "file": "sets/g9r-b7-2.json",
+     "title": "Volunteers at the Marathon",
+     "subtitle": "考点：公共活动 / 分工 / 感受",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B7"
+    },
+    {
+     "id": "g9r-b7-3",
+     "file": "sets/g9r-b7-3.json",
+     "title": "A Farmer Goes Online",
+     "subtitle": "考点：乡村与互联网 / 变化 / 影响",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B7"
+    },
+    {
+     "id": "g9r-b8-1",
+     "file": "sets/g9r-b8-1.json",
+     "title": "Two Roads",
+     "subtitle": "考点：人生选择 / 寓意 / 观点",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B8"
+    },
+    {
+     "id": "g9r-b8-2",
+     "file": "sets/g9r-b8-2.json",
+     "title": "The Value of a Dream",
+     "subtitle": "考点：理想与行动 / 议论 / 举例",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B8"
+    },
+    {
+     "id": "g9r-b8-3",
+     "file": "sets/g9r-b8-3.json",
+     "title": "Goodbye, Junior High",
+     "subtitle": "考点：毕业感悟 / 回忆 / 展望",
+     "kind": "reading",
+     "count": 10,
+     "unit": "E9B8"
     }
    ]
   },
@@ -12685,6 +20537,69 @@
      "kind": "math",
      "count": 10,
      "unit": "MK76"
+    },
+    {
+     "id": "g7mathk-8",
+     "file": "sets/g7mathk-8.json",
+     "title": "幂的运算",
+     "subtitle": "第一章 整式的乘除",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B1"
+    },
+    {
+     "id": "g7mathk-9",
+     "file": "sets/g7mathk-9.json",
+     "title": "整式的乘法与乘法公式",
+     "subtitle": "第一章 整式的乘除",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B1"
+    },
+    {
+     "id": "g7mathk-10",
+     "file": "sets/g7mathk-10.json",
+     "title": "相交线与平行线",
+     "subtitle": "第二章 相交线与平行线",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B2"
+    },
+    {
+     "id": "g7mathk-11",
+     "file": "sets/g7mathk-11.json",
+     "title": "变量之间的关系",
+     "subtitle": "第三章 变量之间的关系",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B3"
+    },
+    {
+     "id": "g7mathk-12",
+     "file": "sets/g7mathk-12.json",
+     "title": "三角形",
+     "subtitle": "第四章 三角形",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B4"
+    },
+    {
+     "id": "g7mathk-13",
+     "file": "sets/g7mathk-13.json",
+     "title": "生活中的轴对称",
+     "subtitle": "第五章 生活中的轴对称",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B5"
+    },
+    {
+     "id": "g7mathk-14",
+     "file": "sets/g7mathk-14.json",
+     "title": "概率初步",
+     "subtitle": "第六章 概率初步",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK7B6"
     }
    ]
   },
@@ -12756,6 +20671,78 @@
      "kind": "math",
      "count": 10,
      "unit": "MK86"
+    },
+    {
+     "id": "g8mathk-8",
+     "file": "sets/g8mathk-8.json",
+     "title": "等腰三角形与直角三角形",
+     "subtitle": "第一章 三角形的证明",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B1"
+    },
+    {
+     "id": "g8mathk-9",
+     "file": "sets/g8mathk-9.json",
+     "title": "线段垂直平分线与角平分线",
+     "subtitle": "第一章 三角形的证明",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B1"
+    },
+    {
+     "id": "g8mathk-10",
+     "file": "sets/g8mathk-10.json",
+     "title": "不等式的性质与解法",
+     "subtitle": "第二章 一元一次不等式与一元一次不等式组",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B2"
+    },
+    {
+     "id": "g8mathk-11",
+     "file": "sets/g8mathk-11.json",
+     "title": "一元一次不等式组及应用",
+     "subtitle": "第二章 一元一次不等式与一元一次不等式组",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B2"
+    },
+    {
+     "id": "g8mathk-12",
+     "file": "sets/g8mathk-12.json",
+     "title": "图形的平移与旋转",
+     "subtitle": "第三章 图形的平移与旋转",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B3"
+    },
+    {
+     "id": "g8mathk-13",
+     "file": "sets/g8mathk-13.json",
+     "title": "因式分解",
+     "subtitle": "第四章 因式分解",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B4"
+    },
+    {
+     "id": "g8mathk-14",
+     "file": "sets/g8mathk-14.json",
+     "title": "分式与分式方程",
+     "subtitle": "第五章 分式与分式方程",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B5"
+    },
+    {
+     "id": "g8mathk-15",
+     "file": "sets/g8mathk-15.json",
+     "title": "平行四边形与多边形",
+     "subtitle": "第六章 平行四边形",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK8B6"
     }
    ]
   },
@@ -12827,6 +20814,87 @@
      "kind": "math",
      "count": 10,
      "unit": "MK96"
+    },
+    {
+     "id": "g9mathk-8",
+     "file": "sets/g9mathk-8.json",
+     "title": "圆的基本概念与性质",
+     "subtitle": "圆",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B1"
+    },
+    {
+     "id": "g9mathk-9",
+     "file": "sets/g9mathk-9.json",
+     "title": "垂径定理",
+     "subtitle": "圆",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B1"
+    },
+    {
+     "id": "g9mathk-10",
+     "file": "sets/g9mathk-10.json",
+     "title": "圆周角与圆内接四边形",
+     "subtitle": "圆",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B1"
+    },
+    {
+     "id": "g9mathk-11",
+     "file": "sets/g9mathk-11.json",
+     "title": "点、直线与圆的位置关系",
+     "subtitle": "圆",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B1"
+    },
+    {
+     "id": "g9mathk-12",
+     "file": "sets/g9mathk-12.json",
+     "title": "弧长与扇形面积",
+     "subtitle": "圆",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B1"
+    },
+    {
+     "id": "g9mathk-13",
+     "file": "sets/g9mathk-13.json",
+     "title": "锐角三角函数的定义",
+     "subtitle": "锐角三角函数",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B2"
+    },
+    {
+     "id": "g9mathk-14",
+     "file": "sets/g9mathk-14.json",
+     "title": "解直角三角形及应用",
+     "subtitle": "锐角三角函数",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B2"
+    },
+    {
+     "id": "g9mathk-15",
+     "file": "sets/g9mathk-15.json",
+     "title": "反比例函数的概念与图象",
+     "subtitle": "反比例函数",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B3"
+    },
+    {
+     "id": "g9mathk-16",
+     "file": "sets/g9mathk-16.json",
+     "title": "反比例函数的应用",
+     "subtitle": "反比例函数",
+     "kind": "math",
+     "count": 10,
+     "unit": "MK9B3"
     }
    ]
   },
@@ -12923,7 +20991,7 @@
      "title": "默写 出师表",
      "subtitle": "九年级 古诗文默写",
      "kind": "cn",
-     "count": 9,
+     "count": 8,
      "unit": "MX10"
     },
     {
@@ -12943,6 +21011,42 @@
      "kind": "cn",
      "count": 4,
      "unit": "MX12"
+    },
+    {
+     "id": "g9moxie-13",
+     "file": "sets/g9moxie-13.json",
+     "title": "默写 鱼我所欲也",
+     "subtitle": "九年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "MX13"
+    },
+    {
+     "id": "g9moxie-14",
+     "file": "sets/g9moxie-14.json",
+     "title": "默写 唐雎不辱使命",
+     "subtitle": "九年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "MX14"
+    },
+    {
+     "id": "g9moxie-15",
+     "file": "sets/g9moxie-15.json",
+     "title": "默写 送东阳马生序",
+     "subtitle": "九年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "MX15"
+    },
+    {
+     "id": "g9moxie-16",
+     "file": "sets/g9moxie-16.json",
+     "title": "默写 梅岭三章",
+     "subtitle": "九年级 古诗文默写",
+     "kind": "cn",
+     "count": 8,
+     "unit": "MX16"
     }
    ]
   }
@@ -12981,6 +21085,10 @@
   "R43": "进阶·说明文",
   "R44": "进阶·童话想象",
   "R45": "进阶·小古文",
+  "R51": "进阶·记叙文",
+  "R52": "进阶·说明文",
+  "R53": "进阶·议论文",
+  "R54": "进阶·文言文",
   "W1": "第一单元 小蝌蚪找妈妈·我是什么·植物妈妈有办法",
   "W2": "第二单元 识字（场景歌·树之歌·拍手歌·田家四季歌）",
   "W3": "第三单元 彩虹·去外婆家·数星星的孩子",
@@ -13066,6 +21174,12 @@
   "JH6": "第六单元 中华民族的抗日战争",
   "JH7": "第七单元 人民解放战争",
   "JH8": "活动课",
+  "JH9": "八下 第一单元 中华人民共和国的成立和巩固",
+  "JH10": "八下 第二单元 社会主义制度的建立与社会主义建设的探索",
+  "JH11": "八下 第三单元 中国特色社会主义道路",
+  "JH12": "八下 第四单元 民族团结与祖国统一",
+  "JH13": "八下 第五单元 国防建设与外交成就",
+  "JH14": "八下 第六单元 科技文化与社会生活",
   "DF1": "第一单元 走进社会生活",
   "DF2": "第二单元 维护社会秩序",
   "DF3": "第三单元 勇担社会责任",
@@ -13076,6 +21190,11 @@
   "WL3": "第三章 光的折射 透镜",
   "WL4": "第四章 物态变化",
   "WL5": "第五章 物体的运动",
+  "WL6": "第六章 物质的物理属性",
+  "WL7": "第七章 从粒子到宇宙",
+  "WL8": "第八章 力",
+  "WL9": "第九章 力与运动",
+  "WL10": "第十章 压强和浮力",
   "SW1": "第四单元 第六章 人体生命活动的调节",
   "SW2": "第四单元 第七章 健康地生活",
   "SW3": "第五单元 第一章 生态系统",
@@ -13092,6 +21211,13 @@
   "YW5": "第五单元 说明文",
   "YW6": "第六单元 古诗文",
   "YW7": "课外古诗词与名著",
+  "YW8B1": "八下 第一单元 小说与现代诗",
+  "YW8B2": "八下 第二单元 科学小品",
+  "YW8B3": "八下 第三单元 文言文与诗经",
+  "YW8B4": "八下 第四单元 演讲词",
+  "YW8B5": "八下 第五单元 游记与散文",
+  "YW8B6": "八下 第六单元 古诗文",
+  "YW8B7": "八下 名著导读",
   "YW91": "第一单元 活动·探究（诗歌）",
   "YW92": "第二单元 议论文",
   "YW93": "第三单元 古文与诗词",
@@ -13099,10 +21225,17 @@
   "YW95": "第五单元 议论与思辨",
   "YW96": "第六单元 古文与诗词曲",
   "YW97": "课外古诗词、名著与写作",
+  "YW9B1": "九下 第一单元 诗歌",
+  "YW9B2": "九下 第二单元 小说",
+  "YW9B3": "九下 第三单元 文言文",
   "WL91": "第十一章 简单机械和功",
   "WL92": "第十二章 机械能和内能",
   "WL93": "第十三章 简单电路",
   "WL94": "第十四章 欧姆定律",
+  "WL95": "第十五章 电功和电热",
+  "WL96": "第十六章 电磁转换",
+  "WL97": "第十七章 电磁波与现代通信",
+  "WL98": "第十八章 能源与可持续发展",
   "LS91": "第一单元 文明的产生和古代亚非文明",
   "LS92": "第二单元 古代欧洲文明",
   "LS93": "第三单元 封建时代的欧洲",
@@ -13110,10 +21243,19 @@
   "LS95": "第五单元 走向近代",
   "LS96": "第六单元 资本主义制度的初步确立",
   "LS97": "第七单元 第一次工业革命和马克思主义的诞生",
+  "LS98": "九下 第一单元 殖民地人民的反抗与资本主义制度的扩展",
+  "LS99": "九下 第二单元 第二次工业革命和近代科学文化",
+  "LS100": "九下 第三单元 第一次世界大战和战后初期的世界",
+  "LS101": "九下 第四单元 经济大危机和第二次世界大战",
+  "LS102": "九下 第五单元 二战后的世界变化",
+  "LS103": "九下 第六单元 走向和平发展的世界",
   "DF91": "第一单元 坚持党的全面领导",
   "DF92": "第二单元 进入新时代",
   "DF93": "第三单元 奋进新征程",
   "DF94": "第四单元 共圆中国梦",
+  "DF95": "九下 第一单元 我们共同的世界",
+  "DF96": "九下 第二单元 世界舞台上的中国",
+  "DF97": "九下 第三单元 走向未来的少年",
   "HX90": "绪论",
   "HX91": "第一单元 走进化学世界",
   "HX92": "第二单元 空气和氧气",
@@ -13122,6 +21264,11 @@
   "HX95": "第五单元 化学反应的定量关系",
   "HX96": "第六单元 碳和碳的氧化物",
   "HX97": "第七单元 能源的合理利用与开发",
+  "HX98": "第八单元 金属和金属材料",
+  "HX99": "第九单元 溶液",
+  "HX100": "第十单元 酸和碱",
+  "HX101": "第十一单元 盐 化肥",
+  "HX102": "第十二单元 化学与生活",
   "E3U1": "Unit 1 Making friends",
   "E3U2": "Unit 2 Different families",
   "E3U3": "Unit 3 Amazing animals",
@@ -13156,22 +21303,45 @@
   "E9U6": "Unit 6 Beyond Earth",
   "E9U7": "Unit 7 Feel the Rhythm",
   "E9U8": "Unit 8 More than a Game",
+  "E9B1": "九下 主题1 Technology and Life",
+  "E9B2": "九下 主题2 Great People",
+  "E9B3": "九下 主题3 Learning and Growth",
+  "E9B4": "九下 主题4 World and Culture",
+  "E9B5": "九下 主题5 Health and Mind",
+  "E9B6": "九下 主题6 Nature and Space",
+  "E9B7": "九下 主题7 Work and Society",
+  "E9B8": "九下 主题8 Choices and Dreams",
   "MK72": "第二章 有理数及其运算",
   "MK73": "第三章 整式及其加减",
   "MK74": "第四章 基本平面图形",
   "MK75": "第五章 一元一次方程",
   "MK76": "第六章 数据的收集与整理",
+  "MK7B1": "七下 第一章 整式的乘除",
+  "MK7B2": "七下 第二章 相交线与平行线",
+  "MK7B3": "七下 第三章 变量之间的关系",
+  "MK7B4": "七下 第四章 三角形",
+  "MK7B5": "七下 第五章 生活中的轴对称",
+  "MK7B6": "七下 第六章 概率初步",
   "MK81": "勾股定理",
   "MK82": "实数",
   "MK83": "位置与坐标",
   "MK84": "一次函数",
   "MK85": "二元一次方程组",
   "MK86": "数据的分析",
+  "MK8B1": "八下 第一章 三角形的证明",
+  "MK8B2": "八下 第二章 一元一次不等式与一元一次不等式组",
+  "MK8B3": "八下 第三章 图形的平移与旋转",
+  "MK8B4": "八下 第四章 因式分解",
+  "MK8B5": "八下 第五章 分式与分式方程",
+  "MK8B6": "八下 第六章 平行四边形",
   "MK91": "特殊平行四边形",
   "MK92": "一元二次方程",
   "MK93": "图形的相似",
   "MK95": "二次函数",
   "MK96": "概率的进一步认识",
+  "MK9B1": "九年级 圆",
+  "MK9B2": "九年级 锐角三角函数",
+  "MK9B3": "九年级 反比例函数",
   "MX1": "默写 1 沁园春·雪",
   "MX2": "默写 2 岳阳楼记",
   "MX3": "默写 3 醉翁亭记",
@@ -13184,6 +21354,137 @@
   "MX10": "默写 10 出师表",
   "MX11": "默写 11 白雪歌送武判官归京",
   "MX12": "默写 12 过零丁洋",
-  "YWR": "现代文阅读理解"
+  "MX13": "默写 13 鱼我所欲也",
+  "MX14": "默写 14 唐雎不辱使命",
+  "MX15": "默写 15 送东阳马生序",
+  "MX16": "默写 16 梅岭三章",
+  "YWR": "现代文阅读理解",
+  "RA": "进阶阅读（更长更难）",
+  "RB1": "七下 主题1 Family and Friends",
+  "RB2": "七下 主题2 Daily Life",
+  "RB3": "七下 主题3 Animals and Nature",
+  "RB4": "七下 主题4 School and Fun",
+  "RB5": "七下 主题5 Food and Health",
+  "RB6": "七下 主题6 Hobbies and Skills",
+  "RB7": "七下 主题7 Places and Travel",
+  "RB8": "七下 主题8 Kindness and Growing Up",
+  "GR": "语法专项",
+  "E8RA": "进阶阅读（更长更难）",
+  "E8B1": "八下 主题1 Health and Habits",
+  "E8B2": "八下 主题2 Helping Others",
+  "E8B3": "八下 主题3 Culture and Traditions",
+  "E8B4": "八下 主题4 Science and Inventions",
+  "E8B5": "八下 主题5 Nature and Environment",
+  "E8B6": "八下 主题6 Travel and History",
+  "E8B7": "八下 主题7 Hobbies and Sports",
+  "E8B8": "八下 主题8 School and Future",
+  "GR8": "语法专项",
+  "PB1": "第一组",
+  "PB2": "第二组",
+  "PB3": "第三组",
+  "PB4": "第四组",
+  "PB5": "第五组",
+  "PB6": "第六组",
+  "PB7": "第七组",
+  "PB8": "第八组",
+  "E5RA": "进阶阅读（更长更难）",
+  "E5B1": "五下 主题1 Daily Life",
+  "E5B2": "五下 主题2 Hobbies and Skills",
+  "E5B3": "五下 主题3 Nature and Animals",
+  "E5B4": "五下 主题4 Places and Culture",
+  "E6RA": "进阶阅读（更长更难）",
+  "E6B1": "六下 主题1 Growing Up",
+  "E6B2": "六下 主题2 Around the World",
+  "E6B3": "六下 主题3 Environment and Science",
+  "E6B4": "六下 主题4 Stories and Wisdom",
+  "M71": "默写 观沧海",
+  "M72": "默写 次北固山下",
+  "M73": "默写 闻王昌龄左迁龙标遥有此寄",
+  "M74": "默写 天净沙·秋思",
+  "M75": "默写 峨眉山月歌",
+  "M76": "默写 江南逢李龟年",
+  "M77": "默写 夜雨寄北",
+  "M78": "默写 秋词（其一）",
+  "M79": "默写 夜上受降城闻笛",
+  "M710": "默写 十一月四日风雨大作（其二）",
+  "M711": "默写 咏雪",
+  "M712": "默写 陈太丘与友期行",
+  "M713": "默写 论语十二章（节选）",
+  "M714": "默写 诫子书",
+  "M715": "默写 穿井得一人",
+  "M716": "默写 杞人忧天",
+  "M81": "默写 使至塞上",
+  "M82": "默写 黄鹤楼",
+  "M83": "默写 钱塘湖春行",
+  "M84": "默写 渡荆门送别",
+  "M85": "默写 野望",
+  "M86": "默写 答谢中书书",
+  "M87": "默写 记承天寺夜游",
+  "M88": "默写 三峡",
+  "M89": "默写 关雎（八下）",
+  "M810": "默写 蒹葭（八下）",
+  "M811": "默写 桃花源记（八下）",
+  "M812": "默写 小石潭记（八下）",
+  "M813": "默写 马说（八下）",
+  "M814": "默写 石壕吏（八下）",
+  "M815": "默写 茅屋为秋风所破歌（八下）",
+  "M816": "默写 卖炭翁（八下）",
+  "M817": "默写 虽有嘉肴（八下）",
+  "M818": "默写 大道之行也（八下）",
+  "E3RA": "进阶阅读（更长更难）",
+  "E4RA": "进阶阅读（更长更难）",
+  "E4B1": "四下 主题1 My Family and Home",
+  "E4B2": "四下 主题2 School and Friends",
+  "E4B3": "四下 主题3 Animals and Weather",
+  "E4B4": "四下 主题4 Food and Fun",
+  "E4B5": "四下 主题5 Hobbies and Sports",
+  "E4B6": "四下 主题6 Festivals",
+  "E4B7": "四下 主题7 Seasons and Nature",
+  "E4B8": "四下 主题8 Helping and Sharing",
+  "E4U7": "四下 Unit 1 Class rules",
+  "E4U8": "四下 Unit 2 Family rules",
+  "E4U9": "四下 Unit 3 Time for school",
+  "E4U10": "四下 Unit 4 Going shopping",
+  "E4U11": "四下 Unit 5 Farms and us",
+  "E4U12": "四下 Unit 6 From farm to table",
+  "R1": "一年级阅读小故事（带拼音）",
+  "V0": "三下 语文积累（词语·句子·标点）",
+  "V1": "下册第一单元（古诗三首·燕子·荷花·昆虫备忘录）",
+  "V2": "下册第二单元（守株待兔·会摇尾巴的狼·鹿角和鹿腿·池子与河流）",
+  "V3": "下册第三单元（海底世界·石缝·小虾）",
+  "V4": "下册第四单元（古诗三首·纸的发明·赵州桥·一幅名扬中外的画）",
+  "V5": "下册第五单元（胡萝卜先生的长胡子·我变成了一棵树）",
+  "V6": "下册第六单元（童年的水墨画·肥皂泡·灰雀·我不能失信）",
+  "V7": "下册第七单元（火烧云·暴风雨来临之前·我们奇妙的世界）",
+  "V8": "下册第八单元（慢性子裁缝和急性子顾客·漏·枣核）",
+  "Q1": "下册第一单元 识字（春夏秋冬·姓氏歌·小青蛙·猜字谜）",
+  "Q2": "下册第二单元（热爱中国共产党·吃水不忘挖井人·我多想去看看）",
+  "Q3": "下册第三单元（小公鸡和小鸭子·树和喜鹊·怎么都快乐）",
+  "Q4": "下册第四单元（静夜思·夜色·端午粽）",
+  "Q5": "下册第五单元 识字（动物儿歌·古对今·操场上·人之初）",
+  "Q6": "下册第六单元（古诗二首·浪花·荷叶圆圆·要下雨了）",
+  "Q7": "下册第七单元（文具的家·一分钟·动物王国开大会·小猴子下山）",
+  "Q8": "下册第八单元（棉花姑娘·咕咚·小壁虎借尾巴）",
+  "K1": "二下第一单元（古诗二首·找春天·开满鲜花的小路·邓小平爷爷植树）",
+  "K2": "二下第二单元（雷锋叔叔，你在哪里·千人糕·我不是最弱小的）",
+  "K3": "二下第三单元 识字（神州谣·传统节日·“贝”的故事·中国美食）",
+  "K4": "二下第四单元（彩色的梦·一匹出色的马·枫树上的喜鹊）",
+  "K5": "二下第五单元（寓言二则·画杨桃·小马过河）",
+  "K6": "二下第六单元（古诗二首·雷雨·要是你在野外迷了路·太空生活趣事多）",
+  "K7": "二下第七单元（大象的耳朵·蜘蛛开店·青蛙卖泥塘·小毛虫）",
+  "K8": "二下第八单元（羿射九日·黄帝的传说·大禹治水）",
+  "E3U7": "Unit 1 Meeting new people",
+  "E3U8": "Unit 2 My words and actions",
+  "E3U9": "Unit 3 Tools and senses for learning",
+  "E3U10": "Unit 4 Healthy food",
+  "E3U11": "Unit 5 Old things",
+  "E3U12": "Unit 6 Numbers in life",
+  "E3RB": "进阶阅读·下册（更长更难）",
+  "TS6": "下册 第一单元 观测天气",
+  "TS7": "下册 第二单元 植物的一生",
+  "TS8": "下册 第三单元 不同环境里的植物",
+  "TS9": "下册 第四单元 声音的奥秘",
+  "TS10": "下册 第五单元 人的呼吸和消化",
+  "TS11": "下册 专项学习"
  }
 }

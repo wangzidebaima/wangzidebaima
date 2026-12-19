@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b6-1",
+ "kind": "reading",
+ "title": "Learning to Play the Guitar",
+ "subtitle": "考点：学习乐器 / 过程 / 感受",
+ "unit": "RB6",
+ "passage": [
+  "Last year, my uncle gave me an old guitar for my birthday. I wanted to play it very much, but I didn’t know how. So I asked my music teacher, Mr. Brown, for help. He teaches guitar every Wednesday after school.",
+  "At first, my fingers hurt, and the music sounded terrible. I almost wanted to stop. But Mr. Brown said, “Practice for fifteen minutes every day, and you will get better.” I followed his advice. After three months, I could play a simple song. Now I play for my family on weekends. They always clap for me. I’m so happy!"
+ ],
+ "vocab": "guitar 吉他 · hurt 疼 · terrible 糟糕的 · practice 练习 · advice 建议 · clap 鼓掌",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b6-1-A1",
+     "type": "choice",
+     "stem": "Who gave the writer the guitar?",
+     "options": [
+      "His uncle.",
+      "His father.",
+      "His teacher.",
+      "His friend."
+     ],
+     "answer": "A",
+     "why": "my uncle gave me.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-1-A2",
+     "type": "choice",
+     "stem": "When does Mr. Brown teach guitar?",
+     "options": [
+      "Every Wednesday after school.",
+      "Every Monday in the morning.",
+      "Every Friday in the evening.",
+      "Every Sunday at noon time."
+     ],
+     "answer": "A",
+     "why": "every Wednesday after school.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-1-A3",
+     "type": "choice",
+     "stem": "How long should the writer practise every day?",
+     "options": [
+      "Fifteen minutes.",
+      "Five minutes.",
+      "One hour.",
+      "Three hours."
+     ],
+     "answer": "A",
+     "why": "fifteen minutes every day.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-1-A4",
+     "type": "choice",
+     "stem": "What happened after three months?",
+     "options": [
+      "He could play a simple song.",
+      "He lost his old guitar again.",
+      "He stopped all of his lessons.",
+      "He sold his guitar to a friend."
+     ],
+     "answer": "A",
+     "why": "could play a simple song.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b6-1-B1",
+     "type": "tf",
+     "stem": "At first, the music sounded great.",
+     "answer": "F",
+     "why": "sounded terrible.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-1-B2",
+     "type": "tf",
+     "stem": "The writer plays for his family on weekends.",
+     "answer": "T",
+     "why": "on weekends.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-1-B3",
+     "type": "tf",
+     "stem": "His family always claps for him.",
+     "answer": "T",
+     "why": "always clap.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b6-1-C1",
+     "type": "fill",
+     "stem": "The guitar was an ____ one.",
+     "answers": [
+      [
+       "old"
+      ]
+     ],
+     "why": "an old guitar.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-1-C2",
+     "type": "fill",
+     "stem": "At first, his ____ hurt.",
+     "answers": [
+      [
+       "fingers"
+      ]
+     ],
+     "why": "fingers hurt.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-1-C3",
+     "type": "fill",
+     "stem": "Mr. Brown is his ____ teacher.",
+     "answers": [
+      [
+       "music"
+      ]
+     ],
+     "why": "music teacher.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

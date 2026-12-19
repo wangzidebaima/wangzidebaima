@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b8-1",
+ "kind": "reading",
+ "title": "Helping Grandma",
+ "subtitle": "考点：帮助他人 / 家务 / 一般现在时",
+ "unit": "E4B8",
+ "passage": [
+  "Grandma lives alone in a small house near my school. After school, I visit her every Tuesday and Thursday. I help her water the flowers and clean the kitchen.",
+  "Sometimes I read stories to her because her eyes are not good. Grandma always smiles and says, “You are a good child.” Helping her makes me happy."
+ ],
+ "vocab": "alone 独自 · water 浇水 · kitchen 厨房 · smile 微笑 · happy 高兴的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b8-1-A1",
+     "type": "choice",
+     "stem": "Where does Grandma live?",
+     "options": [
+      "In a small house.",
+      "In a big city.",
+      "In a tall building.",
+      "In a school."
+     ],
+     "answer": "A",
+     "why": "in a small house.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-1-A2",
+     "type": "choice",
+     "stem": "When does the writer visit Grandma?",
+     "options": [
+      "Every Tuesday and Thursday.",
+      "Every Monday and Friday.",
+      "Every Sunday and Monday.",
+      "Every Wednesday only."
+     ],
+     "answer": "A",
+     "why": "every Tuesday and Thursday.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-1-A3",
+     "type": "choice",
+     "stem": "Why does the writer read to Grandma?",
+     "options": [
+      "Her eyes are not good.",
+      "Her ears are too small.",
+      "Her house is too dark.",
+      "Her books are too old."
+     ],
+     "answer": "A",
+     "why": "her eyes are not good.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-1-A4",
+     "type": "choice",
+     "stem": "How does the writer feel?",
+     "options": [
+      "Happy.",
+      "Tired.",
+      "Angry.",
+      "Bored."
+     ],
+     "answer": "A",
+     "why": "makes me happy.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b8-1-B1",
+     "type": "tf",
+     "stem": "Grandma lives with the writer.",
+     "answer": "F",
+     "why": "lives alone.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-1-B2",
+     "type": "tf",
+     "stem": "The writer helps clean the kitchen.",
+     "answer": "T",
+     "why": "clean the kitchen.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-1-B3",
+     "type": "tf",
+     "stem": "Grandma smiles at the writer.",
+     "answer": "T",
+     "why": "Grandma always smiles.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b8-1-C1",
+     "type": "fill",
+     "stem": "I help her ____ the flowers.",
+     "answers": [
+      [
+       "water"
+      ]
+     ],
+     "why": "water the flowers.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-1-C2",
+     "type": "fill",
+     "stem": "Sometimes I ____ stories to her.",
+     "answers": [
+      [
+       "read"
+      ]
+     ],
+     "why": "read stories to her.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-1-C3",
+     "type": "fill",
+     "stem": "Grandma says, “You are a good ____.”",
+     "answers": [
+      [
+       "child"
+      ]
+     ],
+     "why": "a good child.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

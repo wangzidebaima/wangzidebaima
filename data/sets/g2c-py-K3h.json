@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K3h",
+ "title": "看拼音选字（三）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K3",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K3h-A1",
+     "type": "choice",
+     "stem": "看拼音「táng」，是哪个字？",
+     "options": [
+      "钱",
+      "宵",
+      "堂",
+      "辣"
+     ],
+     "answer": "C",
+     "why": "táng 就是“堂”（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A2",
+     "type": "choice",
+     "stem": "看拼音「fǔ」，是哪个字？",
+     "options": [
+      "品",
+      "统",
+      "腐",
+      "州"
+     ],
+     "answer": "C",
+     "why": "fǔ 就是“腐”（中国美食）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A3",
+     "type": "choice",
+     "stem": "看拼音「tǒng」，是哪个字？",
+     "options": [
+      "浓",
+      "统",
+      "邦",
+      "堂"
+     ],
+     "answer": "B",
+     "why": "tǒng 就是“统”（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A4",
+     "type": "choice",
+     "stem": "看拼音「cái」，是哪个字？",
+     "options": [
+      "腐",
+      "绵",
+      "蘑",
+      "财"
+     ],
+     "answer": "D",
+     "why": "cái 就是“财”（“贝”的故事）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A5",
+     "type": "choice",
+     "stem": "看拼音「bǐng」，是哪个字？",
+     "options": [
+      "酱",
+      "饼",
+      "菇",
+      "菠"
+     ],
+     "answer": "B",
+     "why": "bǐng 就是“饼”（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A6",
+     "type": "choice",
+     "stem": "看拼音「shǎng」，是哪个字？",
+     "options": [
+      "菠",
+      "绵",
+      "潮",
+      "赏"
+     ],
+     "answer": "D",
+     "why": "shǎng 就是“赏”（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A7",
+     "type": "choice",
+     "stem": "看拼音「sǒng」，是哪个字？",
+     "options": [
+      "耸",
+      "蘑",
+      "宵",
+      "谣"
+     ],
+     "answer": "A",
+     "why": "sǒng 就是“耸”（神州谣）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A8",
+     "type": "choice",
+     "stem": "看拼音「dàn」，是哪个字？",
+     "options": [
+      "财",
+      "蛋",
+      "菇",
+      "邦"
+     ],
+     "answer": "B",
+     "why": "dàn 就是“蛋”（中国美食）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A9",
+     "type": "choice",
+     "stem": "看拼音「cuì」，是哪个字？",
+     "options": [
+      "宵",
+      "蒸",
+      "州",
+      "脆"
+     ],
+     "answer": "D",
+     "why": "cuì 就是“脆”（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3h-A10",
+     "type": "choice",
+     "stem": "看拼音「jiàng」，是哪个字？",
+     "options": [
+      "菊",
+      "酱",
+      "品",
+      "菇"
+     ],
+     "answer": "B",
+     "why": "jiàng 就是“酱”（中国美食）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

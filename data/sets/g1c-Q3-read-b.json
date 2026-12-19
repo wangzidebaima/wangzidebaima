@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q3-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q3",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q3-read-b-A1",
+     "type": "choice",
+     "stem": "“快”怎么读？",
+     "options": [
+      "kù",
+      "kē",
+      "kuài",
+      "ké"
+     ],
+     "answer": "C",
+     "why": "“快”读 kuài（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A2",
+     "type": "choice",
+     "stem": "“斤”怎么读？",
+     "options": [
+      "jié",
+      "jí",
+      "jì",
+      "jīn"
+     ],
+     "answer": "D",
+     "why": "“斤”读 jīn（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A3",
+     "type": "choice",
+     "stem": "“招”怎么读？",
+     "options": [
+      "zhàn",
+      "zhuō",
+      "zhǎn",
+      "zhāo"
+     ],
+     "answer": "D",
+     "why": "“招”读 zhāo（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A4",
+     "type": "choice",
+     "stem": "“哭”怎么读？",
+     "options": [
+      "kuài",
+      "kuān",
+      "kū",
+      "káng"
+     ],
+     "answer": "C",
+     "why": "“哭”读 kū（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A5",
+     "type": "choice",
+     "stem": "“丁”怎么读？",
+     "options": [
+      "dòu",
+      "dīng",
+      "pěng",
+      "bìng"
+     ],
+     "answer": "B",
+     "why": "“丁”读 dīng（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A6",
+     "type": "choice",
+     "stem": "“单”怎么读？",
+     "options": [
+      "huān",
+      "dòu",
+      "chuān",
+      "dān"
+     ],
+     "answer": "D",
+     "why": "“单”读 dān（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A7",
+     "type": "choice",
+     "stem": "“当”怎么读？",
+     "options": [
+      "dāng",
+      "dòu",
+      "tāng",
+      "jiǎng"
+     ],
+     "answer": "A",
+     "why": "“当”读 dāng（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A8",
+     "type": "choice",
+     "stem": "“居”怎么读？",
+     "options": [
+      "jiǎng",
+      "jù",
+      "jǐ",
+      "jū"
+     ],
+     "answer": "D",
+     "why": "“居”读 jū（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A9",
+     "type": "choice",
+     "stem": "“怎”怎么读？",
+     "options": [
+      "zhī",
+      "zhōng",
+      "hěn",
+      "zěn"
+     ],
+     "answer": "D",
+     "why": "“怎”读 zěn（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q3-read-b-A10",
+     "type": "choice",
+     "stem": "“跳”怎么读？",
+     "options": [
+      "tài",
+      "tiào",
+      "tōu",
+      "tíng"
+     ],
+     "answer": "B",
+     "why": "“跳”读 tiào（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

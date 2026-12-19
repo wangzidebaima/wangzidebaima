@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v7-2",
+ "kind": "listening",
+ "title": "Where Are You From?",
+ "subtitle": "对话",
+ "unit": "E3U7",
+ "speakers": {
+  "Mike": "c1",
+  "Tom": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Mike",
+   "t": "Look! That's our new neighbour, Mr Green."
+  },
+  {
+   "s": "Tom",
+   "t": "Who's that girl?"
+  },
+  {
+   "s": "Mike",
+   "t": "She's Amy. She's from the UK."
+  },
+  {
+   "s": "Tom",
+   "t": "Is she a student?"
+  },
+  {
+   "s": "Mike",
+   "t": "Yes, she is. She's in our class."
+  },
+  {
+   "s": "Tom",
+   "t": "Let's say hello to her."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v7-2-A1",
+     "type": "choice",
+     "stem": "Who is the new neighbour?",
+     "options": [
+      "Mr Black.",
+      "Mr White.",
+      "Mr Green."
+     ],
+     "answer": "C",
+     "why": "That's our new neighbour, Mr Green.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-2-A2",
+     "type": "choice",
+     "stem": "Where is Amy from?",
+     "options": [
+      "The UK.",
+      "The USA.",
+      "Canada."
+     ],
+     "answer": "A",
+     "why": "She's from the UK.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-2-A3",
+     "type": "choice",
+     "stem": "Is Amy a student?",
+     "options": [
+      "No, she isn't.",
+      "Yes, she is.",
+      "She is a teacher."
+     ],
+     "answer": "B",
+     "why": "Yes, she is.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v7-2-B1",
+     "type": "fill",
+     "stem": "Amy is from the ____.",
+     "answers": [
+      [
+       "uk"
+      ]
+     ],
+     "why": "She's from the UK.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-2-B2",
+     "type": "fill",
+     "stem": "Amy is in our ____.",
+     "answers": [
+      [
+       "class"
+      ]
+     ],
+     "why": "She's in our class.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q1-listen-c",
+ "kind": "cn",
+ "title": "听音选字（三）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-listen-c-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "李",
+      "氏",
+      "吹",
+      "情"
+     ],
+     "answer": "B",
+     "why": "这个字是“氏”，读 shì（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "氏。氏。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "李",
+      "卡",
+      "边",
+      "合"
+     ],
+     "answer": "B",
+     "why": "这个字是“卡”，读 kǎ（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "卡。卡。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "河",
+      "睛",
+      "欢",
+      "孙"
+     ],
+     "answer": "D",
+     "why": "这个字是“孙”，读 sūn（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "孙。孙。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "霜",
+      "令",
+      "无",
+      "计"
+     ],
+     "answer": "D",
+     "why": "这个字是“计”，读 jì（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "计。计。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "唱",
+      "睛",
+      "欢",
+      "式"
+     ],
+     "answer": "D",
+     "why": "这个字是“式”，读 shì（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "式。式。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "识",
+      "游",
+      "李",
+      "让"
+     ],
+     "answer": "A",
+     "why": "这个字是“识”，读 shí（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "识。识。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "喜",
+      "感",
+      "攻",
+      "猜"
+     ],
+     "answer": "B",
+     "why": "这个字是“感”，读 gǎn（猜字谜）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "感。感。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "氏",
+      "弓",
+      "图",
+      "式"
+     ],
+     "answer": "C",
+     "why": "这个字是“图”，读 tú（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "图。图。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "古",
+      "张",
+      "池",
+      "吹"
+     ],
+     "answer": "B",
+     "why": "这个字是“张”，读 zhāng（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "张。张。"
+    },
+    {
+     "id": "g1c-Q1-listen-c-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "飘",
+      "动",
+      "河",
+      "唱"
+     ],
+     "answer": "D",
+     "why": "这个字是“唱”，读 chàng（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "唱。唱。"
+    }
+   ]
+  }
+ ]
+}

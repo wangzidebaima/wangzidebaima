@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b4-1",
+ "kind": "reading",
+ "title": "The Silk Road Then and Now",
+ "subtitle": "考点：历史文化 / 因果 / 比较",
+ "unit": "E9B4",
+ "passage": [
+  "More than two thousand years ago, traders began to travel from China to Central Asia and Europe, carrying silk, tea and paper. Their long path was later called the Silk Road, although it was really many roads, not one.",
+  "The Silk Road carried more than goods. Ideas, religions, music and food also travelled along the way. For example, grapes and carrots came to China from the west, while Chinese paper-making spread to other lands.",
+  "Today, China has proposed the Belt and Road Initiative to bring countries closer again. New railways link Chinese cities with Europe, and goods that once took months by camel now arrive in about two weeks."
+ ],
+ "vocab": "trader 商人 · silk 丝绸 · goods 货物 · religion 宗教 · initiative 倡议 · camel 骆驼",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b4-1-A1",
+     "type": "choice",
+     "stem": "What did traders carry from China?",
+     "options": [
+      "Silk, tea and paper.",
+      "Cars, phones and computers.",
+      "Gold, glass and cotton.",
+      "Rice, steel and coal."
+     ],
+     "answer": "A",
+     "why": "silk, tea and paper.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-1-A2",
+     "type": "choice",
+     "stem": "What does “many roads, not one” mean?",
+     "options": [
+      "The Silk Road had many routes.",
+      "There was a single road only.",
+      "The road was very short.",
+      "The road ran through one city."
+     ],
+     "answer": "A",
+     "why": "many roads, not one.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-1-A3",
+     "type": "choice",
+     "stem": "What came to China from the west?",
+     "options": [
+      "Grapes and carrots.",
+      "Tea and silk.",
+      "Paper and ink.",
+      "Rice and wheat."
+     ],
+     "answer": "A",
+     "why": "grapes and carrots came to China from the west.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-1-A4",
+     "type": "choice",
+     "stem": "How long do goods take by train today?",
+     "options": [
+      "About two weeks.",
+      "About two days.",
+      "About two years.",
+      "About two hours."
+     ],
+     "answer": "A",
+     "why": "about two weeks.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b4-1-B1",
+     "type": "tf",
+     "stem": "The Silk Road carried only goods.",
+     "answer": "F",
+     "why": "more than goods.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-1-B2",
+     "type": "tf",
+     "stem": "Chinese paper-making spread to other lands.",
+     "answer": "T",
+     "why": "spread to other lands.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-1-B3",
+     "type": "tf",
+     "stem": "Goods once travelled by camel.",
+     "answer": "T",
+     "why": "by camel.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b4-1-C1",
+     "type": "fill",
+     "stem": "Traders began to travel more than two thousand years ____.",
+     "answers": [
+      [
+       "ago"
+      ]
+     ],
+     "why": "two thousand years ago.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-1-C2",
+     "type": "fill",
+     "stem": "New ____ link China with Europe.",
+     "answers": [
+      [
+       "railways"
+      ]
+     ],
+     "why": "New railways.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-1-C3",
+     "type": "fill",
+     "stem": "Ideas, music and ____ also travelled.",
+     "answers": [
+      [
+       "food"
+      ]
+     ],
+     "why": "music and food.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

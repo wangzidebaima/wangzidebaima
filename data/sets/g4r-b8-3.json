@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b8-3",
+ "kind": "reading",
+ "title": "Share a Book",
+ "subtitle": "考点：分享 / 图书角 / 建议",
+ "unit": "E4B8",
+ "passage": [
+  "Our class has a small book corner. Students bring their own books and share them with others. Everyone can borrow one book for a week.",
+  "Last month, I borrowed a book about space from Jim. I learned that the sun is a star. I also lent my story book to Nina. Sharing books is a great way to make friends and learn more."
+ ],
+ "vocab": "corner 角落 · borrow 借入 · lend 借出 · space 太空 · share 分享",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b8-3-A1",
+     "type": "choice",
+     "stem": "What does the class have?",
+     "options": [
+      "A small book corner.",
+      "A big toy room.",
+      "A new music room.",
+      "A long reading desk."
+     ],
+     "answer": "A",
+     "why": "a small book corner.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-3-A2",
+     "type": "choice",
+     "stem": "How long can students borrow a book?",
+     "options": [
+      "For a week.",
+      "For a day.",
+      "For a month.",
+      "For a year."
+     ],
+     "answer": "A",
+     "why": "for a week.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-3-A3",
+     "type": "choice",
+     "stem": "What was Jim’s book about?",
+     "options": [
+      "Space.",
+      "Animals.",
+      "Cooking.",
+      "Sports."
+     ],
+     "answer": "A",
+     "why": "a book about space.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b8-3-A4",
+     "type": "choice",
+     "stem": "Who borrowed the writer’s story book?",
+     "options": [
+      "Nina.",
+      "Jim.",
+      "Amy.",
+      "Tom."
+     ],
+     "answer": "A",
+     "why": "lent my story book to Nina.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b8-3-B1",
+     "type": "tf",
+     "stem": "Students bring their own books.",
+     "answer": "T",
+     "why": "bring their own books.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-3-B2",
+     "type": "tf",
+     "stem": "Students can borrow three books at a time.",
+     "answer": "F",
+     "why": "one book for a week.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-3-B3",
+     "type": "tf",
+     "stem": "The writer learned that the sun is a star.",
+     "answer": "T",
+     "why": "the sun is a star.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b8-3-C1",
+     "type": "fill",
+     "stem": "Everyone can ____ one book for a week.",
+     "answers": [
+      [
+       "borrow"
+      ]
+     ],
+     "why": "can borrow one book.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-3-C2",
+     "type": "fill",
+     "stem": "The sun is a ____.",
+     "answers": [
+      [
+       "star"
+      ]
+     ],
+     "why": "the sun is a star.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b8-3-C3",
+     "type": "fill",
+     "stem": "Sharing books is a great way to make ____.",
+     "answers": [
+      [
+       "friends"
+      ]
+     ],
+     "why": "make friends.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K5b",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K5b-A1",
+     "type": "choice",
+     "stem": "“费”怎么读？",
+     "options": [
+      "lèi",
+      "fǔ",
+      "fèi",
+      "fú"
+     ],
+     "answer": "C",
+     "why": "“费”读 fèi（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A2",
+     "type": "choice",
+     "stem": "“商”怎么读？",
+     "options": [
+      "shāng",
+      "shǎng",
+      "suí",
+      "dǒng"
+     ],
+     "answer": "A",
+     "why": "“商”读 shāng（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A3",
+     "type": "choice",
+     "stem": "“审”怎么读？",
+     "options": [
+      "shì",
+      "shǎng",
+      "shàn",
+      "shěn"
+     ],
+     "answer": "D",
+     "why": "“审”读 shěn（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A4",
+     "type": "choice",
+     "stem": "“肃”怎么读？",
+     "options": [
+      "sì",
+      "shùn",
+      "shí",
+      "sù"
+     ],
+     "answer": "D",
+     "why": "“肃”读 sù（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A5",
+     "type": "choice",
+     "stem": "“窿”怎么读？",
+     "options": [
+      "lìng",
+      "gōng",
+      "lóng",
+      "yǒng"
+     ],
+     "answer": "C",
+     "why": "“窿”读 lóng（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A6",
+     "type": "choice",
+     "stem": "“悔”怎么读？",
+     "options": [
+      "hū",
+      "hú",
+      "háng",
+      "huǐ"
+     ],
+     "answer": "D",
+     "why": "“悔”读 huǐ（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A7",
+     "type": "choice",
+     "stem": "“悦”怎么读？",
+     "options": [
+      "yuè",
+      "què",
+      "yǒng",
+      "yōng"
+     ],
+     "answer": "A",
+     "why": "“悦”读 yuè（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A8",
+     "type": "choice",
+     "stem": "“晌”怎么读？",
+     "options": [
+      "tòng",
+      "shǎng",
+      "zhōng",
+      "líng"
+     ],
+     "answer": "B",
+     "why": "“晌”读 shǎng（画杨桃）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A9",
+     "type": "choice",
+     "stem": "“棚”怎么读？",
+     "options": [
+      "péng",
+      "chuǎng",
+      "qiāng",
+      "bāng"
+     ],
+     "answer": "A",
+     "why": "“棚”读 péng（小马过河）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K5b-A10",
+     "type": "choice",
+     "stem": "“喘”怎么读？",
+     "options": [
+      "kǎn",
+      "chuǎn",
+      "cuàn",
+      "tǎn"
+     ],
+     "answer": "B",
+     "why": "“喘”读 chuǎn（寓言二则）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u9-4",
+ "kind": "reading",
+ "title": "We Learn in Class",
+ "subtitle": "考点：课堂 / 课堂用语 / Please ...",
+ "unit": "E3U9",
+ "dialogue": [
+  {
+   "s": "Miss Li",
+   "t": "Good morning, class. Open your books, please."
+  },
+  {
+   "s": "Class",
+   "t": "Good morning, Miss Li."
+  },
+  {
+   "s": "Miss Li",
+   "t": "Listen and read after me."
+  },
+  {
+   "s": "Ben",
+   "t": "Miss Li, I can't see the board."
+  },
+  {
+   "s": "Miss Li",
+   "t": "Please sit here, Ben."
+  },
+  {
+   "s": "Ben",
+   "t": "Thank you. Now I can see it."
+  }
+ ],
+ "vocab": "learn 学习 · class 班级 · listen 听 · read 读 · board 黑板 · morning 早晨 · after me 跟着我",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u9-4-A1",
+     "type": "choice",
+     "stem": "What do the students open?",
+     "options": [
+      "Their bags.",
+      "Their boxes.",
+      "Their books."
+     ],
+     "answer": "C",
+     "why": "Open your books, please.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u9-4-A2",
+     "type": "choice",
+     "stem": "What can't Ben see?",
+     "options": [
+      "The board.",
+      "The book.",
+      "The door."
+     ],
+     "answer": "A",
+     "why": "I can't see the board.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u9-4-A3",
+     "type": "choice",
+     "stem": "Where does Ben sit now?",
+     "options": [
+      "There.",
+      "Here.",
+      "Behind Amy."
+     ],
+     "answer": "B",
+     "why": "Please sit here, Ben.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u9-4-B1",
+     "type": "tf",
+     "stem": "Miss Li says \"Good morning\".",
+     "answer": "T",
+     "why": "Good morning, class.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-4-B2",
+     "type": "tf",
+     "stem": "Ben can't hear Miss Li.",
+     "answer": "F",
+     "why": "He can't see the board.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-4-B3",
+     "type": "tf",
+     "stem": "Ben can see the board at last.",
+     "answer": "T",
+     "why": "Now I can see it.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u9-4-C1",
+     "type": "fill",
+     "stem": "Open your ____, please.",
+     "answers": [
+      [
+       "books"
+      ]
+     ],
+     "why": "Open your books, please.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-4-C2",
+     "type": "fill",
+     "stem": "Listen and ____ after me.",
+     "answers": [
+      [
+       "read"
+      ]
+     ],
+     "why": "Listen and read after me.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-4-C3",
+     "type": "fill",
+     "stem": "I can't see the ____.",
+     "answers": [
+      [
+       "board"
+      ]
+     ],
+     "why": "I can't see the board.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

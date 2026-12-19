@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K4a",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K4a-A1",
+     "type": "choice",
+     "stem": "“枪”怎么读？",
+     "options": [
+      "péng",
+      "shǎng",
+      "téng",
+      "qiāng"
+     ],
+     "answer": "D",
+     "why": "“枪”读 qiāng（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A2",
+     "type": "choice",
+     "stem": "“株”怎么读？",
+     "options": [
+      "zhǒu",
+      "zhǎn",
+      "zhū",
+      "zhōng"
+     ],
+     "answer": "C",
+     "why": "“株”读 zhū（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A3",
+     "type": "choice",
+     "stem": "“渡”怎么读？",
+     "options": [
+      "dì",
+      "dàn",
+      "dǎo",
+      "dù"
+     ],
+     "answer": "D",
+     "why": "“渡”读 dù（枫树上的喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A4",
+     "type": "choice",
+     "stem": "“蹦”怎么读？",
+     "options": [
+      "sǒng",
+      "shāng",
+      "bāng",
+      "bèng"
+     ],
+     "answer": "D",
+     "why": "“蹦”读 bèng（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A5",
+     "type": "choice",
+     "stem": "“骑”怎么读？",
+     "options": [
+      "qián",
+      "qí",
+      "què",
+      "qiú"
+     ],
+     "answer": "B",
+     "why": "“骑”读 qí（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A6",
+     "type": "choice",
+     "stem": "“恋”怎么读？",
+     "options": [
+      "xuàn",
+      "jiàn",
+      "liàn",
+      "dàn"
+     ],
+     "answer": "C",
+     "why": "“恋”读 liàn（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A7",
+     "type": "choice",
+     "stem": "“克”怎么读？",
+     "options": [
+      "kǎn",
+      "kè",
+      "kū",
+      "kěn"
+     ],
+     "answer": "B",
+     "why": "“克”读 kè（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A8",
+     "type": "choice",
+     "stem": "“郁”怎么读？",
+     "options": [
+      "yǔ",
+      "yīng",
+      "yù",
+      "yáo"
+     ],
+     "answer": "C",
+     "why": "“郁”读 yù（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A9",
+     "type": "choice",
+     "stem": "“微”怎么读？",
+     "options": [
+      "wěn",
+      "wēi",
+      "wā",
+      "bēi"
+     ],
+     "answer": "B",
+     "why": "“微”读 wēi（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4a-A10",
+     "type": "choice",
+     "stem": "“梦”怎么读？",
+     "options": [
+      "mèng",
+      "chéng",
+      "mì",
+      "péng"
+     ],
+     "answer": "A",
+     "why": "“梦”读 mèng（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

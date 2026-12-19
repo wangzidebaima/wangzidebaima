@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b3-2",
+ "kind": "reading",
+ "title": "The Marshmallow Test",
+ "subtitle": "考点：心理实验 / 数字 / 结论",
+ "unit": "E9B3",
+ "passage": [
+  "In the 1960s, a scientist offered children a simple choice. Each child could eat one marshmallow at once, or wait for fifteen minutes and get two. Then the scientist left the room.",
+  "Some children ate the marshmallow right away. Others covered their eyes, sang songs or turned their chairs around to avoid looking at the sweet. Years later, the scientist found that the children who had waited usually did better at school and were healthier as adults.",
+  "Later studies showed that family background also plays a role, so waiting is not the only reason for success. Still, learning to control ourselves can help us in many ways, from saving money to keeping to a study plan."
+ ],
+ "vocab": "marshmallow 棉花糖 · offer 提供 · avoid 避免 · adult 成年人 · background 背景 · control 控制",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b3-2-A1",
+     "type": "choice",
+     "stem": "What choice did the scientist give the children?",
+     "options": [
+      "Eat one now or wait for two.",
+      "Eat two now or share them.",
+      "Eat none and go home.",
+      "Eat one with their parents."
+     ],
+     "answer": "A",
+     "why": "one marshmallow at once, or wait ... two.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-2-A2",
+     "type": "choice",
+     "stem": "How long did the children have to wait?",
+     "options": [
+      "Fifteen minutes.",
+      "Fifty minutes.",
+      "Five minutes.",
+      "One whole hour."
+     ],
+     "answer": "A",
+     "why": "fifteen minutes.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-2-A3",
+     "type": "choice",
+     "stem": "How did some children manage to wait?",
+     "options": [
+      "They sang songs or covered their eyes.",
+      "They secretly ate some other food.",
+      "They asked the scientist to stay.",
+      "They went to sleep on the floor."
+     ],
+     "answer": "A",
+     "why": "covered their eyes, sang songs.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-2-A4",
+     "type": "choice",
+     "stem": "What did later studies find?",
+     "options": [
+      "Family background also matters.",
+      "Waiting is the only reason.",
+      "Sweets are good for school.",
+      "Adults never learn control."
+     ],
+     "answer": "A",
+     "why": "family background also plays a role.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b3-2-B1",
+     "type": "tf",
+     "stem": "The experiment began in the 1960s.",
+     "answer": "T",
+     "why": "In the 1960s.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-2-B2",
+     "type": "tf",
+     "stem": "All the children ate the marshmallow at once.",
+     "answer": "F",
+     "why": "Some ... Others.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-2-B3",
+     "type": "tf",
+     "stem": "Self-control may help us save money.",
+     "answer": "T",
+     "why": "from saving money.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b3-2-C1",
+     "type": "fill",
+     "stem": "The scientist left the ____.",
+     "answers": [
+      [
+       "room"
+      ]
+     ],
+     "why": "left the room.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-2-C2",
+     "type": "fill",
+     "stem": "Waiting children did better at ____.",
+     "answers": [
+      [
+       "school"
+      ]
+     ],
+     "why": "did better at school.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-2-C3",
+     "type": "fill",
+     "stem": "Self-control helps us keep to a study ____.",
+     "answers": [
+      [
+       "plan"
+      ]
+     ],
+     "why": "a study plan.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

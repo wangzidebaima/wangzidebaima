@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b3-1",
+ "kind": "reading",
+ "title": "Rainy Day Fun",
+ "subtitle": "考点：天气 / 室内活动 / 感受",
+ "unit": "E4B3",
+ "passage": [
+  "It is raining today, so we can’t play outside. My brother and I stay at home. At first, we feel bored. Then Mum says, “Let’s do something fun!”",
+  "We draw pictures of the rain. Then we make paper boats and put them in a big basin. My brother’s boat is red, and mine is yellow. We also read comic books and eat hot soup. It is a great rainy day!"
+ ],
+ "vocab": "rainy 下雨的 · bored 无聊的 · basin 盆 · comic book 漫画书 · soup 汤",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b3-1-A1",
+     "type": "choice",
+     "stem": "Why can’t they play outside?",
+     "options": [
+      "It is raining.",
+      "It is snowing.",
+      "It is too hot.",
+      "It is too late."
+     ],
+     "answer": "A",
+     "why": "It is raining today.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-1-A2",
+     "type": "choice",
+     "stem": "How do they feel at first?",
+     "options": [
+      "Bored.",
+      "Excited.",
+      "Angry.",
+      "Sleepy."
+     ],
+     "answer": "A",
+     "why": "feel bored.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-1-A3",
+     "type": "choice",
+     "stem": "What colour is the writer’s boat?",
+     "options": [
+      "Yellow.",
+      "Red.",
+      "Blue.",
+      "Green."
+     ],
+     "answer": "A",
+     "why": "mine is yellow.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-1-A4",
+     "type": "choice",
+     "stem": "What do they eat?",
+     "options": [
+      "Hot soup.",
+      "Cold juice.",
+      "Ice cream.",
+      "Fried rice."
+     ],
+     "answer": "A",
+     "why": "hot soup.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b3-1-B1",
+     "type": "tf",
+     "stem": "They make paper boats.",
+     "answer": "T",
+     "why": "make paper boats.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-1-B2",
+     "type": "tf",
+     "stem": "Dad says “Let’s do something fun!”",
+     "answer": "F",
+     "why": "Mum says.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-1-B3",
+     "type": "tf",
+     "stem": "They think it is a great day.",
+     "answer": "T",
+     "why": "a great rainy day.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b3-1-C1",
+     "type": "fill",
+     "stem": "They draw pictures of the ____.",
+     "answers": [
+      [
+       "rain"
+      ]
+     ],
+     "why": "of the rain.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-1-C2",
+     "type": "fill",
+     "stem": "They put the boats in a big ____.",
+     "answers": [
+      [
+       "basin"
+      ]
+     ],
+     "why": "a big basin.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-1-C3",
+     "type": "fill",
+     "stem": "They read ____ books.",
+     "answers": [
+      [
+       "comic"
+      ]
+     ],
+     "why": "comic books.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

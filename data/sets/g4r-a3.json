@@ -1,0 +1,178 @@
+{
+ "id": "g4r-a3",
+ "kind": "reading",
+ "title": "Helping at Home",
+ "subtitle": "考点：家务 / 频率 / 一般现在时第三人称",
+ "unit": "E4RA",
+ "passage": [
+  "Lily is nine years old. She is a helpful girl. Every morning she makes her bed and puts her books into her schoolbag. After school, she often feeds the fish and waters the flowers.",
+  "Her mother cooks dinner at home, and Lily sets the table. Her father usually washes the car at the weekend, and Lily helps him with the water. Sometimes she sweeps the floor too.",
+  "Her parents say, “You are a good helper, Lily!” Lily smiles. She thinks helping at home is fun."
+ ],
+ "vocab": "helpful 乐于助人的 · feed 喂 · water 浇水 · set the table 摆餐具 · sweep 扫 · floor 地板 · helper 帮手",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-a3-A1",
+     "type": "choice",
+     "stem": "What does Lily do every morning?",
+     "options": [
+      "She feeds the fish.",
+      "She sets the table.",
+      "She washes the car.",
+      "She makes her bed."
+     ],
+     "answer": "D",
+     "why": "原文：Every morning she makes her bed。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a3-A2",
+     "type": "choice",
+     "stem": "What does Lily do after school?",
+     "options": [
+      "She cooks dinner.",
+      "She feeds the fish and waters the flowers.",
+      "She sweeps the floor.",
+      "She washes the car."
+     ],
+     "answer": "B",
+     "why": "原文：After school, she often feeds the fish and waters the flowers.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a3-A3",
+     "type": "choice",
+     "stem": "Who cooks dinner?",
+     "options": [
+      "Lily’s mother.",
+      "Lily.",
+      "Lily’s father.",
+      "Lily’s sister."
+     ],
+     "answer": "A",
+     "why": "原文：Her mother cooks dinner at home.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a3-A4",
+     "type": "choice",
+     "stem": "How does Lily feel about helping at home?",
+     "options": [
+      "She thinks it is boring.",
+      "She thinks it is fun.",
+      "She thinks it is tiring.",
+      "She does not like it."
+     ],
+     "answer": "B",
+     "why": "原文：She thinks helping at home is fun.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-a3-B1",
+     "type": "tf",
+     "stem": "Lily is ten years old.",
+     "answer": "F",
+     "why": "原文：Lily is nine years old.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a3-B2",
+     "type": "tf",
+     "stem": "Lily’s father washes the car at the weekend.",
+     "answer": "T",
+     "why": "原文：Her father usually washes the car at the weekend.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a3-B3",
+     "type": "tf",
+     "stem": "Lily never sweeps the floor.",
+     "answer": "F",
+     "why": "原文：Sometimes she sweeps the floor too.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "bed",
+    "fish",
+    "table",
+    "car",
+    "floor"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g4r-a3-C1",
+     "type": "fill",
+     "stem": "Lily makes her ____ every morning.",
+     "answers": [
+      [
+       "bed"
+      ]
+     ],
+     "why": "原文：makes her bed。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a3-C2",
+     "type": "fill",
+     "stem": "Lily feeds the ____ after school.",
+     "answers": [
+      [
+       "fish"
+      ]
+     ],
+     "why": "原文：feeds the fish。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a3-C3",
+     "type": "fill",
+     "stem": "Lily sets the ____ before dinner.",
+     "answers": [
+      [
+       "table"
+      ]
+     ],
+     "why": "原文：Lily sets the table。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g4r-a3-D1",
+     "type": "self",
+     "stem": "What do you do to help at home? （用英语写 1~2 句）",
+     "ref": "I wash the dishes and sweep the floor.",
+     "points": [
+      "说出做的事",
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

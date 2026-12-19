@@ -1,0 +1,149 @@
+{
+ "id": "g9mathk-16",
+ "kind": "math",
+ "title": "反比例函数的应用",
+ "subtitle": "反比例函数",
+ "unit": "MK9B3",
+ "mk": "chapmix",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9mathk-16-A1",
+     "type": "choice",
+     "stem": "面积为 12 的矩形，长为 x，宽为 y，则 y 与 x 的函数关系是",
+     "options": [
+      "y = 12/x",
+      "y = 12x",
+      "y = x/12",
+      "y = 12 − x"
+     ],
+     "answer": "A",
+     "why": "解析：xy = 12，所以 y = 12/x。正确答案是“y = 12/x”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-16-A2",
+     "type": "choice",
+     "stem": "点 P 在反比例函数 y = 8/x 的图象上，PA ⊥ x 轴于 A，O 为原点，则 △POA 的面积是",
+     "options": [
+      "8",
+      "4",
+      "2",
+      "16"
+     ],
+     "answer": "B",
+     "why": "解析：△POA 的面积 = |k|/2 = 8/2 = 4。正确答案是“4”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-16-A3",
+     "type": "choice",
+     "stem": "汽车行驶路程 120 km，速度 v（km/h）与时间 t（h）的关系是 v = 120/t，行驶 3 小时的速度是",
+     "options": [
+      "360 km/h",
+      "4 km/h",
+      "40 km/h",
+      "30 km/h"
+     ],
+     "answer": "C",
+     "why": "解析：v = 120 ÷ 3 = 40。正确答案是“40 km/h”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-16-A4",
+     "type": "choice",
+     "stem": "点 (1, y₁)、(2, y₂) 都在 y = 6/x 的图象上，则 y₁ 与 y₂ 的大小关系是",
+     "options": [
+      "y₁ < y₂",
+      "y₁ = y₂",
+      "无法比较",
+      "y₁ > y₂"
+     ],
+     "answer": "D",
+     "why": "解析：y₁ = 6，y₂ = 3，所以 y₁ > y₂。正确答案是“y₁ > y₂”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-16-A5",
+     "type": "choice",
+     "stem": "直线 y = x + 1 与双曲线 y = 2/x 的交点个数是",
+     "options": [
+      "2 个",
+      "0 个",
+      "1 个",
+      "3 个"
+     ],
+     "answer": "A",
+     "why": "解析：x + 1 = 2/x，x² + x − 2 = 0，解得 x = 1 或 x = −2，共 2 个交点。正确答案是“2 个”。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9mathk-16-B1",
+     "type": "tf",
+     "stem": "反比例函数 y = k/x（k ≠ 0）中，xy = k。",
+     "answer": "T",
+     "why": "解析：该说法正确。这是反比例函数的定义变形，乘积为定值 k。",
+     "pts": 1
+    },
+    {
+     "id": "g9mathk-16-B2",
+     "type": "tf",
+     "stem": "面积一定的矩形，长与宽成反比例。",
+     "answer": "T",
+     "why": "解析：该说法正确。xy = 面积（定值），所以长与宽成反比例。",
+     "pts": 1
+    },
+    {
+     "id": "g9mathk-16-B3",
+     "type": "tf",
+     "stem": "反比例函数的图象关于 y 轴对称。",
+     "answer": "F",
+     "why": "解析：该说法错误。反比例函数的图象关于原点对称，不关于 y 轴对称。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9mathk-16-C1",
+     "type": "fill",
+     "stem": "点 P 在 y = −6/x 的图象上，PA ⊥ x 轴于 A，则 △POA 的面积是 ____。",
+     "answers": [
+      [
+       "3"
+      ]
+     ],
+     "why": "解析：面积 = |k|/2 = 6/2 = 3。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-16-C2",
+     "type": "fill",
+     "stem": "蓄水池容积 100 m³，注水速度 v（m³/h）与时间 t（h）的关系是 t = 100/v，当 v = 20 时，t = ____ 小时。",
+     "answers": [
+      [
+       "5"
+      ]
+     ],
+     "why": "解析：t = 100 ÷ 20 = 5（小时）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

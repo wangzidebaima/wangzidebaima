@@ -1,0 +1,77 @@
+{
+ "id": "g1c-r3",
+ "kind": "reading",
+ "title": "下雨了",
+ "subtitle": "阅读·小故事",
+ "unit": "R1",
+ "mk": "cnread",
+ "passage": [
+  "天阴了，下雨了。",
+  "小明没有带伞。",
+  "同学小红说：“我们一起打伞吧！”",
+  "两个人高高兴兴地回家了。"
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-r3-A1",
+     "type": "choice",
+     "stem": "天气怎么样？",
+     "options": [
+      "出太阳了",
+      "下大雪了",
+      "下雨了"
+     ],
+     "answer": "C",
+     "why": "第一句：天阴了，下雨了。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r3-A2",
+     "type": "choice",
+     "stem": "谁没有带伞？",
+     "options": [
+      "小红",
+      "小明",
+      "老师"
+     ],
+     "answer": "B",
+     "why": "第二句：小明没有带伞。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r3-A3",
+     "type": "choice",
+     "stem": "小红是怎么帮小明的？",
+     "options": [
+      "和他一起打伞",
+      "把伞送给他",
+      "让他淋雨"
+     ],
+     "answer": "A",
+     "why": "小红说：“我们一起打伞吧！”",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g1c-r3-B1",
+     "type": "tf",
+     "stem": "小明和小红哭着回家。",
+     "answer": "F",
+     "why": "两个人是高高兴兴地回家的。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

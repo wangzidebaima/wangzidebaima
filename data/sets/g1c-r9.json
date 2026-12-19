@@ -1,0 +1,77 @@
+{
+ "id": "g1c-r9",
+ "kind": "reading",
+ "title": "我和妈妈",
+ "subtitle": "阅读·小故事",
+ "unit": "R1",
+ "mk": "cnread",
+ "passage": [
+  "妈妈在做饭，我来帮忙。",
+  "我洗菜，妈妈切菜。",
+  "饭做好了，爸爸回来了。",
+  "我们一家人高兴地吃饭。"
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-r9-A1",
+     "type": "choice",
+     "stem": "谁在做饭？",
+     "options": [
+      "爸爸",
+      "妈妈",
+      "奶奶"
+     ],
+     "answer": "B",
+     "why": "第一句：妈妈在做饭。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r9-A2",
+     "type": "choice",
+     "stem": "“我”帮妈妈做什么？",
+     "options": [
+      "切菜",
+      "洗菜",
+      "炒菜"
+     ],
+     "answer": "B",
+     "why": "第二句：我洗菜，妈妈切菜。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r9-A3",
+     "type": "choice",
+     "stem": "饭做好了，谁回来了？",
+     "options": [
+      "爷爷",
+      "老师",
+      "爸爸"
+     ],
+     "answer": "C",
+     "why": "第三句：爸爸回来了。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g1c-r9-B1",
+     "type": "tf",
+     "stem": "一家人在一起吃饭。",
+     "answer": "T",
+     "why": "最后一句：我们一家人高兴地吃饭。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

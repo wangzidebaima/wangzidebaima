@@ -1,0 +1,151 @@
+{
+ "id": "g6r-b4-3",
+ "kind": "reading",
+ "title": "Slow and Steady",
+ "subtitle": "考点：寓言 / 顺序 / 寓意",
+ "unit": "E6B4",
+ "passage": [
+  "A hare was very proud of his speed. One day, he laughed at a tortoise, “You are so slow! Let’s have a race.” The tortoise agreed. All the animals came to watch the race.",
+  "The hare ran fast and was soon far ahead. He thought, “I will take a short nap under this tree.” But he slept for a long time. The tortoise kept walking slowly and never stopped. When the hare woke up, the tortoise was already at the finish line. Slow and steady wins the race."
+ ],
+ "vocab": "hare 野兔 · tortoise 乌龟 · race 比赛 · nap 小睡 · steady 稳定的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g6r-b4-3-A1",
+     "type": "choice",
+     "stem": "Why was the hare proud?",
+     "options": [
+      "He could run fast.",
+      "He had long ears.",
+      "He had a big house.",
+      "He was very rich."
+     ],
+     "answer": "A",
+     "why": "proud of his speed.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b4-3-A2",
+     "type": "choice",
+     "stem": "What did the hare do during the race?",
+     "options": [
+      "He took a nap.",
+      "He ate some carrots.",
+      "He met his friends.",
+      "He ran the wrong way."
+     ],
+     "answer": "A",
+     "why": "take a short nap under this tree.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b4-3-A3",
+     "type": "choice",
+     "stem": "Why did the tortoise win?",
+     "options": [
+      "He never stopped walking.",
+      "He ran faster than the hare.",
+      "He used a little bike.",
+      "He took a shortcut."
+     ],
+     "answer": "A",
+     "why": "kept walking slowly and never stopped.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b4-3-A4",
+     "type": "choice",
+     "stem": "What does the story teach us?",
+     "options": [
+      "Slow and steady wins.",
+      "Fast animals always win.",
+      "Sleep is very helpful.",
+      "Animals should not race."
+     ],
+     "answer": "A",
+     "why": "Slow and steady wins the race.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g6r-b4-3-B1",
+     "type": "tf",
+     "stem": "The tortoise agreed to the race.",
+     "answer": "T",
+     "why": "The tortoise agreed.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b4-3-B2",
+     "type": "tf",
+     "stem": "The hare slept for a short time.",
+     "answer": "F",
+     "why": "slept for a long time.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b4-3-B3",
+     "type": "tf",
+     "stem": "The tortoise was at the finish line when the hare woke up.",
+     "answer": "T",
+     "why": "already at the finish line.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g6r-b4-3-C1",
+     "type": "fill",
+     "stem": "The hare was proud of his ____.",
+     "answers": [
+      [
+       "speed"
+      ]
+     ],
+     "why": "proud of his speed.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b4-3-C2",
+     "type": "fill",
+     "stem": "He took a nap under a ____.",
+     "answers": [
+      [
+       "tree"
+      ]
+     ],
+     "why": "under this tree.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b4-3-C3",
+     "type": "fill",
+     "stem": "Slow and ____ wins the race.",
+     "answers": [
+      [
+       "steady"
+      ]
+     ],
+     "why": "Slow and steady.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

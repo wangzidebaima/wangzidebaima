@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b8-1",
+ "kind": "reading",
+ "title": "Learning to Learn",
+ "subtitle": "考点：学习方法 / 建议 / 因果",
+ "unit": "E8B8",
+ "passage": [
+  "Many students study for hours but still do not get good marks. Teachers say the problem is often not time but method.",
+  "First, make a plan. Write down what you want to finish today and do the hardest task first, when your mind is fresh. Second, use short breaks. Studying for forty minutes and then resting for ten helps you remember more.",
+  "Finally, review what you have learned before you sleep. Our brain keeps important information during sleep. If you also explain new ideas to a friend in your own words, you will understand them much better."
+ ],
+ "vocab": "method 方法 · fresh 清醒的 · review 复习 · brain 大脑 · information 信息 · explain 解释",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b8-1-A1",
+     "type": "choice",
+     "stem": "What is often the problem, according to teachers?",
+     "options": [
+      "Method, not time.",
+      "Time, not method.",
+      "The size of the school.",
+      "The weather outside."
+     ],
+     "answer": "A",
+     "why": "not time but method.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-1-A2",
+     "type": "choice",
+     "stem": "When should you do the hardest task?",
+     "options": [
+      "First, when your mind is fresh.",
+      "Last, when you feel very tired.",
+      "Only on the weekend at home.",
+      "Right before going to a party."
+     ],
+     "answer": "A",
+     "why": "hardest task first, when your mind is fresh.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-1-A3",
+     "type": "choice",
+     "stem": "What study pattern is suggested?",
+     "options": [
+      "Forty minutes, then a ten-minute rest.",
+      "Four hours without any rest at all.",
+      "Ten minutes, then a very long game.",
+      "Two hours, then a very long sleep."
+     ],
+     "answer": "A",
+     "why": "forty minutes and then resting for ten.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-1-A4",
+     "type": "choice",
+     "stem": "Why review before sleeping?",
+     "options": [
+      "The brain keeps important information.",
+      "The brain becomes much smaller then.",
+      "Sleep makes you forget everything.",
+      "The night is always very quiet."
+     ],
+     "answer": "A",
+     "why": "Our brain keeps important information during sleep.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b8-1-B1",
+     "type": "tf",
+     "stem": "The writer suggests making a plan.",
+     "answer": "T",
+     "why": "make a plan.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-1-B2",
+     "type": "tf",
+     "stem": "Explaining ideas to friends is useless.",
+     "answer": "F",
+     "why": "you will understand them much better.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-1-B3",
+     "type": "tf",
+     "stem": "Studying longer always means better marks.",
+     "answer": "F",
+     "why": "study for hours but still do not get good marks.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b8-1-C1",
+     "type": "fill",
+     "stem": "Do the ____ task first.",
+     "answers": [
+      [
+       "hardest"
+      ]
+     ],
+     "why": "hardest task first.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-1-C2",
+     "type": "fill",
+     "stem": "Use short ____ when studying.",
+     "answers": [
+      [
+       "breaks"
+      ]
+     ],
+     "why": "short breaks.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-1-C3",
+     "type": "fill",
+     "stem": "Explain new ideas in your own ____.",
+     "answers": [
+      [
+       "words"
+      ]
+     ],
+     "why": "in your own words.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

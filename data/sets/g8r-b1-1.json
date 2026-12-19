@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b1-1",
+ "kind": "reading",
+ "title": "Breakfast Matters",
+ "subtitle": "考点：健康饮食 / because / 建议",
+ "unit": "E8B1",
+ "passage": [
+  "Many students skip breakfast because they get up late or do not feel hungry in the morning. However, doctors say that breakfast is the most important meal of the day.",
+  "After a night’s sleep, our body needs energy. If we do not eat in the morning, we may feel tired and find it hard to pay attention in class. A good breakfast should have milk, eggs, bread and some fruit.",
+  "Tom used to skip breakfast. Last month, his mother asked him to get up twenty minutes earlier and eat with the family. Now he feels much better and has become more active in class."
+ ],
+ "vocab": "skip 跳过 · energy 能量 · pay attention 注意 · active 积极的 · used to 过去常常",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b1-1-A1",
+     "type": "choice",
+     "stem": "Why do many students skip breakfast?",
+     "options": [
+      "They get up late or are not hungry.",
+      "They have no money for it.",
+      "They do not like drinking milk.",
+      "They want to lose some weight."
+     ],
+     "answer": "A",
+     "why": "because they get up late or do not feel hungry.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b1-1-A2",
+     "type": "choice",
+     "stem": "What happens if we do not eat in the morning?",
+     "options": [
+      "We may feel tired in class.",
+      "We will grow taller.",
+      "We will sleep better.",
+      "We will have more energy."
+     ],
+     "answer": "A",
+     "why": "we may feel tired and find it hard to pay attention.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b1-1-A3",
+     "type": "choice",
+     "stem": "Which of the following is NOT in a good breakfast?",
+     "options": [
+      "Candy.",
+      "Milk.",
+      "Eggs.",
+      "Fruit."
+     ],
+     "answer": "A",
+     "why": "milk, eggs, bread and some fruit.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b1-1-A4",
+     "type": "choice",
+     "stem": "What did Tom’s mother ask him to do?",
+     "options": [
+      "Get up earlier and eat with the family.",
+      "Stay in bed a bit longer in the morning.",
+      "Eat his breakfast at school with friends.",
+      "Drink only a glass of water at home."
+     ],
+     "answer": "A",
+     "why": "get up twenty minutes earlier and eat with the family.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b1-1-B1",
+     "type": "tf",
+     "stem": "Doctors think breakfast is the most important meal.",
+     "answer": "T",
+     "why": "the most important meal of the day.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b1-1-B2",
+     "type": "tf",
+     "stem": "Tom still skips breakfast now.",
+     "answer": "F",
+     "why": "Now he feels much better... after eating breakfast.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b1-1-B3",
+     "type": "tf",
+     "stem": "A good breakfast needs only bread.",
+     "answer": "F",
+     "why": "Also milk, eggs and fruit.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b1-1-C1",
+     "type": "fill",
+     "stem": "After a night’s sleep, our body needs ____.",
+     "answers": [
+      [
+       "energy"
+      ]
+     ],
+     "why": "our body needs energy.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b1-1-C2",
+     "type": "fill",
+     "stem": "Tom got up ____ minutes earlier.",
+     "answers": [
+      [
+       "twenty"
+      ]
+     ],
+     "why": "twenty minutes earlier.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b1-1-C3",
+     "type": "fill",
+     "stem": "Now Tom has become more ____ in class.",
+     "answers": [
+      [
+       "active"
+      ]
+     ],
+     "why": "more active in class.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "g3c-V2-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "生字认读，选出正确的拼音",
+ "unit": "V2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3c-V2-read-b-A1",
+     "type": "choice",
+     "stem": "“猾”怎么读？",
+     "options": [
+      "hè",
+      "hàn",
+      "háo",
+      "huá"
+     ],
+     "answer": "D",
+     "why": "“猾”读 huá（会摇尾巴的狼）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A2",
+     "type": "choice",
+     "stem": "“毫”怎么读？",
+     "options": [
+      "háo",
+      "hè",
+      "hàn",
+      "hún"
+     ],
+     "answer": "A",
+     "why": "“毫”读 háo（会摇尾巴的狼）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A3",
+     "type": "choice",
+     "stem": "“逸”怎么读？",
+     "options": [
+      "yóu",
+      "yāo",
+      "yì",
+      "yíng"
+     ],
+     "answer": "C",
+     "why": "“逸”读 yì（池子与河流）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A4",
+     "type": "choice",
+     "stem": "“凭”怎么读？",
+     "options": [
+      "pèi",
+      "píng",
+      "sǎng",
+      "cōng"
+     ],
+     "answer": "B",
+     "why": "“凭”读 píng（池子与河流）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A5",
+     "type": "choice",
+     "stem": "“凶”怎么读？",
+     "options": [
+      "xuán",
+      "xiōng",
+      "shèng",
+      "líng"
+     ],
+     "answer": "B",
+     "why": "“凶”读 xiōng（会摇尾巴的狼）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A6",
+     "type": "choice",
+     "stem": "“释”怎么读？",
+     "options": [
+      "sī",
+      "shì",
+      "shèng",
+      "shān"
+     ],
+     "answer": "B",
+     "why": "“释”读 shì（守株待兔）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A7",
+     "type": "choice",
+     "stem": "“哲”怎么读？",
+     "options": [
+      "zhàng",
+      "zé",
+      "zhèng",
+      "zhé"
+     ],
+     "answer": "D",
+     "why": "“哲”读 zhé（池子与河流）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A8",
+     "type": "choice",
+     "stem": "“耕”怎么读？",
+     "options": [
+      "guàn",
+      "líng",
+      "gēng",
+      "sǎng"
+     ],
+     "answer": "C",
+     "why": "“耕”读 gēng（守株待兔）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A9",
+     "type": "choice",
+     "stem": "“扯”怎么读？",
+     "options": [
+      "cháng",
+      "chě",
+      "chǔ",
+      "chán"
+     ],
+     "answer": "B",
+     "why": "“扯”读 chě（鹿角和鹿腿）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V2-read-b-A10",
+     "type": "choice",
+     "stem": "“尊”怎么读？",
+     "options": [
+      "zūn",
+      "zhí",
+      "zǎo",
+      "zhū"
+     ],
+     "answer": "A",
+     "why": "“尊”读 zūn（池子与河流）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

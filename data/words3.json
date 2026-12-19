@@ -1200,6 +1200,1304 @@
 "zh": "请把蛋糕切开。"
 }
 ]
+},
+{
+"id": "U7",
+"name": "下册 Unit 1 Meeting new people",
+"items": [
+{
+"id": "U7-1",
+"en": "where",
+"pos": "",
+"zh": "在哪里；到哪里",
+"zh1": "在哪里",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-2",
+"en": "from",
+"pos": "",
+"zh": "来自，从……来",
+"zh1": "来自，从……来",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-3",
+"en": "about",
+"pos": "",
+"zh": "关于；大约",
+"zh1": "关于",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-4",
+"en": "today",
+"pos": "",
+"zh": "今天",
+"zh1": "今天",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-5",
+"en": "teacher",
+"pos": "",
+"zh": "教师",
+"zh1": "教师",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-6",
+"en": "student",
+"pos": "",
+"zh": "学生",
+"zh1": "学生",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-7",
+"en": "after",
+"pos": "",
+"zh": "在……后面",
+"zh1": "在……后面",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-8",
+"en": "who",
+"pos": "",
+"zh": "谁；什么人",
+"zh1": "谁",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-9",
+"en": "girl",
+"pos": "",
+"zh": "女孩",
+"zh1": "女孩",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-10",
+"en": "neighbour",
+"pos": "",
+"zh": "邻居",
+"zh1": "邻居",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-11",
+"en": "boy",
+"pos": "",
+"zh": "男孩",
+"zh1": "男孩",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-12",
+"en": "woman",
+"pos": "",
+"zh": "成年女子；妇女",
+"zh1": "成年女子",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-13",
+"en": "man",
+"pos": "",
+"zh": "成年男子；男人",
+"zh1": "成年男子",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-14",
+"en": "Mr",
+"pos": "",
+"zh": "先生",
+"zh1": "先生",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-15",
+"en": "classmate",
+"pos": "",
+"zh": "同班同学",
+"zh1": "同班同学",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-16",
+"en": "he",
+"pos": "",
+"zh": "他",
+"zh1": "他",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-17",
+"en": "also",
+"pos": "",
+"zh": "也",
+"zh1": "也",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-18",
+"en": "English",
+"pos": "",
+"zh": "英语的；英语",
+"zh1": "英语的",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-19",
+"en": "she",
+"pos": "",
+"zh": "她",
+"zh1": "她",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-20",
+"en": "very",
+"pos": "",
+"zh": "很；非常；十分",
+"zh1": "很",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U7-21",
+"en": "UK",
+"pos": "",
+"zh": "英国",
+"zh1": "英国",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-22",
+"en": "China",
+"pos": "",
+"zh": "中国",
+"zh1": "中国",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-23",
+"en": "Canada",
+"pos": "",
+"zh": "加拿大",
+"zh1": "加拿大",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U7-24",
+"en": "USA",
+"pos": "",
+"zh": "美国",
+"zh1": "美国",
+"bold": true,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U7-s1",
+"en": "What's your name?",
+"zh": "你叫什么名字？"
+},
+{
+"id": "U7-s2",
+"en": "My name's Amy Green.",
+"zh": "我叫埃米·格林。"
+},
+{
+"id": "U7-s3",
+"en": "Where are you from?",
+"zh": "你是哪里人？"
+},
+{
+"id": "U7-s4",
+"en": "I'm from the UK.",
+"zh": "我是英国人。"
+},
+{
+"id": "U7-s5",
+"en": "Let me help.",
+"zh": "我来帮忙。"
+},
+{
+"id": "U7-s6",
+"en": "After you!",
+"zh": "您先请！"
+},
+{
+"id": "U7-s7",
+"en": "You're welcome.",
+"zh": "别客气。"
+},
+{
+"id": "U7-s8",
+"en": "Who's that girl?",
+"zh": "那个女孩是谁？"
+},
+{
+"id": "U7-s9",
+"en": "That's our new neighbour, Amy.",
+"zh": "是我们的新邻居埃米。"
+}
+]
+},
+{
+"id": "U8",
+"name": "下册 Unit 2 My words and actions",
+"items": [
+{
+"id": "U8-1",
+"en": "has",
+"pos": "",
+"zh": "具有",
+"zh1": "具有",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-2",
+"en": "long",
+"pos": "",
+"zh": "长的",
+"zh1": "长的",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-3",
+"en": "body",
+"pos": "",
+"zh": "身体",
+"zh1": "身体",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-4",
+"en": "short",
+"pos": "",
+"zh": "短的；个子矮的",
+"zh1": "短的",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-5",
+"en": "leg",
+"pos": "",
+"zh": "腿",
+"zh1": "腿",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-6",
+"en": "right",
+"pos": "",
+"zh": "准确，确切，恰当",
+"zh1": "准确，确切，恰当",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-7",
+"en": "fat",
+"pos": "",
+"zh": "肥的；肥胖的",
+"zh1": "肥的",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-8",
+"en": "thin",
+"pos": "",
+"zh": "瘦的",
+"zh1": "瘦的",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-9",
+"en": "slow",
+"pos": "",
+"zh": "缓慢的；慢的",
+"zh1": "缓慢的",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-10",
+"en": "love",
+"pos": "",
+"zh": "喜爱；爱",
+"zh1": "喜爱",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-11",
+"en": "tail",
+"pos": "",
+"zh": "尾；尾巴",
+"zh1": "尾",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-12",
+"en": "her",
+"pos": "",
+"zh": "她；她的",
+"zh1": "她",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-13",
+"en": "gift",
+"pos": "",
+"zh": "礼物",
+"zh1": "礼物",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-14",
+"en": "picture",
+"pos": "",
+"zh": "图画；绘画",
+"zh1": "图画",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-15",
+"en": "card",
+"pos": "",
+"zh": "贺卡；慰问卡；卡片",
+"zh1": "贺卡",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-16",
+"en": "sing",
+"pos": "",
+"zh": "唱；演唱",
+"zh1": "唱",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-17",
+"en": "dance",
+"pos": "",
+"zh": "跳舞",
+"zh1": "跳舞",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U8-18",
+"en": "talk",
+"pos": "",
+"zh": "说话；讲话；谈话",
+"zh1": "说话",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-19",
+"en": "face",
+"pos": "",
+"zh": "脸；面孔",
+"zh1": "脸",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-20",
+"en": "all",
+"pos": "",
+"zh": "所有；全部",
+"zh1": "所有",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-21",
+"en": "song",
+"pos": "",
+"zh": "歌；歌曲",
+"zh1": "歌",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-22",
+"en": "or",
+"pos": "",
+"zh": "或；或者；还是",
+"zh1": "或",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-23",
+"en": "so",
+"pos": "",
+"zh": "这么，那么",
+"zh1": "这么，那么",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U8-24",
+"en": "much",
+"pos": "",
+"zh": "许多；大量",
+"zh1": "许多",
+"bold": false,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U8-s1",
+"en": "It has a long body and short legs.",
+"zh": "它有长长的身体和短短的腿。"
+},
+{
+"id": "U8-s2",
+"en": "Dogs are friendly.",
+"zh": "狗是友善的。"
+},
+{
+"id": "U8-s3",
+"en": "Do you often say that to your mum?",
+"zh": "你经常对妈妈那么说吗？"
+},
+{
+"id": "U8-s4",
+"en": "Yes, I do.",
+"zh": "是的。"
+},
+{
+"id": "U8-s5",
+"en": "I often make her gifts.",
+"zh": "我经常给她做礼物。"
+},
+{
+"id": "U8-s6",
+"en": "We express ourselves in many ways.",
+"zh": "我们用很多种方式表达自己。"
+}
+]
+},
+{
+"id": "U9",
+"name": "下册 Unit 3 Tools and senses for learning",
+"items": [
+{
+"id": "U9-1",
+"en": "eraser",
+"pos": "",
+"zh": "橡皮",
+"zh1": "橡皮",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-2",
+"en": "find",
+"pos": "",
+"zh": "找到；找回",
+"zh1": "找到",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-3",
+"en": "ruler",
+"pos": "",
+"zh": "直尺",
+"zh1": "直尺",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-4",
+"en": "pen",
+"pos": "",
+"zh": "钢笔",
+"zh1": "钢笔",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-5",
+"en": "pencil",
+"pos": "",
+"zh": "铅笔",
+"zh1": "铅笔",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-6",
+"en": "book",
+"pos": "",
+"zh": "书；书籍",
+"zh1": "书",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-7",
+"en": "bag",
+"pos": "",
+"zh": "包；袋",
+"zh1": "包",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-8",
+"en": "paper",
+"pos": "",
+"zh": "纸",
+"zh1": "纸",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-9",
+"en": "these",
+"pos": "",
+"zh": "这些",
+"zh1": "这些",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-10",
+"en": "see",
+"pos": "",
+"zh": "看见",
+"zh1": "看见",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-11",
+"en": "smell",
+"pos": "",
+"zh": "闻",
+"zh1": "闻",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-12",
+"en": "taste",
+"pos": "",
+"zh": "尝",
+"zh1": "尝",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-13",
+"en": "hear",
+"pos": "",
+"zh": "听见；听到",
+"zh1": "听见",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-14",
+"en": "touch",
+"pos": "",
+"zh": "触摸；碰",
+"zh1": "触摸",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U9-15",
+"en": "nose",
+"pos": "",
+"zh": "鼻；鼻子",
+"zh1": "鼻",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-16",
+"en": "tongue",
+"pos": "",
+"zh": "舌；舌头",
+"zh1": "舌",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-17",
+"en": "class",
+"pos": "",
+"zh": "课；班级",
+"zh1": "课",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-18",
+"en": "in class",
+"pos": "",
+"zh": "在课堂上",
+"zh1": "在课堂上",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-19",
+"en": "computer",
+"pos": "",
+"zh": "计算机；电脑",
+"zh1": "计算机",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U9-20",
+"en": "learn",
+"pos": "",
+"zh": "学；学习",
+"zh1": "学",
+"bold": false,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U9-s1",
+"en": "Excuse me.",
+"zh": "劳驾。"
+},
+{
+"id": "U9-s2",
+"en": "Can I use your eraser, please?",
+"zh": "我能用一下你的橡皮吗？"
+},
+{
+"id": "U9-s3",
+"en": "Sure.",
+"zh": "Here you are. 当然。给你。"
+},
+{
+"id": "U9-s4",
+"en": "No problem.",
+"zh": "没问题。"
+},
+{
+"id": "U9-s5",
+"en": "What are these?",
+"zh": "这些是什么？"
+},
+{
+"id": "U9-s6",
+"en": "They're grapes.",
+"zh": "是葡萄。"
+},
+{
+"id": "U9-s7",
+"en": "What about this?",
+"zh": "这个呢？"
+}
+]
+},
+{
+"id": "U10",
+"name": "下册 Unit 4 Healthy food",
+"items": [
+{
+"id": "U10-1",
+"en": "breakfast",
+"pos": "",
+"zh": "早餐；早饭",
+"zh1": "早餐",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U10-2",
+"en": "time",
+"pos": "",
+"zh": "时间",
+"zh1": "时间",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U10-3",
+"en": "bread",
+"pos": "",
+"zh": "面包",
+"zh1": "面包",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-4",
+"en": "egg",
+"pos": "",
+"zh": "蛋；鸡蛋",
+"zh1": "蛋",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-5",
+"en": "milk",
+"pos": "",
+"zh": "奶",
+"zh1": "奶",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-6",
+"en": "noodle",
+"pos": "",
+"zh": "面条",
+"zh1": "面条",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-7",
+"en": "juice",
+"pos": "",
+"zh": "果汁",
+"zh1": "果汁",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-8",
+"en": "rice",
+"pos": "",
+"zh": "大米",
+"zh1": "大米",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-9",
+"en": "meat",
+"pos": "",
+"zh": "肉",
+"zh1": "肉",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-10",
+"en": "vegetable",
+"pos": "",
+"zh": "蔬菜",
+"zh1": "蔬菜",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-11",
+"en": "healthy",
+"pos": "",
+"zh": "健康的",
+"zh1": "健康的",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U10-12",
+"en": "plate",
+"pos": "",
+"zh": "盘子",
+"zh1": "盘子",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U10-13",
+"en": "soup",
+"pos": "",
+"zh": "汤",
+"zh1": "汤",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-14",
+"en": "fruit",
+"pos": "",
+"zh": "水果",
+"zh1": "水果",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-15",
+"en": "colourful",
+"pos": "",
+"zh": "五彩缤纷的",
+"zh1": "五彩缤纷的",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U10-16",
+"en": "candy",
+"pos": "",
+"zh": "糖果",
+"zh1": "糖果",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U10-17",
+"en": "yummy",
+"pos": "",
+"zh": "很好吃的",
+"zh1": "很好吃的",
+"bold": false,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U10-s1",
+"en": "I'd like some bread and eggs, please.",
+"zh": "我想吃点儿面包和鸡蛋。"
+},
+{
+"id": "U10-s2",
+"en": "Have some milk too.",
+"zh": "也喝点儿牛奶吧。"
+},
+{
+"id": "U10-s3",
+"en": "Would you like some rice and meat?",
+"zh": "要吃点儿米饭和肉吗？"
+},
+{
+"id": "U10-s4",
+"en": "Yes, please.",
+"zh": "好的，谢谢。"
+},
+{
+"id": "U10-s5",
+"en": "Eat some every day!",
+"zh": "每天吃一些吧！"
+}
+]
+},
+{
+"id": "U11",
+"name": "下册 Unit 5 Old things",
+"items": [
+{
+"id": "U11-1",
+"en": "boat",
+"pos": "",
+"zh": "小船；舟",
+"zh1": "小船",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-2",
+"en": "cool",
+"pos": "",
+"zh": "酷的，绝妙的",
+"zh1": "酷的，绝妙的",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-3",
+"en": "keep",
+"pos": "",
+"zh": "保有；留着",
+"zh1": "保有",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-4",
+"en": "at",
+"pos": "",
+"zh": "在",
+"zh1": "在",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U11-5",
+"en": "home",
+"pos": "",
+"zh": "家；住所",
+"zh1": "家",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-6",
+"en": "ball",
+"pos": "",
+"zh": "球",
+"zh1": "球",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-7",
+"en": "doll",
+"pos": "",
+"zh": "玩偶；玩具娃娃",
+"zh1": "玩偶",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-8",
+"en": "car",
+"pos": "",
+"zh": "小汽车；轿车",
+"zh1": "小汽车",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-9",
+"en": "on",
+"pos": "",
+"zh": "在……上",
+"zh1": "在……上",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-10",
+"en": "shelf",
+"pos": "",
+"zh": "架子",
+"zh1": "架子",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U11-11",
+"en": "in",
+"pos": "",
+"zh": "在……内；在……中",
+"zh1": "在……内",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U11-12",
+"en": "box",
+"pos": "",
+"zh": "盒子",
+"zh1": "盒子",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U11-13",
+"en": "cap",
+"pos": "",
+"zh": "帽子",
+"zh1": "帽子",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-14",
+"en": "map",
+"pos": "",
+"zh": "地图",
+"zh1": "地图",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-15",
+"en": "under",
+"pos": "",
+"zh": "在……下面",
+"zh1": "在……下面",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U11-16",
+"en": "still",
+"pos": "",
+"zh": "还是；仍然",
+"zh1": "还是",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U11-17",
+"en": "put",
+"pos": "",
+"zh": "放；安置",
+"zh1": "放",
+"bold": false,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U11-s1",
+"en": "Do you have old things?",
+"zh": "你有旧东西吗？"
+},
+{
+"id": "U11-s2",
+"en": "Yes, I do.",
+"zh": "I have some old books. 是的。我有些旧书。"
+},
+{
+"id": "U11-s3",
+"en": "This boat is cool.",
+"zh": "这只船很酷。"
+},
+{
+"id": "U11-s4",
+"en": "You can keep it.",
+"zh": "你可以留着它。"
+},
+{
+"id": "U11-s5",
+"en": "Mum, where is my animal book?",
+"zh": "妈妈，我的动物书在哪儿？"
+},
+{
+"id": "U11-s6",
+"en": "Is it on the shelf?",
+"zh": "在架子上吗？"
+},
+{
+"id": "U11-s7",
+"en": "No, it isn't.",
+"zh": "不，不在。"
+},
+{
+"id": "U11-s8",
+"en": "It's in the box.",
+"zh": "它在盒子里。"
+}
+]
+},
+{
+"id": "U12",
+"name": "下册 Unit 6 Numbers in life",
+"items": [
+{
+"id": "U12-1",
+"en": "fifteen",
+"pos": "",
+"zh": "十五",
+"zh1": "十五",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-2",
+"en": "twelve",
+"pos": "",
+"zh": "十二",
+"zh1": "十二",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-3",
+"en": "fourteen",
+"pos": "",
+"zh": "十四",
+"zh1": "十四",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-4",
+"en": "thirteen",
+"pos": "",
+"zh": "十三",
+"zh1": "十三",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-5",
+"en": "eleven",
+"pos": "",
+"zh": "十一",
+"zh1": "十一",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-6",
+"en": "twenty",
+"pos": "",
+"zh": "二十",
+"zh1": "二十",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-7",
+"en": "seventeen",
+"pos": "",
+"zh": "十七",
+"zh1": "十七",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-8",
+"en": "sixteen",
+"pos": "",
+"zh": "十六",
+"zh1": "十六",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-9",
+"en": "eighteen",
+"pos": "",
+"zh": "十八",
+"zh1": "十八",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-10",
+"en": "nineteen",
+"pos": "",
+"zh": "十九",
+"zh1": "十九",
+"bold": true,
+"kind": "word"
+},
+{
+"id": "U12-11",
+"en": "piggy bank",
+"pos": "",
+"zh": "猪形储钱罐",
+"zh1": "猪形储钱罐",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U12-12",
+"en": "pay",
+"pos": "",
+"zh": "付费",
+"zh1": "付费",
+"bold": false,
+"kind": "word"
+},
+{
+"id": "U12-13",
+"en": "back",
+"pos": "",
+"zh": "回到原处",
+"zh1": "回到原处",
+"bold": false,
+"kind": "word"
+}
+],
+"sentences": [
+{
+"id": "U12-s1",
+"en": "How many books do we have?",
+"zh": "我们有多少本书？"
+},
+{
+"id": "U12-s2",
+"en": "We have fifteen books.",
+"zh": "我们有十五本书。"
+},
+{
+"id": "U12-s3",
+"en": "How many boxes do we need?",
+"zh": "我们需要多少个箱子？"
+},
+{
+"id": "U12-s4",
+"en": "We need three boxes.",
+"zh": "我们需要三个箱子。"
+},
+{
+"id": "U12-s5",
+"en": "How much is this bag?",
+"zh": "这个包多少钱？"
+},
+{
+"id": "U12-s6",
+"en": "It's twenty yuan.",
+"zh": "二十元。"
+},
+{
+"id": "U12-s7",
+"en": "Six yuan, or three for seventeen yuan.",
+"zh": "六元，或者十七元三本。"
+},
+{
+"id": "U12-s8",
+"en": "How about three for sixteen yuan?",
+"zh": "十六元三本行吗？"
+}
+]
 }
 ]
 }

@@ -1,0 +1,193 @@
+{
+ "id": "g7r-a1",
+ "kind": "reading",
+ "title": "Max Finds a Wallet",
+ "subtitle": "考点：一般现在时 / 细节理解 / 人物品质",
+ "unit": "RA",
+ "passage": [
+  "Max is a twelve-year-old boy. He walks to school every morning with his dog, Lucky. Today the weather is cold, so Max wears his blue coat and a warm hat.",
+  "On the way, Lucky stops near a bench and starts to bark. Max looks down and sees a brown wallet on the ground. He opens it. There is some money in it, and there is also a card with the name “Mr Brown” and a phone number.",
+  "Max thinks, “Mr Brown must be very worried now.” He does not take the money. Instead, he takes out his phone and calls the number. A man answers, “Hello?” “Hello, I’m Max. I have your wallet. I’m on Green Street, near the park,” says Max.",
+  "Ten minutes later, Mr Brown runs to the bench. He is so happy that he says “thank you” again and again. He wants to give Max some money, but Max shakes his head. “I just want to help,” he says. When Max gets to school, he is a little late, but his teacher smiles when she hears the story."
+ ],
+ "vocab": "wallet 钱包 · bench 长椅 · bark （狗）叫 · worried 担心的 · shake one’s head 摇头 · again and again 一遍又一遍",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-a1-A1",
+     "type": "choice",
+     "stem": "How does Max go to school?",
+     "options": [
+      "By bike, with his friend.",
+      "By bus, with his teacher.",
+      "By car, with his father.",
+      "On foot, with his dog."
+     ],
+     "answer": "D",
+     "why": "原文：He walks to school every morning with his dog, Lucky.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a1-A2",
+     "type": "choice",
+     "stem": "How does Max find the wallet?",
+     "options": [
+      "Mr Brown calls him and tells him.",
+      "He sees it in the park at noon.",
+      "His teacher gives it to him at school.",
+      "Lucky barks near a bench, and Max looks down."
+     ],
+     "answer": "D",
+     "why": "原文第二段：Lucky stops near a bench and starts to bark. Max looks down and sees a brown wallet.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a1-A3",
+     "type": "choice",
+     "stem": "The word “worried” in Paragraph 3 means “______”.",
+     "options": [
+      "afraid that something bad may happen",
+      "very happy about something good",
+      "angry with another person",
+      "tired after a long day"
+     ],
+     "answer": "A",
+     "why": "Max 想：失主现在一定很着急，worried 是“担心、着急”。",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a1-A4",
+     "type": "choice",
+     "stem": "Why does Max call the number on the card?",
+     "options": [
+      "To ask Mr Brown for some money.",
+      "To tell his teacher he is late.",
+      "To tell Mr Brown where the wallet is.",
+      "To find his dog Lucky."
+     ],
+     "answer": "C",
+     "why": "原文：he takes out his phone and calls the number... I have your wallet. I’m on Green Street.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a1-A5",
+     "type": "choice",
+     "stem": "What can we learn about Max from the story?",
+     "options": [
+      "He is shy and quiet.",
+      "He is kind and honest.",
+      "He is poor and needs money.",
+      "He is often late for school."
+     ],
+     "answer": "B",
+     "why": "Max 没有拿钱，还主动打电话，也不要感谢金，说明他善良诚实。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-a1-B1",
+     "type": "tf",
+     "stem": "Max takes some money from the wallet.",
+     "answer": "F",
+     "why": "原文：He does not take the money.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a1-B2",
+     "type": "tf",
+     "stem": "Mr Brown comes to the bench ten minutes later.",
+     "answer": "T",
+     "why": "原文：Ten minutes later, Mr Brown runs to the bench.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a1-B3",
+     "type": "tf",
+     "stem": "Max’s teacher is angry because he is late.",
+     "answer": "F",
+     "why": "原文：his teacher smiles when she hears the story.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "walks",
+    "barks",
+    "shakes",
+    "wears",
+    "calls"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g7r-a1-C1",
+     "type": "fill",
+     "stem": "Max ____ to school every morning with his dog.",
+     "answers": [
+      [
+       "walks"
+      ]
+     ],
+     "why": "主语 Max 是第三人称单数，walks。",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a1-C2",
+     "type": "fill",
+     "stem": "Lucky ____ when he finds the wallet.",
+     "answers": [
+      [
+       "barks"
+      ]
+     ],
+     "why": "原文：starts to bark，这里用一般现在时 barks。",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a1-C3",
+     "type": "fill",
+     "stem": "Max ____ his head when Mr Brown wants to give him money.",
+     "answers": [
+      [
+       "shakes"
+      ]
+     ],
+     "why": "原文：Max shakes his head.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g7r-a1-D1",
+     "type": "self",
+     "stem": "What would you do if you found a wallet on the street? Why? （用英语写 1~2 句）",
+     "ref": "I would call the owner or take it to the police station, because the owner must be worried.",
+     "points": [
+      "说出会怎么做",
+      "给出理由，句子基本通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

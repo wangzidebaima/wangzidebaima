@@ -1,0 +1,113 @@
+{
+ "id": "g2c-py-K6d",
+ "title": "看字选拼音（四）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K6d-A1",
+     "type": "choice",
+     "stem": "“即”怎么读？",
+     "options": [
+      "jù",
+      "jiàng",
+      "jí",
+      "jú"
+     ],
+     "answer": "C",
+     "why": "“即”读 jí（太空生活趣事多）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K6d-A2",
+     "type": "choice",
+     "stem": "“蜘”怎么读？",
+     "options": [
+      "zhī",
+      "zhuāng",
+      "zhòu",
+      "zǐ"
+     ],
+     "answer": "A",
+     "why": "“蜘”读 zhī（雷雨）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K6d-A3",
+     "type": "choice",
+     "stem": "“宋”怎么读？",
+     "options": [
+      "yōng",
+      "lóng",
+      "fǎng",
+      "sòng"
+     ],
+     "answer": "D",
+     "why": "“宋”读 sòng（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K6d-A4",
+     "type": "choice",
+     "stem": "“响”怎么读？",
+     "options": [
+      "xiàn",
+      "yōng",
+      "xiǎng",
+      "míng"
+     ],
+     "answer": "C",
+     "why": "“响”读 xiǎng（雷雨）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K6d-A5",
+     "type": "choice",
+     "stem": "“必”怎么读？",
+     "options": [
+      "bàn",
+      "bì",
+      "bèng",
+      "biān"
+     ],
+     "answer": "B",
+     "why": "“必”读 bì（太空生活趣事多）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K6d-A6",
+     "type": "choice",
+     "stem": "“简”怎么读？",
+     "options": [
+      "jīng",
+      "zhǎn",
+      "jiǎn",
+      "jiǎ"
+     ],
+     "answer": "C",
+     "why": "“简”读 jiǎn（太空生活趣事多）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

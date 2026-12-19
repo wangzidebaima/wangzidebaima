@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q6-listen-a",
+ "kind": "cn",
+ "title": "听音选字（一）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-listen-a-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "腰",
+      "息",
+      "壳",
+      "浮"
+     ],
+     "answer": "B",
+     "why": "这个字是“息”，读 xī（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "息。息。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "翅",
+      "浮",
+      "斗",
+      "亮"
+     ],
+     "answer": "D",
+     "why": "这个字是“亮”，读 liàng（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "亮。亮。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "荷",
+      "亮",
+      "首",
+      "蚊"
+     ],
+     "answer": "A",
+     "why": "这个字是“荷”，读 hé（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "荷。荷。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "像",
+      "泪",
+      "呢",
+      "蚊"
+     ],
+     "answer": "C",
+     "why": "这个字是“呢”，读 ne（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "呢。呢。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "息",
+      "要",
+      "停",
+      "展"
+     ],
+     "answer": "B",
+     "why": "这个字是“要”，读 yào（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "要。要。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "展",
+      "浮",
+      "照",
+      "蚊"
+     ],
+     "answer": "B",
+     "why": "这个字是“浮”，读 fú（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "浮。浮。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "翅",
+      "面",
+      "蚊",
+      "虾"
+     ],
+     "answer": "D",
+     "why": "这个字是“虾”，读 xiā（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "虾。虾。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "沉",
+      "斗",
+      "织",
+      "翅"
+     ],
+     "answer": "A",
+     "why": "这个字是“沉”，读 chén（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "沉。沉。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "首",
+      "浮",
+      "浪",
+      "壳"
+     ],
+     "answer": "C",
+     "why": "这个字是“浪”，读 làng（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "浪。浪。"
+    },
+    {
+     "id": "g1c-Q6-listen-a-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "扇",
+      "面",
+      "悄",
+      "沉"
+     ],
+     "answer": "B",
+     "why": "这个字是“面”，读 miàn（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "面。面。"
+    }
+   ]
+  }
+ ]
+}

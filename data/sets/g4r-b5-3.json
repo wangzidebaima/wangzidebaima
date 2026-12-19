@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b5-3",
+ "kind": "reading",
+ "title": "Swimming Lessons",
+ "subtitle": "考点：学游泳 / 情感 / 一般过去时",
+ "unit": "E4B5",
+ "passage": [
+  "Lily started swimming lessons last summer. At first, she was afraid of the water. She did not want to put her face in the pool.",
+  "Her coach, Mr Wang, was very kind. He taught her step by step. After one month, Lily could swim across the pool. Now she goes swimming with her father every weekend."
+ ],
+ "vocab": "lesson 课程 · afraid 害怕的 · coach 教练 · pool 游泳池 · weekend 周末",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b5-3-A1",
+     "type": "choice",
+     "stem": "When did Lily start swimming lessons?",
+     "options": [
+      "Last summer.",
+      "Last winter.",
+      "Last spring.",
+      "Last autumn."
+     ],
+     "answer": "A",
+     "why": "last summer.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b5-3-A2",
+     "type": "choice",
+     "stem": "How did Lily feel at first?",
+     "options": [
+      "She was afraid of water.",
+      "She was tired of school.",
+      "She was angry with Wang.",
+      "She was happy to swim."
+     ],
+     "answer": "A",
+     "why": "afraid of the water.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b5-3-A3",
+     "type": "choice",
+     "stem": "How was Mr Wang?",
+     "options": [
+      "He was very kind.",
+      "He was very busy.",
+      "He was very tall.",
+      "He was very angry."
+     ],
+     "answer": "A",
+     "why": "was very kind.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b5-3-A4",
+     "type": "choice",
+     "stem": "How long did it take Lily to swim across the pool?",
+     "options": [
+      "One month.",
+      "One week.",
+      "One year.",
+      "Two days."
+     ],
+     "answer": "A",
+     "why": "After one month.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b5-3-B1",
+     "type": "tf",
+     "stem": "Lily’s coach was Mr Wang.",
+     "answer": "T",
+     "why": "Her coach, Mr Wang.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b5-3-B2",
+     "type": "tf",
+     "stem": "Lily swims with her mother now.",
+     "answer": "F",
+     "why": "with her father.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b5-3-B3",
+     "type": "tf",
+     "stem": "Lily can swim across the pool now.",
+     "answer": "T",
+     "why": "could swim across the pool.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b5-3-C1",
+     "type": "fill",
+     "stem": "Lily was ____ of the water at first.",
+     "answers": [
+      [
+       "afraid"
+      ]
+     ],
+     "why": "was afraid of the water.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b5-3-C2",
+     "type": "fill",
+     "stem": "Mr Wang taught her step by ____.",
+     "answers": [
+      [
+       "step"
+      ]
+     ],
+     "why": "step by step.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b5-3-C3",
+     "type": "fill",
+     "stem": "She goes swimming every ____.",
+     "answers": [
+      [
+       "weekend"
+      ]
+     ],
+     "why": "every weekend.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

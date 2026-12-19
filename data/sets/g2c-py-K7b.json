@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K7b",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K7b-A1",
+     "type": "choice",
+     "stem": "“蜈”怎么读？",
+     "options": [
+      "wú",
+      "wēi",
+      "wǔ",
+      "wō"
+     ],
+     "answer": "A",
+     "why": "“蜈”读 wú（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A2",
+     "type": "choice",
+     "stem": "“顾”怎么读？",
+     "options": [
+      "gū",
+      "gōng",
+      "gù",
+      "gōu"
+     ],
+     "answer": "C",
+     "why": "“顾”读 gù（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A3",
+     "type": "choice",
+     "stem": "“另”怎么读？",
+     "options": [
+      "tíng",
+      "lìng",
+      "lǎn",
+      "háng"
+     ],
+     "answer": "B",
+     "why": "“另”读 lìng（小毛虫）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A4",
+     "type": "choice",
+     "stem": "“帚”怎么读？",
+     "options": [
+      "zhōng",
+      "zhēn",
+      "zhǒu",
+      "zhū"
+     ],
+     "answer": "C",
+     "why": "“帚”读 zhǒu（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A5",
+     "type": "choice",
+     "stem": "“纺”怎么读？",
+     "options": [
+      "líng",
+      "dǒng",
+      "fǎng",
+      "chuǎng"
+     ],
+     "answer": "C",
+     "why": "“纺”读 fǎng（小毛虫）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A6",
+     "type": "choice",
+     "stem": "“寞”怎么读？",
+     "options": [
+      "méi",
+      "mì",
+      "míng",
+      "mò"
+     ],
+     "answer": "D",
+     "why": "“寞”读 mò（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A7",
+     "type": "choice",
+     "stem": "“砍”怎么读？",
+     "options": [
+      "kū",
+      "kuǎ",
+      "kǎn",
+      "kěn"
+     ],
+     "answer": "C",
+     "why": "“砍”读 kǎn（青蛙卖泥塘）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A8",
+     "type": "choice",
+     "stem": "“规”怎么读？",
+     "options": [
+      "gū",
+      "guī",
+      "gōu",
+      "guǒ"
+     ],
+     "answer": "B",
+     "why": "“规”读 guī（小毛虫）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A9",
+     "type": "choice",
+     "stem": "“茵”怎么读？",
+     "options": [
+      "yīn",
+      "yì",
+      "yí",
+      "yōng"
+     ],
+     "answer": "A",
+     "why": "“茵”读 yīn（青蛙卖泥塘）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7b-A10",
+     "type": "choice",
+     "stem": "“竖”怎么读？",
+     "options": [
+      "hù",
+      "shùn",
+      "suān",
+      "shù"
+     ],
+     "answer": "D",
+     "why": "“竖”读 shù（大象的耳朵）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

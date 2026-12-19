@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b7-1",
+ "kind": "reading",
+ "title": "Why I Love Basketball",
+ "subtitle": "考点：兴趣爱好 / 因果 / 感受",
+ "unit": "E8B7",
+ "passage": [
+  "I started playing basketball when I was ten. At first, I was not tall, and I often missed the basket. My classmates laughed at me, and I almost gave up.",
+  "Then my coach said, “Skill is more important than height. Practise every day, and you will get better.” So I shot a hundred balls every morning before school. After a year, I became one of the best players in my team.",
+  "Basketball has taught me many things. I have learned how to work with others and not to be afraid of losing. Most of all, I have learned that hard work really pays off."
+ ],
+ "vocab": "basket 篮筐 · coach 教练 · skill 技能 · shoot 投篮 · pay off 有回报",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b7-1-A1",
+     "type": "choice",
+     "stem": "Why did the writer almost give up?",
+     "options": [
+      "Classmates laughed at him.",
+      "His coach was angry.",
+      "He hurt his leg badly.",
+      "His team lost a match."
+     ],
+     "answer": "A",
+     "why": "My classmates laughed at me.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-1-A2",
+     "type": "choice",
+     "stem": "What did the coach say?",
+     "options": [
+      "Skill matters more than height.",
+      "Height matters more than skill.",
+      "Rest is better than practice.",
+      "Winning is all that counts."
+     ],
+     "answer": "A",
+     "why": "Skill is more important than height.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-1-A3",
+     "type": "choice",
+     "stem": "What did the writer do every morning?",
+     "options": [
+      "He shot a hundred balls.",
+      "He ran ten kilometres.",
+      "He watched a match.",
+      "He wrote a long diary."
+     ],
+     "answer": "A",
+     "why": "shot a hundred balls every morning.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b7-1-A4",
+     "type": "choice",
+     "stem": "What is the main idea of the last paragraph?",
+     "options": [
+      "Hard work really pays off.",
+      "Losing is terrible.",
+      "Teamwork is useless.",
+      "Playing alone is best."
+     ],
+     "answer": "A",
+     "why": "hard work really pays off.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b7-1-B1",
+     "type": "tf",
+     "stem": "The writer started playing at ten.",
+     "answer": "T",
+     "why": "when I was ten.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-1-B2",
+     "type": "tf",
+     "stem": "The writer was tall at first.",
+     "answer": "F",
+     "why": "I was not tall.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-1-B3",
+     "type": "tf",
+     "stem": "He learned to work with others.",
+     "answer": "T",
+     "why": "how to work with others.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b7-1-C1",
+     "type": "fill",
+     "stem": "He often missed the ____.",
+     "answers": [
+      [
+       "basket"
+      ]
+     ],
+     "why": "missed the basket.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-1-C2",
+     "type": "fill",
+     "stem": "He practised ____ before school.",
+     "answers": [
+      [
+       "every morning"
+      ]
+     ],
+     "why": "every morning before school.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b7-1-C3",
+     "type": "fill",
+     "stem": "He became one of the best ____ in his team.",
+     "answers": [
+      [
+       "players"
+      ]
+     ],
+     "why": "best players.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

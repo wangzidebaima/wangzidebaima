@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q7-listen-b",
+ "kind": "cn",
+ "title": "听音选字（二）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q7-listen-b-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "表",
+      "盆",
+      "此",
+      "追"
+     ],
+     "answer": "D",
+     "why": "这个字是“追”，读 zhuī（小猴子下山）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "追。追。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "决",
+      "棵",
+      "为",
+      "查"
+     ],
+     "answer": "C",
+     "why": "这个字是“为”，读 wèi（动物王国开大会）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "为。为。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "虎",
+      "此",
+      "巾",
+      "扔"
+     ],
+     "answer": "B",
+     "why": "这个字是“此”，读 cǐ（文具的家）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "此。此。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "忘",
+      "追",
+      "梳",
+      "伙"
+     ],
+     "answer": "A",
+     "why": "这个字是“忘”，读 wàng（动物王国开大会）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "忘。忘。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "钟",
+      "等",
+      "盆",
+      "摘"
+     ],
+     "answer": "C",
+     "why": "这个字是“盆”，读 pén（语文园地七）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "盆。盆。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "虎",
+      "等",
+      "梳",
+      "表"
+     ],
+     "answer": "A",
+     "why": "这个字是“虎”，读 hǔ（动物王国开大会）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "虎。虎。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "扔",
+      "具",
+      "摘",
+      "第"
+     ],
+     "answer": "A",
+     "why": "这个字是“扔”，读 rēng（小猴子下山）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "扔。扔。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "满",
+      "灯",
+      "定",
+      "新"
+     ],
+     "answer": "D",
+     "why": "这个字是“新”，读 xīn（文具的家）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "新。新。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "忘",
+      "仔",
+      "掰",
+      "灯"
+     ],
+     "answer": "C",
+     "why": "这个字是“掰”，读 bāi（小猴子下山）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "掰。掰。"
+    },
+    {
+     "id": "g1c-Q7-listen-b-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "通",
+      "盆",
+      "经",
+      "定"
+     ],
+     "answer": "C",
+     "why": "这个字是“经”，读 jīng（一分钟）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "经。经。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b5-3",
+ "kind": "reading",
+ "title": "Eating Well on a Busy Day",
+ "subtitle": "考点：饮食健康 / 对比 / 建议",
+ "unit": "E9B5",
+ "passage": [
+  "Two students, Ella and Max, have the same busy school day, but they eat in very different ways. Ella skips breakfast, buys chips and a fizzy drink at the school shop at noon, and has instant noodles late at night. By the afternoon, she often feels sleepy and cannot focus on her lessons.",
+  "Max starts the day with eggs and milk. He brings an apple and some nuts to school, and has a simple lunch of rice, vegetables and fish. In the evening, he eats a light dinner. He rarely feels tired in class and has more energy for sports.",
+  "Doctors say that a balanced diet should include grains, vegetables, fruit, protein and plenty of water. Eating regularly matters just as much as eating healthy food. Your body works like a machine, and it needs good fuel to run well."
+ ],
+ "vocab": "fizzy 起泡的 · instant noodles 方便面 · nut 坚果 · balanced 均衡的 · protein 蛋白质 · fuel 燃料",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b5-3-A1",
+     "type": "choice",
+     "stem": "What does Ella eat at noon?",
+     "options": [
+      "Chips and a fizzy drink.",
+      "Rice and green vegetables.",
+      "An apple and some nuts.",
+      "Fish and a bowl of soup."
+     ],
+     "answer": "A",
+     "why": "chips and a fizzy drink.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b5-3-A2",
+     "type": "choice",
+     "stem": "Why does Ella feel sleepy in the afternoon?",
+     "options": [
+      "She does not eat in a healthy way.",
+      "She has far too much homework.",
+      "She goes to bed very early at night.",
+      "She runs too many races each week."
+     ],
+     "answer": "A",
+     "why": "feels sleepy and cannot focus (after poor meals).",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b5-3-A3",
+     "type": "choice",
+     "stem": "What does Max bring to school?",
+     "options": [
+      "An apple and some nuts.",
+      "Some chips and sweets.",
+      "A bottle of cola.",
+      "A bag of candy."
+     ],
+     "answer": "A",
+     "why": "an apple and some nuts.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b5-3-A4",
+     "type": "choice",
+     "stem": "What is the main idea of the last paragraph?",
+     "options": [
+      "Eat regularly and keep a balanced diet.",
+      "Eat only vegetables every single day.",
+      "Drink fizzy drinks to stay awake late.",
+      "Skip dinner every night to stay thin."
+     ],
+     "answer": "A",
+     "why": "balanced diet ... eating regularly.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b5-3-B1",
+     "type": "tf",
+     "stem": "Max has eggs and milk for breakfast.",
+     "answer": "T",
+     "why": "eggs and milk.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b5-3-B2",
+     "type": "tf",
+     "stem": "Ella eats a healthy breakfast.",
+     "answer": "F",
+     "why": "skips breakfast.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b5-3-B3",
+     "type": "tf",
+     "stem": "The body works like a machine.",
+     "answer": "T",
+     "why": "works like a machine.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b5-3-C1",
+     "type": "fill",
+     "stem": "Max rarely feels ____ in class.",
+     "answers": [
+      [
+       "tired"
+      ]
+     ],
+     "why": "rarely feels tired.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b5-3-C2",
+     "type": "fill",
+     "stem": "A balanced diet should include plenty of ____.",
+     "answers": [
+      [
+       "water"
+      ]
+     ],
+     "why": "plenty of water.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b5-3-C3",
+     "type": "fill",
+     "stem": "Ella has instant ____ late at night.",
+     "answers": [
+      [
+       "noodles"
+      ]
+     ],
+     "why": "instant noodles.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

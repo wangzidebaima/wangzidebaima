@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b2-2",
+ "kind": "reading",
+ "title": "The School Library",
+ "subtitle": "考点：规则 / 活动 / 数字",
+ "unit": "E4B2",
+ "passage": [
+  "Our school library is on the second floor. It opens at eight in the morning and closes at five in the afternoon. There are more than five thousand books in it.",
+  "You can borrow two books for two weeks. You must keep quiet in the library, and you must not eat or drink there. I go to the library every Friday and read for an hour. My favourite books are about animals."
+ ],
+ "vocab": "library 图书馆 · floor 楼层 · borrow 借 · quiet 安静的 · favourite 最喜欢的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b2-2-A1",
+     "type": "choice",
+     "stem": "Where is the school library?",
+     "options": [
+      "On the second floor.",
+      "On the first floor.",
+      "On the third floor.",
+      "Next to the gym."
+     ],
+     "answer": "A",
+     "why": "on the second floor.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b2-2-A2",
+     "type": "choice",
+     "stem": "When does the library close?",
+     "options": [
+      "At five in the afternoon.",
+      "At four in the afternoon.",
+      "At six in the evening.",
+      "At noon."
+     ],
+     "answer": "A",
+     "why": "closes at five.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b2-2-A3",
+     "type": "choice",
+     "stem": "How many books can you borrow?",
+     "options": [
+      "Two books.",
+      "Four books.",
+      "Five books.",
+      "One book."
+     ],
+     "answer": "A",
+     "why": "two books.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b2-2-A4",
+     "type": "choice",
+     "stem": "What are the writer’s favourite books about?",
+     "options": [
+      "Animals.",
+      "Sports.",
+      "Space.",
+      "Cooking."
+     ],
+     "answer": "A",
+     "why": "books are about animals.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b2-2-B1",
+     "type": "tf",
+     "stem": "You can eat in the library.",
+     "answer": "F",
+     "why": "must not eat or drink.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b2-2-B2",
+     "type": "tf",
+     "stem": "The writer goes there on Fridays.",
+     "answer": "T",
+     "why": "every Friday.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b2-2-B3",
+     "type": "tf",
+     "stem": "The library has more than five thousand books.",
+     "answer": "T",
+     "why": "more than five thousand.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b2-2-C1",
+     "type": "fill",
+     "stem": "The library opens at ____.",
+     "answers": [
+      [
+       "eight"
+      ]
+     ],
+     "why": "at eight.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b2-2-C2",
+     "type": "fill",
+     "stem": "You must keep ____ there.",
+     "answers": [
+      [
+       "quiet"
+      ]
+     ],
+     "why": "keep quiet.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b2-2-C3",
+     "type": "fill",
+     "stem": "The writer reads for an ____.",
+     "answers": [
+      [
+       "hour"
+      ]
+     ],
+     "why": "for an hour.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

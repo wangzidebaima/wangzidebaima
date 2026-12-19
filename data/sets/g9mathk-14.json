@@ -1,0 +1,149 @@
+{
+ "id": "g9mathk-14",
+ "kind": "math",
+ "title": "解直角三角形及应用",
+ "subtitle": "锐角三角函数",
+ "unit": "MK9B2",
+ "mk": "chapmix",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9mathk-14-A1",
+     "type": "choice",
+     "stem": "在 Rt△ABC 中，∠C = 90°，∠A = 30°，AB = 10，则 BC 的长是",
+     "options": [
+      "10",
+      "5√3",
+      "5",
+      "20"
+     ],
+     "answer": "C",
+     "why": "解析：30° 角所对的直角边是斜边的一半：BC = 5。正确答案是“5”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-14-A2",
+     "type": "choice",
+     "stem": "在 Rt△ABC 中，∠C = 90°，∠A = 60°，AC = 4，则 BC 的长是",
+     "options": [
+      "4",
+      "8",
+      "4√3/3",
+      "4√3"
+     ],
+     "answer": "D",
+     "why": "解析：tanA = BC/AC，BC = 4 × tan60° = 4√3。正确答案是“4√3”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-14-A3",
+     "type": "choice",
+     "stem": "斜坡的坡度 i = 1 : 2，水平距离为 10 m，则铅直高度是",
+     "options": [
+      "5 m",
+      "20 m",
+      "10 m",
+      "2.5 m"
+     ],
+     "answer": "A",
+     "why": "解析：坡度 = 铅直高度 ÷ 水平距离，所以高度 = 10 × 1/2 = 5（m）。正确答案是“5 m”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-14-A4",
+     "type": "choice",
+     "stem": "某人站在离树底 20 m 处，测得树顶的仰角为 45°（忽略测角仪的高度），则树高是",
+     "options": [
+      "10 m",
+      "20 m",
+      "20√2 m",
+      "40 m"
+     ],
+     "answer": "B",
+     "why": "解析：tan45° = 1，树高 = 20 × 1 = 20（m）。正确答案是“20 m”。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-14-A5",
+     "type": "choice",
+     "stem": "Rt△ABC 中，∠C = 90°，sinA = 3/5，斜边 AB = 10，则 BC 的长是",
+     "options": [
+      "5",
+      "8",
+      "6",
+      "4"
+     ],
+     "answer": "C",
+     "why": "解析：sinA = BC/AB，BC = 10 × 3/5 = 6。正确答案是“6”。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9mathk-14-B1",
+     "type": "tf",
+     "stem": "仰角是视线在水平线上方时，与水平线所成的角。",
+     "answer": "T",
+     "why": "解析：该说法正确。仰角是向上看，俯角是向下看。",
+     "pts": 1
+    },
+    {
+     "id": "g9mathk-14-B2",
+     "type": "tf",
+     "stem": "坡度是坡角的正切值。",
+     "answer": "T",
+     "why": "解析：该说法正确。坡度 i = 铅直高度 ÷ 水平距离 = tan(坡角)。",
+     "pts": 1
+    },
+    {
+     "id": "g9mathk-14-B3",
+     "type": "tf",
+     "stem": "已知直角三角形的两个锐角，就能求出所有边长。",
+     "answer": "F",
+     "why": "解析：该说法错误。只知道角无法确定边长，至少还需要知道一条边。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9mathk-14-C1",
+     "type": "fill",
+     "stem": "已知锐角 A 满足 sinA = 1/2，则 ∠A = ____ 度。",
+     "answers": [
+      [
+       "30"
+      ]
+     ],
+     "why": "解析：sin30° = 1/2。",
+     "pts": 2
+    },
+    {
+     "id": "g9mathk-14-C2",
+     "type": "fill",
+     "stem": "已知锐角 A 满足 tanA = 1，则 ∠A = ____ 度。",
+     "answers": [
+      [
+       "45"
+      ]
+     ],
+     "why": "解析：tan45° = 1。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

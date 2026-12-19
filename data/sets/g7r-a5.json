@@ -1,0 +1,194 @@
+{
+ "id": "g7r-a5",
+ "kind": "reading",
+ "title": "Why Do Cats Sleep So Much?",
+ "subtitle": "考点：科普说明文 / 原因理解 / 词义猜测",
+ "unit": "RA",
+ "passage": [
+  "Have you ever seen a cat sleep all day? A grown-up cat sleeps for about twelve to sixteen hours a day. Why do cats sleep so much?",
+  "The first reason comes from their wild family. In the wild, cats hunt for food. Hunting needs a lot of energy, so cats rest a lot to save it. Pet cats do not need to hunt, but they still keep this habit.",
+  "The second reason is the way they sleep. Cats do not sleep deeply all the time. Most of the time, they take light naps. Their ears can still hear small sounds, and they can wake up quickly when something moves.",
+  "Cats are most active early in the morning and in the evening. That is why your cat may run around the house at five o’clock in the morning!",
+  "So the next time you see your cat sleeping, don’t wake it up. It is just getting ready for its next adventure."
+ ],
+ "vocab": "grown-up 成年的 · wild 野生的 · hunt 捕猎 · habit 习惯 · nap 小睡 · active 活跃的 · adventure 冒险",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-a5-A1",
+     "type": "choice",
+     "stem": "How long does a grown-up cat sleep a day?",
+     "options": [
+      "About six to eight hours.",
+      "About eight to ten hours.",
+      "About twelve to sixteen hours.",
+      "About twenty hours."
+     ],
+     "answer": "C",
+     "why": "原文：about twelve to sixteen hours a day.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a5-A2",
+     "type": "choice",
+     "stem": "Why do wild cats rest a lot?",
+     "options": [
+      "Hunting needs a lot of energy.",
+      "They are afraid of the sun.",
+      "They cannot find any food.",
+      "They like to sleep in trees."
+     ],
+     "answer": "A",
+     "why": "原文：Hunting needs a lot of energy, so cats rest a lot to save it.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a5-A3",
+     "type": "choice",
+     "stem": "What does “light nap” mean in Paragraph 3?",
+     "options": [
+      "A long sleep at night",
+      "A sleep under a bright light",
+      "A short sleep that is not deep",
+      "A sleep after a big meal"
+     ],
+     "answer": "C",
+     "why": "原文：Cats do not sleep deeply all the time... they can wake up quickly，说明 light nap 是浅睡、小憩。",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a5-A4",
+     "type": "choice",
+     "stem": "When are cats most active?",
+     "options": [
+      "At noon and in the afternoon.",
+      "Early in the morning and in the evening.",
+      "Only in the middle of the night.",
+      "All day, without a rest."
+     ],
+     "answer": "B",
+     "why": "原文：Cats are most active early in the morning and in the evening.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a5-A5",
+     "type": "choice",
+     "stem": "What does the writer want us to do?",
+     "options": [
+      "Let a sleeping cat rest.",
+      "Take the cat out at five o’clock.",
+      "Wake the cat up every hour.",
+      "Stop the cat from hunting."
+     ],
+     "answer": "A",
+     "why": "最后一段：don’t wake it up。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-a5-B1",
+     "type": "tf",
+     "stem": "Pet cats need to hunt for their food.",
+     "answer": "F",
+     "why": "原文：Pet cats do not need to hunt.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a5-B2",
+     "type": "tf",
+     "stem": "Cats can hear small sounds when they take naps.",
+     "answer": "T",
+     "why": "原文：Their ears can still hear small sounds.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a5-B3",
+     "type": "tf",
+     "stem": "Cats are most active at noon.",
+     "answer": "F",
+     "why": "原文：most active early in the morning and in the evening.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "energy",
+    "active",
+    "habit",
+    "hunting",
+    "light"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g7r-a5-C1",
+     "type": "fill",
+     "stem": "Hunting needs a lot of ____.",
+     "answers": [
+      [
+       "energy"
+      ]
+     ],
+     "why": "原文：Hunting needs a lot of energy.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a5-C2",
+     "type": "fill",
+     "stem": "Cats are most ____ in the morning and in the evening.",
+     "answers": [
+      [
+       "active"
+      ]
+     ],
+     "why": "原文：most active.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a5-C3",
+     "type": "fill",
+     "stem": "Pet cats still keep the ____ of sleeping a lot.",
+     "answers": [
+      [
+       "habit"
+      ]
+     ],
+     "why": "原文：they still keep this habit.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g7r-a5-D1",
+     "type": "self",
+     "stem": "What pet do you like (or have)? Why do you like it? （用英语写 1~2 句）",
+     "ref": "I like dogs because they are friendly and can play with me.",
+     "points": [
+      "说出喜欢的宠物",
+      "说出理由，句子基本通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b1-3",
+ "kind": "reading",
+ "title": "Family Rules",
+ "subtitle": "考点：家规 / can’t / 说明",
+ "unit": "RB1",
+ "passage": [
+  "Every family has rules. In my family, we have four main rules. First, we must get up at seven o’clock on school days. Second, we can’t watch TV before we finish our homework. Third, we have to help with housework. I wash the dishes, and my brother cleans the floor. Fourth, we can’t play games after nine o’clock at night.",
+  "At first, I didn’t like the rules. But now I know they are good for me. I get enough sleep, and I always finish my homework on time. My parents say that rules show love."
+ ],
+ "vocab": "rule 规则 · housework 家务 · wash the dishes 洗碗 · on time 按时 · enough 足够的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b1-3-A1",
+     "type": "choice",
+     "stem": "When must the writer get up on school days?",
+     "options": [
+      "At seven o’clock.",
+      "At six o’clock.",
+      "At eight o’clock.",
+      "At nine o’clock."
+     ],
+     "answer": "A",
+     "why": "at seven o’clock.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-3-A2",
+     "type": "choice",
+     "stem": "What can’t they do before finishing homework?",
+     "options": [
+      "Watch TV.",
+      "Eat dinner.",
+      "Read books.",
+      "Take a shower."
+     ],
+     "answer": "A",
+     "why": "can’t watch TV.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-3-A3",
+     "type": "choice",
+     "stem": "What does the writer’s brother do?",
+     "options": [
+      "He cleans the floor.",
+      "He washes the dishes.",
+      "He cooks the dinner.",
+      "He feeds the dog."
+     ],
+     "answer": "A",
+     "why": "my brother cleans the floor.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-3-A4",
+     "type": "choice",
+     "stem": "How does the writer feel about the rules now?",
+     "options": [
+      "They are good for him.",
+      "They are too hard.",
+      "They are not useful.",
+      "They are very boring."
+     ],
+     "answer": "A",
+     "why": "they are good for me.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b1-3-B1",
+     "type": "tf",
+     "stem": "The writer likes the rules at first.",
+     "answer": "F",
+     "why": "didn’t like.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-3-B2",
+     "type": "tf",
+     "stem": "They can play games after nine o’clock.",
+     "answer": "F",
+     "why": "can’t play games after nine.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-3-B3",
+     "type": "tf",
+     "stem": "The family has four main rules.",
+     "answer": "T",
+     "why": "four main rules.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b1-3-C1",
+     "type": "fill",
+     "stem": "The writer washes the ____.",
+     "answers": [
+      [
+       "dishes"
+      ]
+     ],
+     "why": "wash the dishes.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-3-C2",
+     "type": "fill",
+     "stem": "He gets enough ____ now.",
+     "answers": [
+      [
+       "sleep"
+      ]
+     ],
+     "why": "enough sleep.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-3-C3",
+     "type": "fill",
+     "stem": "His parents say that rules show ____.",
+     "answers": [
+      [
+       "love"
+      ]
+     ],
+     "why": "rules show love.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

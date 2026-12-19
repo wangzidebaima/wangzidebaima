@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b1-1",
+ "kind": "reading",
+ "title": "My Bedroom",
+ "subtitle": "考点：房间物品 / there be / 位置",
+ "unit": "E4B1",
+ "passage": [
+  "This is my bedroom. It is small, but I like it very much. There is a bed next to the window. There is a desk near the bed, and a lamp is on the desk.",
+  "There are many books on the shelf. A big teddy bear sits on the bed. My shoes are under the bed. On the wall, there is a picture of our family."
+ ],
+ "vocab": "bedroom 卧室 · window 窗户 · lamp 台灯 · shelf 书架 · teddy bear 玩具熊 · wall 墙",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b1-1-A1",
+     "type": "choice",
+     "stem": "Where is the bed?",
+     "options": [
+      "Next to the window.",
+      "Next to the door.",
+      "Under the desk.",
+      "On the wall."
+     ],
+     "answer": "A",
+     "why": "a bed next to the window.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-1-A2",
+     "type": "choice",
+     "stem": "What is on the desk?",
+     "options": [
+      "A lamp.",
+      "A cat.",
+      "A cup.",
+      "A kite."
+     ],
+     "answer": "A",
+     "why": "a lamp is on the desk.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-1-A3",
+     "type": "choice",
+     "stem": "Where are the shoes?",
+     "options": [
+      "Under the bed.",
+      "On the desk.",
+      "On the shelf.",
+      "Behind the door."
+     ],
+     "answer": "A",
+     "why": "shoes are under the bed.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-1-A4",
+     "type": "choice",
+     "stem": "What is on the wall?",
+     "options": [
+      "A picture of the family.",
+      "A map of the whole world.",
+      "A clock and a school bag.",
+      "A big red paper kite."
+     ],
+     "answer": "A",
+     "why": "a picture of our family.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b1-1-B1",
+     "type": "tf",
+     "stem": "The bedroom is very big.",
+     "answer": "F",
+     "why": "small.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-1-B2",
+     "type": "tf",
+     "stem": "There are many books on the shelf.",
+     "answer": "T",
+     "why": "many books on the shelf.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-1-B3",
+     "type": "tf",
+     "stem": "A teddy bear sits on the bed.",
+     "answer": "T",
+     "why": "sits on the bed.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b1-1-C1",
+     "type": "fill",
+     "stem": "The bed is next to the ____.",
+     "answers": [
+      [
+       "window"
+      ]
+     ],
+     "why": "next to the window.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-1-C2",
+     "type": "fill",
+     "stem": "The desk is ____ the bed.",
+     "answers": [
+      [
+       "near"
+      ]
+     ],
+     "why": "near the bed.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-1-C3",
+     "type": "fill",
+     "stem": "There is a picture on the ____.",
+     "answers": [
+      [
+       "wall"
+      ]
+     ],
+     "why": "on the wall.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

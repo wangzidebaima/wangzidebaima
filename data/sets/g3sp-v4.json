@@ -1,0 +1,82 @@
+{
+ "id": "g3sp-v4",
+ "kind": "speaking",
+ "unit": "E3U10",
+ "title": "口语练习",
+ "subtitle": "每天 10 分钟 · 共 5 天",
+ "steps": [
+  "点 🔊 听一遍，听清语调",
+  "一句一句跟着读，声音要大，不怕错",
+  "读完点「今天完成了」打卡"
+ ],
+ "sentences": [
+  {
+   "en": "I'd like some bread and eggs, please.",
+   "zh": "我想吃点儿面包和鸡蛋。"
+  },
+  {
+   "en": "Have some milk, too.",
+   "zh": "也喝点儿牛奶吧。"
+  },
+  {
+   "en": "Would you like some rice and meat?",
+   "zh": "要吃点儿米饭和肉吗？"
+  },
+  {
+   "en": "Yes, please.",
+   "zh": "好的，谢谢。"
+  },
+  {
+   "en": "Eat some every day!",
+   "zh": "每天吃一些吧！"
+  },
+  {
+   "en": "I like noodles.",
+   "zh": "我喜欢面条。"
+  },
+  {
+   "en": "Fruit is healthy.",
+   "zh": "水果很健康。"
+  },
+  {
+   "en": "Candy isn't healthy.",
+   "zh": "糖果不健康。"
+  },
+  {
+   "en": "The food is yummy.",
+   "zh": "这食物很好吃。"
+  }
+ ],
+ "plan": [
+  {
+   "day": 1,
+   "title": "跟读第 1–3 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 2,
+   "title": "跟读第 4–6 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 3,
+   "title": "跟读第 7–9 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 4,
+   "title": "不看书，说给家长听",
+   "task": "挑 5 句最喜欢的，尽量不看书说出来",
+   "minutes": 10
+  },
+  {
+   "day": 5,
+   "title": "自己说 3 句话",
+   "task": "用 'I'd like some …, please.' 说 3 句话点你今天想吃的东西",
+   "minutes": 10
+  }
+ ]
+}

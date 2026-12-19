@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u12-2",
+ "kind": "reading",
+ "title": "How Much Is It?",
+ "subtitle": "考点：价格 / How much is it? / It is ... yuan.",
+ "unit": "E3U12",
+ "dialogue": [
+  {
+   "s": "Amy",
+   "t": "Excuse me. How much is this pencil case?"
+  },
+  {
+   "s": "Clerk",
+   "t": "It is ten yuan."
+  },
+  {
+   "s": "Amy",
+   "t": "And how much are the pens?"
+  },
+  {
+   "s": "Clerk",
+   "t": "They are two yuan each."
+  },
+  {
+   "s": "Amy",
+   "t": "I'd like a pencil case and three pens, please."
+  },
+  {
+   "s": "Clerk",
+   "t": "That is sixteen yuan."
+  }
+ ],
+ "vocab": "much 多少 · pencil case 铅笔盒 · yuan 元 · each 每个 · clerk 店员 · excuse me 打扰一下",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u12-2-A1",
+     "type": "choice",
+     "stem": "How much is the pencil case?",
+     "options": [
+      "Ten yuan.",
+      "Two yuan.",
+      "Sixteen yuan."
+     ],
+     "answer": "A",
+     "why": "It is ten yuan.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u12-2-A2",
+     "type": "choice",
+     "stem": "How much is one pen?",
+     "options": [
+      "Three yuan.",
+      "Two yuan.",
+      "Ten yuan."
+     ],
+     "answer": "B",
+     "why": "They are two yuan each.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u12-2-A3",
+     "type": "choice",
+     "stem": "How much is it all?",
+     "options": [
+      "Twelve yuan.",
+      "Nineteen yuan.",
+      "Sixteen yuan."
+     ],
+     "answer": "C",
+     "why": "That is sixteen yuan.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u12-2-B1",
+     "type": "tf",
+     "stem": "Amy buys three pens.",
+     "answer": "T",
+     "why": "a pencil case and three pens",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-2-B2",
+     "type": "tf",
+     "stem": "The pencil case is two yuan.",
+     "answer": "F",
+     "why": "It is ten yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-2-B3",
+     "type": "tf",
+     "stem": "Amy says \"Excuse me\".",
+     "answer": "T",
+     "why": "Excuse me.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u12-2-C1",
+     "type": "fill",
+     "stem": "How ____ is this pencil case?",
+     "answers": [
+      [
+       "much"
+      ]
+     ],
+     "why": "How much is this pencil case?",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-2-C2",
+     "type": "fill",
+     "stem": "The pens are two yuan ____.",
+     "answers": [
+      [
+       "each"
+      ]
+     ],
+     "why": "two yuan each",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-2-C3",
+     "type": "fill",
+     "stem": "That is ____ yuan.",
+     "answers": [
+      [
+       "sixteen"
+      ]
+     ],
+     "why": "That is sixteen yuan.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

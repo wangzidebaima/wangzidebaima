@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b4-1",
+ "kind": "reading",
+ "title": "My First Day at Middle School",
+ "subtitle": "考点：校园生活 / 感受 / 描写",
+ "unit": "RB4",
+ "passage": [
+  "Yesterday was my first day at middle school. I was a little nervous because I didn’t know anyone. But when I walked into the classroom, a girl smiled at me and said, “Hi, I’m Anna. Sit next to me!”",
+  "We have many new subjects, such as science and music. The science teacher is Mr. Wu, and he showed us a funny experiment. At lunch, we had noodles and vegetables in the big dining hall. After school, I joined the art club. I think I’m going to like my new school."
+ ],
+ "vocab": "nervous 紧张的 · classroom 教室 · subject 科目 · experiment 实验 · dining hall 食堂",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b4-1-A1",
+     "type": "choice",
+     "stem": "How did the writer feel at first?",
+     "options": [
+      "A little nervous.",
+      "Very angry.",
+      "Quite bored.",
+      "Really sleepy."
+     ],
+     "answer": "A",
+     "why": "a little nervous.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-1-A2",
+     "type": "choice",
+     "stem": "Who is Anna?",
+     "options": [
+      "A girl in the class.",
+      "The science teacher.",
+      "The writer’s sister.",
+      "The art teacher."
+     ],
+     "answer": "A",
+     "why": "a girl ... I’m Anna.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-1-A3",
+     "type": "choice",
+     "stem": "What did Mr. Wu show them?",
+     "options": [
+      "A funny experiment.",
+      "A new song.",
+      "A short film.",
+      "A map of China."
+     ],
+     "answer": "A",
+     "why": "a funny experiment.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-1-A4",
+     "type": "choice",
+     "stem": "Which club did the writer join?",
+     "options": [
+      "The art club.",
+      "The music club.",
+      "The chess club.",
+      "The football club."
+     ],
+     "answer": "A",
+     "why": "joined the art club.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b4-1-B1",
+     "type": "tf",
+     "stem": "The writer knew many people on the first day.",
+     "answer": "F",
+     "why": "didn’t know anyone.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-1-B2",
+     "type": "tf",
+     "stem": "They had noodles at lunch.",
+     "answer": "T",
+     "why": "noodles and vegetables.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-1-B3",
+     "type": "tf",
+     "stem": "The writer thinks he will like the new school.",
+     "answer": "T",
+     "why": "going to like.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b4-1-C1",
+     "type": "fill",
+     "stem": "The science teacher is Mr. ____.",
+     "answers": [
+      [
+       "Wu"
+      ]
+     ],
+     "why": "Mr. Wu.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-1-C2",
+     "type": "fill",
+     "stem": "They had lunch in the big ____ hall.",
+     "answers": [
+      [
+       "dining"
+      ]
+     ],
+     "why": "dining hall.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-1-C3",
+     "type": "fill",
+     "stem": "There are many new ____ at middle school.",
+     "answers": [
+      [
+       "subjects"
+      ]
+     ],
+     "why": "new subjects.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,154 @@
+{
+ "id": "g9r-b3-3",
+ "kind": "reading",
+ "title": "Choosing Between Two Clubs",
+ "subtitle": "考点：选择与规划 / 对话 / 建议",
+ "unit": "E9B3",
+ "passage": [
+  "Lucy: I’m so confused, Mr. Lin. I like both the drama club and the robot club, but they meet at the same time on Wednesdays. I can only join one.",
+  "Mr. Lin: I see. What do you enjoy more about each of them?",
+  "Lucy: In the drama club, I can act and make friends. In the robot club, I can learn programming, which might help me in the future.",
+  "Mr. Lin: Both are good choices. Think about what you want to learn this year. If you want to be brave in front of people, choose drama. If you want to build things, choose robots. And remember: you can change your mind next term.",
+  "Lucy: That makes me feel better. I think I’ll try the robot club first. Thanks!"
+ ],
+ "vocab": "confused 困惑的 · drama 戏剧 · programming 编程 · brave 勇敢的 · term 学期",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b3-3-A1",
+     "type": "choice",
+     "stem": "What is Lucy’s problem?",
+     "options": [
+      "The two clubs meet at the same time.",
+      "She has no time for any clubs.",
+      "She has lost both of her club cards.",
+      "She dislikes both of the two clubs."
+     ],
+     "answer": "A",
+     "why": "they meet at the same time on Wednesdays.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-3-A2",
+     "type": "choice",
+     "stem": "What can Lucy do in the drama club?",
+     "options": [
+      "Act and make friends.",
+      "Write computer programs.",
+      "Repair old machines.",
+      "Draw posters for school."
+     ],
+     "answer": "A",
+     "why": "act and make friends.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-3-A3",
+     "type": "choice",
+     "stem": "What does Mr. Lin say about next term?",
+     "options": [
+      "She can change her mind then.",
+      "She must stay in the club.",
+      "She cannot join any club.",
+      "She should join both clubs."
+     ],
+     "answer": "A",
+     "why": "you can change your mind next term.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b3-3-A4",
+     "type": "choice",
+     "stem": "What does Lucy decide at last?",
+     "options": [
+      "To try the robot club first.",
+      "To quit all the clubs.",
+      "To join the drama club.",
+      "To ask her parents first."
+     ],
+     "answer": "A",
+     "why": "try the robot club first.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b3-3-B1",
+     "type": "tf",
+     "stem": "Lucy likes both clubs.",
+     "answer": "T",
+     "why": "I like both.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-3-B2",
+     "type": "tf",
+     "stem": "The two clubs meet on Mondays.",
+     "answer": "F",
+     "why": "on Wednesdays.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-3-B3",
+     "type": "tf",
+     "stem": "Mr. Lin gives Lucy a clear order to choose.",
+     "answer": "F",
+     "why": "Think about what you want to learn.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b3-3-C1",
+     "type": "fill",
+     "stem": "The robot club teaches ____.",
+     "answers": [
+      [
+       "programming"
+      ]
+     ],
+     "why": "learn programming.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-3-C2",
+     "type": "fill",
+     "stem": "Drama can make you ____ in front of people.",
+     "answers": [
+      [
+       "brave"
+      ]
+     ],
+     "why": "be brave.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b3-3-C3",
+     "type": "fill",
+     "stem": "Lucy feels ____ after the talk.",
+     "answers": [
+      [
+       "better"
+      ]
+     ],
+     "why": "feel better.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

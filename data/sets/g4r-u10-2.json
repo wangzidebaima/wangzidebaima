@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u10-2",
+ "kind": "reading",
+ "title": "Too Many Shorts",
+ "subtitle": "考点：买衣服 / too many / 建议",
+ "unit": "E4U10",
+ "passage": [
+  "Ben wants to buy a new pair of shorts. His mum says, “You already have too many shorts. Let’s buy trousers.” They go to the clothes shop.",
+  "“Can I help you?” asks the shop assistant. Mum says, “We want a pair of trousers for my son.” Ben picks a blue pair. They fit well. Mum says, “Let’s take them.”"
+ ],
+ "vocab": "shorts 短裤 · trousers 长裤 · pick 挑选 · fit 合身 · take 买下",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u10-2-A1",
+     "type": "choice",
+     "stem": "What does Ben want to buy first?",
+     "options": [
+      "Shorts.",
+      "A dress.",
+      "A hat.",
+      "A coat."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“a new pair of shorts.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u10-2-A2",
+     "type": "choice",
+     "stem": "What does Mum say?",
+     "options": [
+      "Let’s buy trousers.",
+      "Let’s buy a dress.",
+      "Let’s buy socks.",
+      "Let’s buy a bag."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“Let’s buy trousers.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u10-2-A3",
+     "type": "choice",
+     "stem": "What colour trousers does Ben pick?",
+     "options": [
+      "Blue.",
+      "Black.",
+      "Green.",
+      "Yellow."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“a blue pair.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u10-2-A4",
+     "type": "choice",
+     "stem": "Do the trousers fit Ben?",
+     "options": [
+      "Yes, they fit well.",
+      "No, they are too small.",
+      "No, they are too long.",
+      "No, they are too wide."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“They fit well.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u10-2-B1",
+     "type": "tf",
+     "stem": "Ben has too many shorts.",
+     "answer": "T",
+     "why": "短文中写道“too many shorts.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u10-2-B2",
+     "type": "tf",
+     "stem": "They go to a toy shop.",
+     "answer": "F",
+     "why": "短文中写道“clothes shop.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u10-2-B3",
+     "type": "tf",
+     "stem": "Mum buys the trousers.",
+     "answer": "T",
+     "why": "短文中写道“Let’s take them.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u10-2-C1",
+     "type": "fill",
+     "stem": "Ben already has too many ____.",
+     "answers": [
+      [
+       "shorts"
+      ]
+     ],
+     "why": "原文是“too many shorts.”，所以空里填 shorts。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u10-2-C2",
+     "type": "fill",
+     "stem": "Mum wants a pair of ____ for her son.",
+     "answers": [
+      [
+       "trousers"
+      ]
+     ],
+     "why": "原文是“pair of trousers.”，所以空里填 trousers。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u10-2-C3",
+     "type": "fill",
+     "stem": "Ben picks a ____ pair.",
+     "answers": [
+      [
+       "blue"
+      ]
+     ],
+     "why": "原文是“a blue pair.”，所以空里填 blue。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

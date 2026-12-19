@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u8-4",
+ "kind": "reading",
+ "title": "Good Words",
+ "subtitle": "考点：礼貌 / 不说脏话 / 听父母的话",
+ "unit": "E4U8",
+ "passage": [
+  "Mike’s family has a rule: “Don’t say bad words.” Mike’s little brother, Tim, once says a bad word at dinner. His father looks at him and says, “Tim, that is not a nice word.”",
+  "Tim says sorry. Now he says “please” and “thank you” every day. Mike says, “Good words make everyone happy.” The whole family listens to their parents and they are all very happy."
+ ],
+ "vocab": "bad 坏的 · word 词 · once 曾经 · nice 好的 · whole 整个的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u8-4-A1",
+     "type": "choice",
+     "stem": "What is the family rule?",
+     "options": [
+      "Don’t say bad words.",
+      "Don’t go out at night.",
+      "Don’t eat too much.",
+      "Don’t play with toys."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“Don’t say bad words.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-4-A2",
+     "type": "choice",
+     "stem": "Who says a bad word?",
+     "options": [
+      "Tim.",
+      "Mike.",
+      "Their father.",
+      "Their mother."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“Tim once says a bad word.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-4-A3",
+     "type": "choice",
+     "stem": "When does Tim say the bad word?",
+     "options": [
+      "At dinner.",
+      "At school.",
+      "At the park.",
+      "In the car."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“at dinner.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-4-A4",
+     "type": "choice",
+     "stem": "What does Tim say now every day?",
+     "options": [
+      "“Please” and “thank you”.",
+      "“Hello” and “goodbye”.",
+      "“Sorry” and “no”.",
+      "“Yes” and “come on”."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：““please” and “thank you”.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u8-4-B1",
+     "type": "tf",
+     "stem": "Tim is Mike’s little brother.",
+     "answer": "T",
+     "why": "短文中写道“Mike’s little brother, Tim.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-4-B2",
+     "type": "tf",
+     "stem": "Tim doesn’t say sorry.",
+     "answer": "F",
+     "why": "短文中写道“Tim says sorry.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-4-B3",
+     "type": "tf",
+     "stem": "Good words make everyone happy.",
+     "answer": "T",
+     "why": "短文中写道“Good words make everyone happy.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u8-4-C1",
+     "type": "fill",
+     "stem": "Tim says a bad ____ at dinner.",
+     "answers": [
+      [
+       "word"
+      ]
+     ],
+     "why": "原文是“a bad word.”，所以空里填 word。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-4-C2",
+     "type": "fill",
+     "stem": "Tim says ____ to his father.",
+     "answers": [
+      [
+       "sorry"
+      ]
+     ],
+     "why": "原文是“Tim says sorry.”，所以空里填 sorry。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-4-C3",
+     "type": "fill",
+     "stem": "The family listens to their ____.",
+     "answers": [
+      [
+       "parents"
+      ]
+     ],
+     "why": "原文是“listens to their parents.”，所以空里填 parents。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

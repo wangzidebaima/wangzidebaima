@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u9-3",
+ "kind": "reading",
+ "title": "Time for Breakfast",
+ "subtitle": "考点：该做什么了 / It’s time for / 家庭",
+ "unit": "E4U9",
+ "passage": [
+  "“Wake up, Peter! It’s time for breakfast,” says Mum. Peter looks at the clock. It is only six forty. “Mum, it is too early,” he says. “No, it is time to get up,” says Mum.",
+  "Peter gets up and brushes his teeth. Today there are eggs and porridge on the table. Peter eats fast, because he wants to go to school with his friend Leo."
+ ],
+ "vocab": "wake up 醒来 · clock 时钟 · early 早的 · porridge 粥 · fast 快地",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u9-3-A1",
+     "type": "choice",
+     "stem": "Who wakes Peter up?",
+     "options": [
+      "Mum.",
+      "Dad.",
+      "Leo.",
+      "His teacher."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“says Mum.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-3-A2",
+     "type": "choice",
+     "stem": "What time is it?",
+     "options": [
+      "Six forty.",
+      "Seven fifty.",
+      "Eight ten.",
+      "Five thirty."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“six forty.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-3-A3",
+     "type": "choice",
+     "stem": "What is on the table?",
+     "options": [
+      "Eggs and porridge.",
+      "Bread and cakes.",
+      "Noodles and beef.",
+      "Fish and rice."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“eggs and porridge.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-3-A4",
+     "type": "choice",
+     "stem": "Why does Peter eat fast?",
+     "options": [
+      "He wants to go to school with Leo.",
+      "He wants to watch TV.",
+      "He wants to go to bed.",
+      "He wants to help Mum."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“with his friend Leo.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u9-3-B1",
+     "type": "tf",
+     "stem": "Peter thinks it is too early.",
+     "answer": "T",
+     "why": "短文中写道“it is too early.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-3-B2",
+     "type": "tf",
+     "stem": "Peter does not brush his teeth.",
+     "answer": "F",
+     "why": "短文中写道“brushes his teeth.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-3-B3",
+     "type": "tf",
+     "stem": "Leo is Peter’s teacher.",
+     "answer": "F",
+     "why": "短文中写道“his friend Leo.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u9-3-C1",
+     "type": "fill",
+     "stem": "Mum says, “It’s time for ____.”",
+     "answers": [
+      [
+       "breakfast"
+      ]
+     ],
+     "why": "原文是“time for breakfast.”，所以空里填 breakfast。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-3-C2",
+     "type": "fill",
+     "stem": "Peter looks at the ____.",
+     "answers": [
+      [
+       "clock"
+      ]
+     ],
+     "why": "原文是“looks at the clock.”，所以空里填 clock。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-3-C3",
+     "type": "fill",
+     "stem": "He brushes his ____.",
+     "answers": [
+      [
+       "teeth"
+      ]
+     ],
+     "why": "原文是“brushes his teeth.”，所以空里填 teeth。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

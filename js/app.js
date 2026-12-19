@@ -37,7 +37,7 @@ function showUpdate() {
 
 // ---------- 学习休息提醒：学满 N 分钟弹休息页，倒计时结束才能继续 ----------
 // 计时按“真实经过的时间”算：孩子看题、听听力的时候手是不动屏幕的，
-// 以前要求每秒都有操作才累加，结果学满 15 分钟也弹不出来（孩子反馈过）。
+// 以前要求每秒都有操作才累加，结果学满规定时间也弹不出来（孩子反馈过）。
 // 所以只要页面是亮的、人在用，就一直计；切后台 / 息屏由 visibilityState 停表。
 // 唯一例外：页面亮着却一小时完全没碰过，多半是手机放一边了，这时才重新计时。
 const BRK = { active: 0, last: Date.now(), shown: false, snoozed: false, limit: 15 * 60, sec: 0 };
@@ -123,6 +123,7 @@ async function render() {
       case 'cards': return V.cardsPage(a);
       case 'card': return await V.cardPage(a);
       case 'errors': return V.errors();
+      case 'dailymix': return await V.dailyMix();
       case 'me': return V.records();
       case 'check': return await V.checkPage();
       case 'weekrev': return await V.weekReview(a === 'a');

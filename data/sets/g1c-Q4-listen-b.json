@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q4-listen-b",
+ "kind": "cn",
+ "title": "听音选字（二）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-listen-b-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "静",
+      "低",
+      "分",
+      "思"
+     ],
+     "answer": "A",
+     "why": "这个字是“静”，读 jìng（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "静。静。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "笑",
+      "床",
+      "分",
+      "视"
+     ],
+     "answer": "D",
+     "why": "这个字是“视”，读 shì（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "视。视。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "举",
+      "故",
+      "敢",
+      "枣"
+     ],
+     "answer": "A",
+     "why": "这个字是“举”，读 jǔ（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "举。举。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "粽",
+      "鲜",
+      "思",
+      "台"
+     ],
+     "answer": "C",
+     "why": "这个字是“思”，读 sī（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "思。思。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "总",
+      "床",
+      "疑",
+      "册"
+     ],
+     "answer": "B",
+     "why": "这个字是“床”，读 chuáng（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "床。床。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "盼",
+      "总",
+      "枣",
+      "窗"
+     ],
+     "answer": "D",
+     "why": "这个字是“窗”，读 chuāng（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "窗。窗。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "笑",
+      "电",
+      "疑",
+      "故"
+     ],
+     "answer": "D",
+     "why": "这个字是“故”，读 gù（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "故。故。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "粽",
+      "裤",
+      "煮",
+      "台"
+     ],
+     "answer": "D",
+     "why": "这个字是“台”，读 tái（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "台。台。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "样",
+      "盼",
+      "望",
+      "甜"
+     ],
+     "answer": "C",
+     "why": "这个字是“望”，读 wàng（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "望。望。"
+    },
+    {
+     "id": "g1c-Q4-listen-b-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "敢",
+      "拉",
+      "支",
+      "盼"
+     ],
+     "answer": "B",
+     "why": "这个字是“拉”，读 lā（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "拉。拉。"
+    }
+   ]
+  }
+ ]
+}

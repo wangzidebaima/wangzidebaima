@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v8-2",
+ "kind": "listening",
+ "title": "I Love My Mum",
+ "subtitle": "对话",
+ "unit": "E3U8",
+ "speakers": {
+  "Tom": "c1",
+  "Lily": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Tom",
+   "t": "Do you often say \"I love you\" to your mum, Lily?"
+  },
+  {
+   "s": "Lily",
+   "t": "Yes, I do. I say it every day."
+  },
+  {
+   "s": "Tom",
+   "t": "I often make her gifts."
+  },
+  {
+   "s": "Lily",
+   "t": "What do you make?"
+  },
+  {
+   "s": "Tom",
+   "t": "I make cards and pictures for her."
+  },
+  {
+   "s": "Lily",
+   "t": "That's nice. I sing songs for my mum."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v8-2-A1",
+     "type": "choice",
+     "stem": "What does Lily say to her mum?",
+     "options": [
+      "\"Thank you.\"",
+      "\"I love you.\"",
+      "\"After you.\""
+     ],
+     "answer": "B",
+     "why": "Do you often say \"I love you\" to your mum, Lily?",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v8-2-A2",
+     "type": "choice",
+     "stem": "What does Tom make for his mum?",
+     "options": [
+      "Songs.",
+      "Cakes.",
+      "Cards and pictures."
+     ],
+     "answer": "C",
+     "why": "I make cards and pictures for her.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v8-2-A3",
+     "type": "choice",
+     "stem": "What does Lily do for her mum?",
+     "options": [
+      "She sings songs.",
+      "She makes cards.",
+      "She draws pictures."
+     ],
+     "answer": "A",
+     "why": "I sing songs for my mum.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v8-2-B1",
+     "type": "fill",
+     "stem": "Tom often makes her ____.",
+     "answers": [
+      [
+       "gifts"
+      ]
+     ],
+     "why": "I often make her gifts.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v8-2-B2",
+     "type": "fill",
+     "stem": "Lily ____ songs for her mum.",
+     "answers": [
+      [
+       "sings"
+      ]
+     ],
+     "why": "I sing songs for my mum.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

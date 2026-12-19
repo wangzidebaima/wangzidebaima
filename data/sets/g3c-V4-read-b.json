@@ -1,0 +1,157 @@
+{
+ "id": "g3c-V4-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "生字认读，选出正确的拼音",
+ "unit": "V4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3c-V4-read-b-A1",
+     "type": "choice",
+     "stem": "“历”怎么读？",
+     "options": [
+      "lì",
+      "liàng",
+      "lüè",
+      "lù"
+     ],
+     "answer": "A",
+     "why": "“历”读 lì（赵州桥）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A2",
+     "type": "choice",
+     "stem": "“贩”怎么读？",
+     "options": [
+      "fàn",
+      "diàn",
+      "qiàn",
+      "juàn"
+     ],
+     "answer": "A",
+     "why": "“贩”读 fàn（一幅名扬中外的画）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A3",
+     "type": "choice",
+     "stem": "“阅”怎么读？",
+     "options": [
+      "yīng",
+      "yóu",
+      "yāo",
+      "yuè"
+     ],
+     "answer": "D",
+     "why": "“阅”读 yuè（纸的发明）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A4",
+     "type": "choice",
+     "stem": "“佳”怎么读？",
+     "options": [
+      "jiàn",
+      "jiǎn",
+      "jiā",
+      "jiǔ"
+     ],
+     "answer": "C",
+     "why": "“佳”读 jiā（古诗三首）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A5",
+     "type": "choice",
+     "stem": "“摊”怎么读？",
+     "options": [
+      "yuān",
+      "diān",
+      "tān",
+      "shān"
+     ],
+     "answer": "C",
+     "why": "“摊”读 tān（一幅名扬中外的画）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A6",
+     "type": "choice",
+     "stem": "“搅”怎么读？",
+     "options": [
+      "jiè",
+      "nǎo",
+      "jiǎo",
+      "jiàng"
+     ],
+     "answer": "C",
+     "why": "“搅”读 jiǎo（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A7",
+     "type": "choice",
+     "stem": "“牧”怎么读？",
+     "options": [
+      "mǐn",
+      "máo",
+      "méi",
+      "mù"
+     ],
+     "answer": "D",
+     "why": "“牧”读 mù（古诗三首）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A8",
+     "type": "choice",
+     "stem": "“栏”怎么读？",
+     "options": [
+      "xián",
+      "lán",
+      "lù",
+      "luó"
+     ],
+     "answer": "B",
+     "why": "“栏”读 lán（赵州桥）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A9",
+     "type": "choice",
+     "stem": "“笨”怎么读？",
+     "options": [
+      "bó",
+      "zhèn",
+      "bào",
+      "bèn"
+     ],
+     "answer": "D",
+     "why": "“笨”读 bèn（纸的发明）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V4-read-b-A10",
+     "type": "choice",
+     "stem": "“伦”怎么读？",
+     "options": [
+      "xún",
+      "líng",
+      "hún",
+      "lún"
+     ],
+     "answer": "D",
+     "why": "“伦”读 lún（纸的发明）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

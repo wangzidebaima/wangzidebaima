@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b7-2",
+ "kind": "reading",
+ "title": "A Rainy Day",
+ "subtitle": "考点：天气 / 活动 / 因果",
+ "unit": "E4B7",
+ "passage": [
+  "It was rainy last Sunday, so Amy could not go to the park. She stayed at home and looked out of the window. The rain was heavy, and the street was wet.",
+  "Then Amy had an idea. She took out her paints and drew a rainbow on paper. Her mother liked it and put it on the wall. Amy was not sad any more."
+ ],
+ "vocab": "rainy 下雨的 · window 窗户 · heavy 大的 · paint 颜料 · rainbow 彩虹",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b7-2-A1",
+     "type": "choice",
+     "stem": "Why couldn’t Amy go to the park?",
+     "options": [
+      "It was rainy.",
+      "It was windy.",
+      "It was too cold.",
+      "It was too late."
+     ],
+     "answer": "A",
+     "why": "It was rainy last Sunday.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b7-2-A2",
+     "type": "choice",
+     "stem": "What did Amy do at home?",
+     "options": [
+      "She drew a rainbow.",
+      "She played football.",
+      "She flew a kite.",
+      "She went shopping."
+     ],
+     "answer": "A",
+     "why": "drew a rainbow on paper.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b7-2-A3",
+     "type": "choice",
+     "stem": "How was the rain?",
+     "options": [
+      "Heavy.",
+      "Light.",
+      "Short.",
+      "Warm."
+     ],
+     "answer": "A",
+     "why": "The rain was heavy.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b7-2-A4",
+     "type": "choice",
+     "stem": "Where did her mother put the picture?",
+     "options": [
+      "On the wall.",
+      "On the desk.",
+      "On the door.",
+      "On the bed."
+     ],
+     "answer": "A",
+     "why": "put it on the wall.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b7-2-B1",
+     "type": "tf",
+     "stem": "Amy stayed at home on Sunday.",
+     "answer": "T",
+     "why": "She stayed at home.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b7-2-B2",
+     "type": "tf",
+     "stem": "Amy’s mother did not like the picture.",
+     "answer": "F",
+     "why": "Her mother liked it.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b7-2-B3",
+     "type": "tf",
+     "stem": "Amy was still sad at the end.",
+     "answer": "F",
+     "why": "not sad any more.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b7-2-C1",
+     "type": "fill",
+     "stem": "The street was ____.",
+     "answers": [
+      [
+       "wet"
+      ]
+     ],
+     "why": "the street was wet.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b7-2-C2",
+     "type": "fill",
+     "stem": "Amy drew a ____ on paper.",
+     "answers": [
+      [
+       "rainbow"
+      ]
+     ],
+     "why": "drew a rainbow.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b7-2-C3",
+     "type": "fill",
+     "stem": "Amy had an ____.",
+     "answers": [
+      [
+       "idea"
+      ]
+     ],
+     "why": "had an idea.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

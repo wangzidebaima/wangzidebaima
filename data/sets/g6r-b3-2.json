@@ -1,0 +1,151 @@
+{
+ "id": "g6r-b3-2",
+ "kind": "reading",
+ "title": "Robots at Home",
+ "subtitle": "考点：科技 / 优缺点 / 情态动词",
+ "unit": "E6B3",
+ "passage": [
+  "In the future, robots may become part of every family. A home robot could clean floors, cook meals and even help children with their homework. Some robots can already talk with people and tell jokes.",
+  "However, robots are not perfect. They cannot feel love or understand our feelings as well as people do. Experts say that robots should help us, not take the place of human friends. So we still need to spend time with our family and friends."
+ ],
+ "vocab": "robot 机器人 · perfect 完美的 · feelings 情感 · expert 专家 · take the place of 取代",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g6r-b3-2-A1",
+     "type": "choice",
+     "stem": "What could a home robot do?",
+     "options": [
+      "Clean floors and cook meals.",
+      "Drive cars and fly planes.",
+      "Grow trees and plant corn.",
+      "Build houses and bridges."
+     ],
+     "answer": "A",
+     "why": "clean floors, cook meals.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-2-A2",
+     "type": "choice",
+     "stem": "What can some robots already do?",
+     "options": [
+      "Talk and tell jokes.",
+      "Sing and play football.",
+      "Swim and climb walls.",
+      "Write and sell books."
+     ],
+     "answer": "A",
+     "why": "talk with people and tell jokes.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-2-A3",
+     "type": "choice",
+     "stem": "What can’t robots do as well as people?",
+     "options": [
+      "Understand our feelings.",
+      "Count very large numbers.",
+      "Lift very heavy boxes.",
+      "Work through the night."
+     ],
+     "answer": "A",
+     "why": "understand our feelings as well as people do.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-2-A4",
+     "type": "choice",
+     "stem": "What do experts say?",
+     "options": [
+      "Robots should help us.",
+      "Robots should rule us.",
+      "Robots should be sold.",
+      "Robots should go home."
+     ],
+     "answer": "A",
+     "why": "robots should help us.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g6r-b3-2-B1",
+     "type": "tf",
+     "stem": "Robots can already tell jokes.",
+     "answer": "T",
+     "why": "tell jokes.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-2-B2",
+     "type": "tf",
+     "stem": "Robots can feel love like people.",
+     "answer": "F",
+     "why": "cannot feel love.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-2-B3",
+     "type": "tf",
+     "stem": "We do not need friends if we have a robot.",
+     "answer": "F",
+     "why": "we still need to spend time with our family and friends.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g6r-b3-2-C1",
+     "type": "fill",
+     "stem": "A home robot could clean ____.",
+     "answers": [
+      [
+       "floors"
+      ]
+     ],
+     "why": "clean floors.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-2-C2",
+     "type": "fill",
+     "stem": "However, robots are not ____.",
+     "answers": [
+      [
+       "perfect"
+      ]
+     ],
+     "why": "not perfect.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-2-C3",
+     "type": "fill",
+     "stem": "We still need to spend time with our ____ and friends.",
+     "answers": [
+      [
+       "family"
+      ]
+     ],
+     "why": "our family and friends.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

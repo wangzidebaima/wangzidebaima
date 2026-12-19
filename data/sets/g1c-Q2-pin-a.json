@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q2-pin-a",
+ "kind": "cn",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-pin-a-A1",
+     "type": "choice",
+     "stem": "看拼音「chéng」，是哪个字？",
+     "options": [
+      "洁",
+      "认",
+      "填",
+      "成"
+     ],
+     "answer": "D",
+     "why": "chéng 就是“成”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A2",
+     "type": "choice",
+     "stem": "看拼音「gòng」，是哪个字？",
+     "options": [
+      "练",
+      "席",
+      "填",
+      "共"
+     ],
+     "answer": "D",
+     "why": "gòng 就是“共”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A3",
+     "type": "choice",
+     "stem": "看拼音「chǎng」，是哪个字？",
+     "options": [
+      "爱",
+      "热",
+      "场",
+      "非"
+     ],
+     "answer": "C",
+     "why": "chǎng 就是“场”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A4",
+     "type": "choice",
+     "stem": "看拼音「chǎn」，是哪个字？",
+     "options": [
+      "京",
+      "洁",
+      "主",
+      "产"
+     ],
+     "answer": "D",
+     "why": "chǎn 就是“产”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A5",
+     "type": "choice",
+     "stem": "看拼音「zǒu」，是哪个字？",
+     "options": [
+      "走",
+      "告",
+      "京",
+      "太"
+     ],
+     "answer": "A",
+     "why": "zǒu 就是“走”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A6",
+     "type": "choice",
+     "stem": "看拼音「chéng」，是哪个字？",
+     "options": [
+      "城",
+      "亲",
+      "非",
+      "乡"
+     ],
+     "answer": "A",
+     "why": "chéng 就是“城”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A7",
+     "type": "choice",
+     "stem": "看拼音「shì」，是哪个字？",
+     "options": [
+      "试",
+      "党",
+      "洁",
+      "井"
+     ],
+     "answer": "A",
+     "why": "shì 就是“试”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A8",
+     "type": "choice",
+     "stem": "看拼音「lián」，是哪个字？",
+     "options": [
+      "太",
+      "座",
+      "产",
+      "连"
+     ],
+     "answer": "D",
+     "why": "lián 就是“连”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A9",
+     "type": "choice",
+     "stem": "看拼音「zhù」，是哪个字？",
+     "options": [
+      "住",
+      "非",
+      "京",
+      "练"
+     ],
+     "answer": "A",
+     "why": "zhù 就是“住”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-a-A10",
+     "type": "choice",
+     "stem": "看拼音「yáng」，是哪个字？",
+     "options": [
+      "阳",
+      "村",
+      "非",
+      "成"
+     ],
+     "answer": "A",
+     "why": "yáng 就是“阳”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

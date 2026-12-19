@@ -1,0 +1,193 @@
+{
+ "id": "g8r-a2",
+ "kind": "reading",
+ "title": "Do Robots Make Our Lives Better?",
+ "subtitle": "考点：说明文 / 观点态度 / 作者意图 / 词义猜测",
+ "unit": "E8RA",
+ "passage": [
+  "Robots are no longer just in science-fiction films. Today, they clean our floors, carry food in restaurants, and even help doctors with difficult operations. Many people believe that robots will make our lives easier and safer.",
+  "There are good reasons for this view. First, robots never get tired. A factory robot can do the same job for twenty-four hours without a break. Second, they can work in dangerous places, such as deep under the sea or inside a burning building. In this way, human workers can stay away from danger.",
+  "However, robots also bring problems. Some workers are afraid of losing their jobs because machines can do the work faster and cheaper. What is more, a robot can only follow the rules that people give it. It cannot understand feelings, and it cannot be creative in the way that a child can when she draws a picture.",
+  "So are robots our friends or our rivals? The answer depends on how we use them. If we let them do the boring and dangerous work, we will have more time for things only humans can do — like learning, creating, and caring for each other. In the end, the most important thing is not the robot itself, but the person who controls it."
+ ],
+ "vocab": "science fiction 科幻 · operation 手术 · rival 对手 · creative 有创造力的 · depend on 取决于 · control 控制",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-a2-A1",
+     "type": "choice",
+     "stem": "Which of the following is NOT a good point of robots mentioned in the passage?",
+     "options": [
+      "They never feel tired at work.",
+      "They can work in dangerous places.",
+      "They can help doctors in operations.",
+      "They can understand people’s feelings."
+     ],
+     "answer": "D",
+     "why": "第三段说 robot 不能理解感情，所以“能理解感情”不是优点。",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a2-A2",
+     "type": "choice",
+     "stem": "Why are some workers afraid of robots?",
+     "options": [
+      "Robots may hurt them at work.",
+      "Robots may make more mistakes.",
+      "Robots may take their food away.",
+      "Robots may work faster and cheaper."
+     ],
+     "answer": "D",
+     "why": "原文：Some workers are afraid of losing their jobs because machines can do the work faster and cheaper.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a2-A3",
+     "type": "choice",
+     "stem": "What does the word “rivals” in Paragraph 4 mean?",
+     "options": [
+      "People who compete against us",
+      "People who work with us",
+      "People who teach us",
+      "People who live near us"
+     ],
+     "answer": "A",
+     "why": "friends or our rivals 是对比：朋友还是对手，rival 即竞争对手。",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a2-A4",
+     "type": "choice",
+     "stem": "What is the writer’s attitude towards robots?",
+     "options": [
+      "Balanced: they have both advantages and disadvantages.",
+      "Totally against them, because they are cold.",
+      "Completely in favour of them in every way.",
+      "Not interested in them, and never thinks of them."
+     ],
+     "answer": "A",
+     "why": "文章先写好处，再写问题，最后说取决于使用方式，态度是客观、辩证的。",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a2-A5",
+     "type": "choice",
+     "stem": "What is the main idea of the last paragraph?",
+     "options": [
+      "Robots will soon rule the world.",
+      "Children should learn to draw.",
+      "We should stop making robots.",
+      "How we use robots is the key."
+     ],
+     "answer": "D",
+     "why": "最后一段：The answer depends on how we use them.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-a2-B1",
+     "type": "tf",
+     "stem": "Robots are now only seen in science-fiction films.",
+     "answer": "F",
+     "why": "原文第一段：Robots are no longer just in science-fiction films.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a2-B2",
+     "type": "tf",
+     "stem": "A robot can be as creative as a child.",
+     "answer": "F",
+     "why": "原文：it cannot be creative in the way that a child can.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a2-B3",
+     "type": "tf",
+     "stem": "Robots can help people stay away from danger.",
+     "answer": "T",
+     "why": "原文：human workers can stay away from danger.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "dangerous",
+    "creative",
+    "tired",
+    "jobs",
+    "depends"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g8r-a2-C1",
+     "type": "fill",
+     "stem": "Robots can work in ____ places like a burning building.",
+     "answers": [
+      [
+       "dangerous"
+      ]
+     ],
+     "why": "原文：work in dangerous places.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a2-C2",
+     "type": "fill",
+     "stem": "Some people worry about losing their ____ because of robots.",
+     "answers": [
+      [
+       "jobs"
+      ]
+     ],
+     "why": "原文：afraid of losing their jobs.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a2-C3",
+     "type": "fill",
+     "stem": "Whether robots are friends or rivals ____ on how we use them.",
+     "answers": [
+      [
+       "depends"
+      ]
+     ],
+     "why": "depend on 取决于，主语是第三人称单数，用 depends。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g8r-a2-D1",
+     "type": "self",
+     "stem": "Do you think robots will make our lives better? Give one reason. （用英语写 1~2 句）",
+     "ref": "Yes, I do, because robots can do the boring and dangerous work for us.",
+     "points": [
+      "表明观点",
+      "给出一个理由，句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

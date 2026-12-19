@@ -1,0 +1,178 @@
+{
+ "id": "g5r-a3",
+ "kind": "reading",
+ "title": "The School Sports Day",
+ "subtitle": "考点：月份与日期 / 活动安排 / 序数词",
+ "unit": "E5RA",
+ "passage": [
+  "Our school Sports Day is on the fifth of May. All the students in Grade 5 are very excited about it.",
+  "At nine o’clock, there is a running race. Mike is the fastest boy in our class. He runs 100 metres in 15 seconds. After that, there is a jumping contest. Lily is good at it. She jumps the highest.",
+  "At eleven o’clock, our parents come to watch the tug-of-war. Class One plays against Class Two. We shout “Jiayou!” as loud as we can. In the end, our class wins. We are so happy!"
+ ],
+ "vocab": "Sports Day 运动会 · race 赛跑 · contest 比赛 · tug-of-war 拔河 · shout 喊 · win 赢",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-a3-A1",
+     "type": "choice",
+     "stem": "When is the Sports Day?",
+     "options": [
+      "On the first of May.",
+      "On the fifteenth of May.",
+      "On the fifth of May.",
+      "On the fifth of June."
+     ],
+     "answer": "C",
+     "why": "原文：on the fifth of May.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a3-A2",
+     "type": "choice",
+     "stem": "What happens at nine o’clock?",
+     "options": [
+      "A jumping contest.",
+      "The tug-of-war.",
+      "A running race.",
+      "A swimming race."
+     ],
+     "answer": "C",
+     "why": "原文：At nine o’clock, there is a running race.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a3-A3",
+     "type": "choice",
+     "stem": "Who jumps the highest?",
+     "options": [
+      "Mike.",
+      "Lily.",
+      "The writer.",
+      "The teacher."
+     ],
+     "answer": "B",
+     "why": "原文：Lily is good at it. She jumps the highest.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a3-A4",
+     "type": "choice",
+     "stem": "Who watch the tug-of-war?",
+     "options": [
+      "The teachers.",
+      "The students’ parents.",
+      "The headmaster.",
+      "The doctors."
+     ],
+     "answer": "B",
+     "why": "原文：our parents come to watch the tug-of-war.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-a3-B1",
+     "type": "tf",
+     "stem": "Mike runs the fastest in the class.",
+     "answer": "T",
+     "why": "原文：Mike is the fastest boy in our class.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a3-B2",
+     "type": "tf",
+     "stem": "The tug-of-war is at ten o’clock.",
+     "answer": "F",
+     "why": "原文：At eleven o’clock.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a3-B3",
+     "type": "tf",
+     "stem": "The writer’s class wins the tug-of-war.",
+     "answer": "T",
+     "why": "原文：In the end, our class wins.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "running",
+    "jumping",
+    "tug-of-war",
+    "parents",
+    "wins"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g5r-a3-C1",
+     "type": "fill",
+     "stem": "There is a ____ race at nine o’clock.",
+     "answers": [
+      [
+       "running"
+      ]
+     ],
+     "why": "原文：a running race.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a3-C2",
+     "type": "fill",
+     "stem": "The students’ ____ come to watch the tug-of-war.",
+     "answers": [
+      [
+       "parents"
+      ]
+     ],
+     "why": "原文：our parents come.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a3-C3",
+     "type": "fill",
+     "stem": "Lily is good at the ____ contest.",
+     "answers": [
+      [
+       "jumping"
+      ]
+     ],
+     "why": "原文：there is a jumping contest. Lily is good at it.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g5r-a3-D1",
+     "type": "self",
+     "stem": "What sport are you good at? （用英语写 1~2 句）",
+     "ref": "I am good at running. I can run very fast.",
+     "points": [
+      "说出运动",
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

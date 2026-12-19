@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q1-pin-c",
+ "kind": "cn",
+ "title": "看拼音选字（三）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-pin-c-A1",
+     "type": "choice",
+     "stem": "看拼音「shì」，是哪个字？",
+     "options": [
+      "入",
+      "组",
+      "保",
+      "氏"
+     ],
+     "answer": "D",
+     "why": "shì 就是“氏”（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A2",
+     "type": "choice",
+     "stem": "看拼音「jiǎn」，是哪个字？",
+     "options": [
+      "苗",
+      "猜",
+      "凉",
+      "减"
+     ],
+     "answer": "D",
+     "why": "jiǎn 就是“减”（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A3",
+     "type": "choice",
+     "stem": "看拼音「zhāng」，是哪个字？",
+     "options": [
+      "弓",
+      "张",
+      "合",
+      "吃"
+     ],
+     "answer": "B",
+     "why": "zhāng 就是“张”（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A4",
+     "type": "choice",
+     "stem": "看拼音「qíng」，是哪个字？",
+     "options": [
+      "攻",
+      "动",
+      "晴",
+      "团"
+     ],
+     "answer": "C",
+     "why": "qíng 就是“晴”（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A5",
+     "type": "choice",
+     "stem": "看拼音「wú」，是哪个字？",
+     "options": [
+      "河",
+      "睛",
+      "眼",
+      "无"
+     ],
+     "answer": "D",
+     "why": "wú 就是“无”（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A6",
+     "type": "choice",
+     "stem": "看拼音「hé」，是哪个字？",
+     "options": [
+      "令",
+      "合",
+      "言",
+      "识"
+     ],
+     "answer": "B",
+     "why": "hé 就是“合”（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A7",
+     "type": "choice",
+     "stem": "看拼音「miáo」，是哪个字？",
+     "options": [
+      "吃",
+      "晴",
+      "河",
+      "苗"
+     ],
+     "answer": "D",
+     "why": "miáo 就是“苗”（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A8",
+     "type": "choice",
+     "stem": "看拼音「qǐng」，是哪个字？",
+     "options": [
+      "游",
+      "请",
+      "式",
+      "孙"
+     ],
+     "answer": "B",
+     "why": "qǐng 就是“请”（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A9",
+     "type": "choice",
+     "stem": "看拼音「ràng」，是哪个字？",
+     "options": [
+      "晴",
+      "时",
+      "边",
+      "让"
+     ],
+     "answer": "D",
+     "why": "ràng 就是“让”（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-c-A10",
+     "type": "choice",
+     "stem": "看拼音「shén」，是哪个字？",
+     "options": [
+      "什",
+      "张",
+      "言",
+      "护"
+     ],
+     "answer": "A",
+     "why": "shén 就是“什”（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

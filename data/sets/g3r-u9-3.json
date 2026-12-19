@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u9-3",
+ "kind": "reading",
+ "title": "I Can See and Hear",
+ "subtitle": "考点：感官 / see / hear / smell",
+ "unit": "E3U9",
+ "dialogue": [
+  {
+   "s": "Teacher",
+   "t": "Close your eyes. What can you hear?"
+  },
+  {
+   "s": "Amy",
+   "t": "I can hear birds."
+  },
+  {
+   "s": "Ben",
+   "t": "I can hear the wind."
+  },
+  {
+   "s": "Teacher",
+   "t": "Now open your eyes. What can you see?"
+  },
+  {
+   "s": "Lily",
+   "t": "I can see a big tree and a red flower."
+  },
+  {
+   "s": "Teacher",
+   "t": "Good! We use our eyes and ears every day."
+  }
+ ],
+ "vocab": "hear 听见 · see 看见 · close 闭上 · bird 鸟 · wind 风 · tree 树 · flower 花 · ear 耳朵",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u9-3-A1",
+     "type": "choice",
+     "stem": "What can Amy hear?",
+     "options": [
+      "Cars.",
+      "Music.",
+      "Birds."
+     ],
+     "answer": "C",
+     "why": "I can hear birds.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u9-3-A2",
+     "type": "choice",
+     "stem": "What can Lily see?",
+     "options": [
+      "A tree and a flower.",
+      "A bird and a kite.",
+      "A dog and a cat."
+     ],
+     "answer": "A",
+     "why": "I can see a big tree and a red flower.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u9-3-A3",
+     "type": "choice",
+     "stem": "What do we use to hear?",
+     "options": [
+      "Eyes.",
+      "Ears.",
+      "Hands."
+     ],
+     "answer": "B",
+     "why": "We use our eyes and ears every day.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u9-3-B1",
+     "type": "tf",
+     "stem": "Ben can hear the wind.",
+     "answer": "T",
+     "why": "I can hear the wind.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-3-B2",
+     "type": "tf",
+     "stem": "The flower is blue.",
+     "answer": "F",
+     "why": "a red flower.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-3-B3",
+     "type": "tf",
+     "stem": "The students close their eyes first.",
+     "answer": "T",
+     "why": "Close your eyes. What can you hear?",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u9-3-C1",
+     "type": "fill",
+     "stem": "I can ____ birds.",
+     "answers": [
+      [
+       "hear"
+      ]
+     ],
+     "why": "I can hear birds.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-3-C2",
+     "type": "fill",
+     "stem": "I can see a big ____.",
+     "answers": [
+      [
+       "tree"
+      ]
+     ],
+     "why": "a big tree",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u9-3-C3",
+     "type": "fill",
+     "stem": "We use our eyes and ____.",
+     "answers": [
+      [
+       "ears"
+      ]
+     ],
+     "why": "our eyes and ears",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

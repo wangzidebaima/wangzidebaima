@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q2-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-read-c-A1",
+     "type": "choice",
+     "stem": "“光”怎么读？",
+     "options": [
+      "guò",
+      "qǐng",
+      "niáng",
+      "guāng"
+     ],
+     "answer": "D",
+     "why": "“光”读 guāng（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A2",
+     "type": "choice",
+     "stem": "“井”怎么读？",
+     "options": [
+      "xiāng",
+      "jiǎo",
+      "dòng",
+      "jǐng"
+     ],
+     "answer": "D",
+     "why": "“井”读 jǐng（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A3",
+     "type": "choice",
+     "stem": "“福”怎么读？",
+     "options": [
+      "fēi",
+      "fēn",
+      "fáng",
+      "fú"
+     ],
+     "answer": "D",
+     "why": "“福”读 fú（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A4",
+     "type": "choice",
+     "stem": "“抱”怎么读？",
+     "options": [
+      "bǎo",
+      "bào",
+      "bèi",
+      "bāng"
+     ],
+     "answer": "B",
+     "why": "“抱”读 bào（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A5",
+     "type": "choice",
+     "stem": "“城”怎么读？",
+     "options": [
+      "chǎn",
+      "liáng",
+      "liàng",
+      "chéng"
+     ],
+     "answer": "D",
+     "why": "“城”读 chéng（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A6",
+     "type": "choice",
+     "stem": "“太”怎么读？",
+     "options": [
+      "tài",
+      "tái",
+      "tú",
+      "tiào"
+     ],
+     "answer": "A",
+     "why": "“太”读 tài（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A7",
+     "type": "choice",
+     "stem": "“村”怎么读？",
+     "options": [
+      "cūn",
+      "chì",
+      "chén",
+      "chuāng"
+     ],
+     "answer": "A",
+     "why": "“村”读 cūn（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A8",
+     "type": "choice",
+     "stem": "“毛”怎么读？",
+     "options": [
+      "mǐ",
+      "máo",
+      "páo",
+      "mèn"
+     ],
+     "answer": "B",
+     "why": "“毛”读 máo（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A9",
+     "type": "choice",
+     "stem": "“非”怎么读？",
+     "options": [
+      "fēn",
+      "fàn",
+      "fáng",
+      "fēi"
+     ],
+     "answer": "D",
+     "why": "“非”读 fēi（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-c-A10",
+     "type": "choice",
+     "stem": "“成”怎么读？",
+     "options": [
+      "chéng",
+      "káng",
+      "chuáng",
+      "liáng"
+     ],
+     "answer": "A",
+     "why": "“成”读 chéng（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

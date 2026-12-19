@@ -1,0 +1,151 @@
+{
+ "id": "g6r-b1-1",
+ "kind": "reading",
+ "title": "My Primary School Years",
+ "subtitle": "考点：一般过去时 / 回忆 / 时间顺序",
+ "unit": "E6B1",
+ "passage": [
+  "I will leave primary school in June, so I often think about the past six years. In Grade One, I was shy and had only one friend, Lily. I cried on my first day because I missed my mum very much.",
+  "In Grade Three, I joined the school choir and made many new friends. In Grade Five, I won a prize in a maths contest. My teachers helped me a lot. I will never forget my happy years here."
+ ],
+ "vocab": "shy 害羞的 · choir 合唱团 · contest 比赛 · prize 奖 · forget 忘记",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g6r-b1-1-A1",
+     "type": "choice",
+     "stem": "When will the writer leave primary school?",
+     "options": [
+      "In June.",
+      "In March.",
+      "In July.",
+      "In May."
+     ],
+     "answer": "A",
+     "why": "leave primary school in June.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b1-1-A2",
+     "type": "choice",
+     "stem": "Why did the writer cry on the first day?",
+     "options": [
+      "Missing mum very much.",
+      "Losing a school bag.",
+      "Having no new shoes.",
+      "Being late for class."
+     ],
+     "answer": "A",
+     "why": "missed my mum very much.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b1-1-A3",
+     "type": "choice",
+     "stem": "What did the writer join in Grade Three?",
+     "options": [
+      "The school choir.",
+      "The art club.",
+      "The chess team.",
+      "The swimming club."
+     ],
+     "answer": "A",
+     "why": "joined the school choir.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b1-1-A4",
+     "type": "choice",
+     "stem": "What did the writer win in Grade Five?",
+     "options": [
+      "A prize in a maths contest.",
+      "A prize in a story contest.",
+      "A medal in a running race.",
+      "A gift in a lucky draw."
+     ],
+     "answer": "A",
+     "why": "won a prize in a maths contest.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g6r-b1-1-B1",
+     "type": "tf",
+     "stem": "The writer had many friends in Grade One.",
+     "answer": "F",
+     "why": "had only one friend, Lily.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b1-1-B2",
+     "type": "tf",
+     "stem": "The writer joined the choir in Grade Three.",
+     "answer": "T",
+     "why": "In Grade Three, I joined the school choir.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b1-1-B3",
+     "type": "tf",
+     "stem": "The writer will forget the school years.",
+     "answer": "F",
+     "why": "will never forget.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g6r-b1-1-C1",
+     "type": "fill",
+     "stem": "In Grade One, I was ____ and had only one friend.",
+     "answers": [
+      [
+       "shy"
+      ]
+     ],
+     "why": "I was shy.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b1-1-C2",
+     "type": "fill",
+     "stem": "I won a prize in a ____ contest.",
+     "answers": [
+      [
+       "maths"
+      ]
+     ],
+     "why": "a maths contest.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b1-1-C3",
+     "type": "fill",
+     "stem": "My ____ helped me a lot.",
+     "answers": [
+      [
+       "teachers"
+      ]
+     ],
+     "why": "My teachers helped me a lot.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

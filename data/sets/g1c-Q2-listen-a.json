@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q2-listen-a",
+ "kind": "cn",
+ "title": "听音选字（一）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-listen-a-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "爱",
+      "走",
+      "战",
+      "阳"
+     ],
+     "answer": "A",
+     "why": "这个字是“爱”，读 ài（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "爱。爱。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "共",
+      "战",
+      "热",
+      "座"
+     ],
+     "answer": "D",
+     "why": "这个字是“座”，读 zuò（我多想去看看）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "座。座。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "光",
+      "圈",
+      "告",
+      "练"
+     ],
+     "answer": "D",
+     "why": "这个字是“练”，读 liàn（语文园地二）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "练。练。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "怀",
+      "阳",
+      "走",
+      "党"
+     ],
+     "answer": "D",
+     "why": "这个字是“党”，读 dǎng（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "党。党。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "战",
+      "广",
+      "试",
+      "士"
+     ],
+     "answer": "B",
+     "why": "这个字是“广”，读 guǎng（我多想去看看）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "广。广。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "走",
+      "席",
+      "广",
+      "试"
+     ],
+     "answer": "A",
+     "why": "这个字是“走”，读 zǒu（我多想去看看）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "走。走。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "战",
+      "士",
+      "试",
+      "练"
+     ],
+     "answer": "A",
+     "why": "这个字是“战”，读 zhàn（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "战。战。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "福",
+      "住",
+      "太",
+      "涂"
+     ],
+     "answer": "C",
+     "why": "这个字是“太”，读 tài（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "太。太。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "丽",
+      "场",
+      "毛",
+      "圈"
+     ],
+     "answer": "A",
+     "why": "这个字是“丽”，读 lì（我多想去看看）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "丽。丽。"
+    },
+    {
+     "id": "g1c-Q2-listen-a-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "阳",
+      "乡",
+      "走",
+      "京"
+     ],
+     "answer": "B",
+     "why": "这个字是“乡”，读 xiāng（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "乡。乡。"
+    }
+   ]
+  }
+ ]
+}

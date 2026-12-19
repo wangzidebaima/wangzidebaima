@@ -1,0 +1,176 @@
+{
+ "id": "g7gram-2",
+ "kind": "cn",
+ "title": "语法专项二：一般现在时",
+ "subtitle": "考点：第三人称单数 · do / does · don’t / doesn’t",
+ "unit": "GR",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7gram-2-A1",
+     "type": "choice",
+     "stem": "My father ____ to work by bus.",
+     "options": [
+      "goes",
+      "go",
+      "going",
+      "is go"
+     ],
+     "answer": "A",
+     "why": "主语 my father 是第三人称单数，动词加 es：goes。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-A2",
+     "type": "choice",
+     "stem": "Tom ____ like milk.",
+     "options": [
+      "don’t",
+      "doesn’t",
+      "isn’t",
+      "not"
+     ],
+     "answer": "B",
+     "why": "主语 Tom 是第三人称单数，否定用 doesn’t + 动词原形。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-A3",
+     "type": "choice",
+     "stem": "____ your sister like music?",
+     "options": [
+      "Does",
+      "Do",
+      "Is",
+      "Are"
+     ],
+     "answer": "A",
+     "why": "sister 是第三人称单数，一般疑问句用 Does 开头。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-A4",
+     "type": "choice",
+     "stem": "Lily ____ up at six every day.",
+     "options": [
+      "get",
+      "getting",
+      "is get",
+      "gets"
+     ],
+     "answer": "D",
+     "why": "every day 表示习惯，主语第三人称单数：gets。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-A5",
+     "type": "choice",
+     "stem": "My parents ____ TV in the evening.",
+     "options": [
+      "watches",
+      "is watching",
+      "watching",
+      "watch"
+     ],
+     "answer": "D",
+     "why": "my parents 是复数，用动词原形 watch。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-A6",
+     "type": "choice",
+     "stem": "— ____ he play the guitar? — Yes, he does.",
+     "options": [
+      "Do",
+      "Is",
+      "Does",
+      "Are"
+     ],
+     "answer": "C",
+     "why": "回答用 does，所以问句也用 Does。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7gram-2-B1",
+     "type": "tf",
+     "stem": "“She don’t like carrots.” 是正确的句子。",
+     "answer": "F",
+     "why": "she 是第三人称单数，应该用 doesn’t：She doesn’t like carrots.",
+     "pts": 1
+    },
+    {
+     "id": "g7gram-2-B2",
+     "type": "tf",
+     "stem": "“Does he has a bike?” 是正确的句子。",
+     "answer": "F",
+     "why": "Does 后面动词要用原形：Does he have a bike?",
+     "pts": 1
+    },
+    {
+     "id": "g7gram-2-B3",
+     "type": "tf",
+     "stem": "“We have lunch at twelve.” 是正确的句子。",
+     "answer": "T",
+     "why": "we 是复数，用动词原形 have。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7gram-2-C1",
+     "type": "fill",
+     "stem": "Jim ____ (live) near the school.",
+     "answers": [
+      [
+       "lives"
+      ]
+     ],
+     "why": "主语 Jim 是第三人称单数：lives。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-C2",
+     "type": "fill",
+     "stem": "My mother ____ (not) like coffee.",
+     "answers": [
+      [
+       "doesn’t",
+       "does not"
+      ]
+     ],
+     "why": "第三人称单数否定：doesn’t / does not + 动词原形。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-2-C3",
+     "type": "fill",
+     "stem": "The boys ____ (play) football on Sundays.",
+     "answers": [
+      [
+       "play"
+      ]
+     ],
+     "why": "the boys 是复数，动词用原形 play。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

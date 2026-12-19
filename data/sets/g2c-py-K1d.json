@@ -1,0 +1,161 @@
+{
+ "id": "g2c-py-K1d",
+ "title": "看字选拼音（四）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K1d-A1",
+     "type": "choice",
+     "stem": "“触”怎么读？",
+     "options": [
+      "cuì",
+      "chù",
+      "cái",
+      "chán"
+     ],
+     "answer": "B",
+     "why": "“触”读 chù（找春天）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A2",
+     "type": "choice",
+     "stem": "“剧”怎么读？",
+     "options": [
+      "jù",
+      "jié",
+      "jī",
+      "jí"
+     ],
+     "answer": "A",
+     "why": "“剧”读 jù（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A3",
+     "type": "choice",
+     "stem": "“咏”怎么读？",
+     "options": [
+      "tīng",
+      "yǒng",
+      "fāng",
+      "bǐng"
+     ],
+     "answer": "B",
+     "why": "“咏”读 yǒng（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A4",
+     "type": "choice",
+     "stem": "“咨”怎么读？",
+     "options": [
+      "zī",
+      "zhōng",
+      "zuì",
+      "zhǒu"
+     ],
+     "answer": "A",
+     "why": "“咨”读 zī（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A5",
+     "type": "choice",
+     "stem": "“粒”怎么读？",
+     "options": [
+      "lóng",
+      "lǎn",
+      "lì",
+      "lǐ"
+     ],
+     "answer": "C",
+     "why": "“粒”读 lì（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A6",
+     "type": "choice",
+     "stem": "“绚”怎么读？",
+     "options": [
+      "àn",
+      "xuàn",
+      "diàn",
+      "xiǎo"
+     ],
+     "answer": "B",
+     "why": "“绚”读 xuàn（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A7",
+     "type": "choice",
+     "stem": "“额”怎么读？",
+     "options": [
+      "lǎn",
+      "guǒ",
+      "bèng",
+      "é"
+     ],
+     "answer": "D",
+     "why": "“额”读 é（邓小平爷爷植树）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A8",
+     "type": "choice",
+     "stem": "“狐”怎么读？",
+     "options": [
+      "huī",
+      "hú",
+      "chú",
+      "hù"
+     ],
+     "answer": "B",
+     "why": "“狐”读 hú（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1d-A9",
+     "type": "choice",
+     "stem": "“礼”怎么读？",
+     "options": [
+      "lèi",
+      "lèng",
+      "lǜ",
+      "lǐ"
+     ],
+     "answer": "D",
+     "why": "“礼”读 lǐ（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

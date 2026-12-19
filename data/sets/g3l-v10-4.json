@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v10-4",
+ "kind": "listening",
+ "title": "Noodles and Juice",
+ "subtitle": "对话",
+ "unit": "E3U10",
+ "speakers": {
+  "Dad": "c1",
+  "Mike": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Dad",
+   "t": "What would you like to eat, Mike?"
+  },
+  {
+   "s": "Mike",
+   "t": "I'd like some noodles, please."
+  },
+  {
+   "s": "Dad",
+   "t": "What about some juice?"
+  },
+  {
+   "s": "Mike",
+   "t": "Yes, please. Noodles and juice are yummy."
+  },
+  {
+   "s": "Dad",
+   "t": "Here you are. Eat some every day!"
+  },
+  {
+   "s": "Mike",
+   "t": "OK, Dad!"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v10-4-A1",
+     "type": "choice",
+     "stem": "What would Mike like to eat?",
+     "options": [
+      "Noodles.",
+      "Rice.",
+      "Bread."
+     ],
+     "answer": "A",
+     "why": "I'd like some noodles, please.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v10-4-A2",
+     "type": "choice",
+     "stem": "What would Mike like, too?",
+     "options": [
+      "Milk.",
+      "Juice.",
+      "Soup."
+     ],
+     "answer": "B",
+     "why": "What about some juice?",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v10-4-A3",
+     "type": "choice",
+     "stem": "Who is with Mike?",
+     "options": [
+      "His mum.",
+      "His sister.",
+      "His dad."
+     ],
+     "answer": "C",
+     "why": "What would you like to eat, Mike?",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v10-4-B1",
+     "type": "fill",
+     "stem": "Mike would like some ____.",
+     "answers": [
+      [
+       "noodles"
+      ]
+     ],
+     "why": "I'd like some noodles, please.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v10-4-B2",
+     "type": "fill",
+     "stem": "Mike would like some ____, too.",
+     "answers": [
+      [
+       "juice"
+      ]
+     ],
+     "why": "What about some juice?",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

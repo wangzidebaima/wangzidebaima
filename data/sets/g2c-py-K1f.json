@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K1f",
+ "title": "看拼音选字（二）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K1f-A1",
+     "type": "choice",
+     "stem": "看拼音「fú」，是哪个字？",
+     "options": [
+      "符",
+      "挖",
+      "芽",
+      "额"
+     ],
+     "answer": "A",
+     "why": "fú 就是“符”（找春天）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A2",
+     "type": "choice",
+     "stem": "看拼音「zhuāng」，是哪个字？",
+     "options": [
+      "袄",
+      "勃",
+      "妆",
+      "坛"
+     ],
+     "answer": "C",
+     "why": "zhuāng 就是“妆”（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A3",
+     "type": "choice",
+     "stem": "看拼音「jù」，是哪个字？",
+     "options": [
+      "坛",
+      "龄",
+      "惧",
+      "亭"
+     ],
+     "answer": "C",
+     "why": "jù 就是“惧”（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A4",
+     "type": "choice",
+     "stem": "看拼音「hè」，是哪个字？",
+     "options": [
+      "剧",
+      "厅",
+      "贺",
+      "符"
+     ],
+     "answer": "C",
+     "why": "hè 就是“贺”（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A5",
+     "type": "choice",
+     "stem": "看拼音「huī」，是哪个字？",
+     "options": [
+      "丝",
+      "仍",
+      "粒",
+      "挥"
+     ],
+     "answer": "D",
+     "why": "huī 就是“挥”（邓小平爷爷植树）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A6",
+     "type": "choice",
+     "stem": "看拼音「réng」，是哪个字？",
+     "options": [
+      "贺",
+      "寄",
+      "仍",
+      "眉"
+     ],
+     "answer": "C",
+     "why": "réng 就是“仍”（邓小平爷爷植树）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A7",
+     "type": "choice",
+     "stem": "看拼音「jù」，是哪个字？",
+     "options": [
+      "剧",
+      "礼",
+      "裁",
+      "绚"
+     ],
+     "answer": "A",
+     "why": "jù 就是“剧”（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A8",
+     "type": "choice",
+     "stem": "看拼音「yǒng」，是哪个字？",
+     "options": [
+      "厅",
+      "狸",
+      "咏",
+      "勃"
+     ],
+     "answer": "C",
+     "why": "yǒng 就是“咏”（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A9",
+     "type": "choice",
+     "stem": "看拼音「xuàn」，是哪个字？",
+     "options": [
+      "仍",
+      "绚",
+      "狐",
+      "咨"
+     ],
+     "answer": "B",
+     "why": "xuàn 就是“绚”（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1f-A10",
+     "type": "choice",
+     "stem": "看拼音「hú」，是哪个字？",
+     "options": [
+      "粒",
+      "鹃",
+      "狐",
+      "妆"
+     ],
+     "answer": "C",
+     "why": "hú 就是“狐”（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

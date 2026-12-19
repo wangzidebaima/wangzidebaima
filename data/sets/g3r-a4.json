@@ -1,0 +1,158 @@
+{
+ "id": "g3r-a4",
+ "kind": "reading",
+ "title": "A Rainy Day",
+ "subtitle": "考点：天气 / 穿着 / 心情",
+ "unit": "E3RA",
+ "passage": [
+  "Today is a rainy day. The sky is grey. Amy takes a yellow umbrella and wears red boots.",
+  "She walks to school with her friend Ben. Ben has no umbrella. Amy says, “Come under my umbrella!” Ben says, “Thank you, Amy!” They are happy on the rainy day."
+ ],
+ "vocab": "rainy 下雨的 · sky 天空 · grey 灰色的 · umbrella 伞 · boots 靴子 · walk 走路 · thank 感谢",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-a4-A1",
+     "type": "choice",
+     "stem": "What is the weather like today?",
+     "options": [
+      "Sunny.",
+      "Windy.",
+      "Rainy."
+     ],
+     "answer": "C",
+     "why": "原文：Today is a rainy day.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-a4-A2",
+     "type": "choice",
+     "stem": "What colour is Amy’s umbrella?",
+     "options": [
+      "Red.",
+      "Grey.",
+      "Yellow."
+     ],
+     "answer": "C",
+     "why": "原文：a yellow umbrella。",
+     "pts": 2
+    },
+    {
+     "id": "g3r-a4-A3",
+     "type": "choice",
+     "stem": "Who has no umbrella?",
+     "options": [
+      "Amy.",
+      "The teacher.",
+      "Ben."
+     ],
+     "answer": "C",
+     "why": "原文：Ben has no umbrella.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-a4-B1",
+     "type": "tf",
+     "stem": "Amy wears red boots.",
+     "answer": "T",
+     "why": "原文：wears red boots。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a4-B2",
+     "type": "tf",
+     "stem": "Amy walks to school alone.",
+     "answer": "F",
+     "why": "原文：with her friend Ben。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a4-B3",
+     "type": "tf",
+     "stem": "Ben says thank you to Amy.",
+     "answer": "T",
+     "why": "原文：Ben says, “Thank you, Amy!”",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "rainy",
+    "umbrella",
+    "boots",
+    "happy"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g3r-a4-C1",
+     "type": "fill",
+     "stem": "Today is a ____ day.",
+     "answers": [
+      [
+       "rainy"
+      ]
+     ],
+     "why": "原文：a rainy day。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a4-C2",
+     "type": "fill",
+     "stem": "Amy takes a yellow ____.",
+     "answers": [
+      [
+       "umbrella"
+      ]
+     ],
+     "why": "原文：a yellow umbrella。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a4-C3",
+     "type": "fill",
+     "stem": "Amy wears red ____.",
+     "answers": [
+      [
+       "boots"
+      ]
+     ],
+     "why": "原文：red boots。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g3r-a4-D1",
+     "type": "self",
+     "stem": "What do you do on a rainy day? （用英语写 1 句）",
+     "ref": "I read books at home.",
+     "points": [
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

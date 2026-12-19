@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q5-listen-a",
+ "kind": "cn",
+ "title": "听音选字（一）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q5-listen-a-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "幼",
+      "丢",
+      "食",
+      "教"
+     ],
+     "answer": "B",
+     "why": "这个字是“丢”，读 diū（操场上）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "丢。丢。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "酷",
+      "炮",
+      "真",
+      "远"
+     ],
+     "answer": "D",
+     "why": "这个字是“远”，读 yuǎn（人之初）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "远。远。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "严",
+      "铃",
+      "踢",
+      "晨"
+     ],
+     "answer": "A",
+     "why": "这个字是“严”，读 yán（古对今）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "严。严。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "道",
+      "近",
+      "铃",
+      "圆"
+     ],
+     "answer": "C",
+     "why": "这个字是“铃”，读 líng（操场上）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "铃。铃。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "泡",
+      "捉",
+      "知",
+      "藏"
+     ],
+     "answer": "A",
+     "why": "这个字是“泡”，读 pào（语文园地五）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "泡。泡。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "身",
+      "运",
+      "袍",
+      "拍"
+     ],
+     "answer": "B",
+     "why": "这个字是“运”，读 yùn（动物儿歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "运。运。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "晨",
+      "跑",
+      "粮",
+      "房"
+     ],
+     "answer": "D",
+     "why": "这个字是“房”，读 fáng（动物儿歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "房。房。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "踢",
+      "轻",
+      "捉",
+      "细"
+     ],
+     "answer": "A",
+     "why": "这个字是“踢”，读 tī（操场上）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "踢。踢。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "身",
+      "杨",
+      "铃",
+      "捉"
+     ],
+     "answer": "A",
+     "why": "这个字是“身”，读 shēn（操场上）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "身。身。"
+    },
+    {
+     "id": "g1c-Q5-listen-a-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "穿",
+      "网",
+      "香",
+      "真"
+     ],
+     "answer": "A",
+     "why": "这个字是“穿”，读 chuān（语文园地五）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "穿。穿。"
+    }
+   ]
+  }
+ ]
+}

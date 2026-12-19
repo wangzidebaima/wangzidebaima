@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v12-3",
+ "kind": "listening",
+ "title": "My Piggy Bank",
+ "subtitle": "对话",
+ "unit": "E3U12",
+ "speakers": {
+  "Sam": "c1",
+  "Amy": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Sam",
+   "t": "Look at my piggy bank. I have sixteen yuan."
+  },
+  {
+   "s": "Amy",
+   "t": "I have eighteen yuan in my piggy bank."
+  },
+  {
+   "s": "Sam",
+   "t": "This book is twenty yuan. Let's pay for it."
+  },
+  {
+   "s": "Amy",
+   "t": "You have sixteen, and I have eighteen. OK!"
+  },
+  {
+   "s": "Sam",
+   "t": "Great! Let's go."
+  },
+  {
+   "s": "Amy",
+   "t": "OK!"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v12-3-A1",
+     "type": "choice",
+     "stem": "How much yuan does Sam have?",
+     "options": [
+      "Eighteen yuan.",
+      "Twenty yuan.",
+      "Sixteen yuan."
+     ],
+     "answer": "C",
+     "why": "I have sixteen yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-3-A2",
+     "type": "choice",
+     "stem": "How much is the book?",
+     "options": [
+      "Sixteen yuan.",
+      "Twenty yuan.",
+      "Eighteen yuan."
+     ],
+     "answer": "B",
+     "why": "This book is twenty yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-3-A3",
+     "type": "choice",
+     "stem": "How much yuan does Amy have?",
+     "options": [
+      "Eighteen yuan.",
+      "Sixteen yuan.",
+      "Twenty yuan."
+     ],
+     "answer": "A",
+     "why": "I have eighteen yuan in my piggy bank.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v12-3-B1",
+     "type": "fill",
+     "stem": "Sam has ____ yuan.",
+     "answers": [
+      [
+       "sixteen"
+      ]
+     ],
+     "why": "I have sixteen yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-3-B2",
+     "type": "fill",
+     "stem": "The book is ____ yuan.",
+     "answers": [
+      [
+       "twenty"
+      ]
+     ],
+     "why": "This book is twenty yuan.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

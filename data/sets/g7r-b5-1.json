@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b5-1",
+ "kind": "reading",
+ "title": "What Do You Have for Lunch?",
+ "subtitle": "考点：饮食习惯 / 对比 / 细节",
+ "unit": "RB5",
+ "passage": [
+  "At our school, lunch is at twelve o’clock. Most students eat in the dining hall. The dining hall has rice, noodles, vegetables, fish and chicken. Some students bring lunch boxes from home.",
+  "My friend Jack always has a hamburger and chips. He says they taste great. But his teacher says they are not very healthy. I usually have rice with vegetables and a little meat. I also drink a glass of milk. I think a good lunch gives me energy for the afternoon classes."
+ ],
+ "vocab": "dining hall 食堂 · lunch box 饭盒 · hamburger 汉堡 · healthy 健康的 · energy 能量",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b5-1-A1",
+     "type": "choice",
+     "stem": "When is lunch at school?",
+     "options": [
+      "At twelve o’clock.",
+      "At eleven o’clock.",
+      "At one o’clock.",
+      "At two o’clock."
+     ],
+     "answer": "A",
+     "why": "at twelve o’clock.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b5-1-A2",
+     "type": "choice",
+     "stem": "What does Jack always have for lunch?",
+     "options": [
+      "A hamburger and chips.",
+      "Some rice and fish.",
+      "Some noodles and eggs.",
+      "Some bread and soup."
+     ],
+     "answer": "A",
+     "why": "a hamburger and chips.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b5-1-A3",
+     "type": "choice",
+     "stem": "What does the teacher think of Jack’s lunch?",
+     "options": [
+      "It is not very healthy.",
+      "It is very good for him.",
+      "It is very cheap for him.",
+      "It is too small for him."
+     ],
+     "answer": "A",
+     "why": "not very healthy.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b5-1-A4",
+     "type": "choice",
+     "stem": "Why does the writer have a good lunch?",
+     "options": [
+      "It gives energy for afternoon classes.",
+      "It helps him sleep well in class.",
+      "It makes him go home too early today.",
+      "It saves a lot of money each week."
+     ],
+     "answer": "A",
+     "why": "gives me energy for the afternoon classes.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b5-1-B1",
+     "type": "tf",
+     "stem": "Some students bring lunch boxes from home.",
+     "answer": "T",
+     "why": "bring lunch boxes.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b5-1-B2",
+     "type": "tf",
+     "stem": "The dining hall has no vegetables.",
+     "answer": "F",
+     "why": "has ... vegetables.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b5-1-B3",
+     "type": "tf",
+     "stem": "The writer drinks a glass of milk.",
+     "answer": "T",
+     "why": "a glass of milk.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b5-1-C1",
+     "type": "fill",
+     "stem": "The dining hall has rice, noodles and ____.",
+     "answers": [
+      [
+       "fish"
+      ]
+     ],
+     "why": "fish and chicken.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b5-1-C2",
+     "type": "fill",
+     "stem": "Jack says chips ____ great.",
+     "answers": [
+      [
+       "taste"
+      ]
+     ],
+     "why": "taste great.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b5-1-C3",
+     "type": "fill",
+     "stem": "The writer eats rice with vegetables and a little ____.",
+     "answers": [
+      [
+       "meat"
+      ]
+     ],
+     "why": "a little meat.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

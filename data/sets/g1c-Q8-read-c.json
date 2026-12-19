@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q8-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q8-read-c-A1",
+     "type": "choice",
+     "stem": "“顶”怎么读？",
+     "options": [
+      "xióng",
+      "dǐng",
+      "jiàng",
+      "zhuāng"
+     ],
+     "answer": "B",
+     "why": "“顶”读 dǐng（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A2",
+     "type": "choice",
+     "stem": "“湖”怎么读？",
+     "options": [
+      "huái",
+      "hǎn",
+      "hán",
+      "hú"
+     ],
+     "answer": "D",
+     "why": "“湖”读 hú（咕咚）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A3",
+     "type": "choice",
+     "stem": "“借”怎么读？",
+     "options": [
+      "jī",
+      "jiè",
+      "jiǎn",
+      "jìn"
+     ],
+     "answer": "B",
+     "why": "“借”读 jiè（小壁虎借尾巴）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A4",
+     "type": "choice",
+     "stem": "“治”怎么读？",
+     "options": [
+      "zhōng",
+      "zhuān",
+      "zhì",
+      "zhǎn"
+     ],
+     "answer": "C",
+     "why": "“治”读 zhì（棉花姑娘）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A5",
+     "type": "choice",
+     "stem": "“孩”怎么读？",
+     "options": [
+      "hū",
+      "hái",
+      "huǒ",
+      "hán"
+     ],
+     "answer": "B",
+     "why": "“孩”读 hái（小壁虎借尾巴）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A6",
+     "type": "choice",
+     "stem": "“爬”怎么读？",
+     "options": [
+      "pái",
+      "pàn",
+      "piāo",
+      "pá"
+     ],
+     "answer": "D",
+     "why": "“爬”读 pá（小壁虎借尾巴）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A7",
+     "type": "choice",
+     "stem": "“拦”怎么读？",
+     "options": [
+      "la",
+      "luò",
+      "lán",
+      "liàn"
+     ],
+     "answer": "C",
+     "why": "“拦”读 lán（咕咚）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A8",
+     "type": "choice",
+     "stem": "“父”怎么读？",
+     "options": [
+      "fù",
+      "fàn",
+      "fáng",
+      "fēn"
+     ],
+     "answer": "A",
+     "why": "“父”读 fù（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A9",
+     "type": "choice",
+     "stem": "“熟”怎么读？",
+     "options": [
+      "shū",
+      "sī",
+      "shú",
+      "shéng"
+     ],
+     "answer": "C",
+     "why": "“熟”读 shú（咕咚）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q8-read-c-A10",
+     "type": "choice",
+     "stem": "“咚”怎么读？",
+     "options": [
+      "dōng",
+      "xiàng",
+      "chǎng",
+      "děng"
+     ],
+     "answer": "A",
+     "why": "“咚”读 dōng（咕咚）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

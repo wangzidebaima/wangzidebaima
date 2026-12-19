@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b1-3",
+ "kind": "reading",
+ "title": "A Picnic with Grandma",
+ "subtitle": "考点：郊游 / 食物 / 时间顺序",
+ "unit": "E4B1",
+ "passage": [
+  "Last Sunday, we had a picnic with Grandma. We went to the park by bus. The sun was bright and the sky was blue. Grandma made rice balls and sandwiches. Mum brought fruit and juice.",
+  "After lunch, we played games on the grass. My cousin and I flew a kite. Grandma sat under a tree and took photos of us. We went home at five. It was a happy day."
+ ],
+ "vocab": "picnic 野餐 · bright 明亮的 · grass 草地 · cousin 堂/表兄妹 · photo 照片",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b1-3-A1",
+     "type": "choice",
+     "stem": "Who went on the picnic with the writer?",
+     "options": [
+      "Grandma.",
+      "The teacher.",
+      "A classmate.",
+      "A neighbour."
+     ],
+     "answer": "A",
+     "why": "a picnic with Grandma.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-3-A2",
+     "type": "choice",
+     "stem": "How did they go to the park?",
+     "options": [
+      "By bus.",
+      "By car.",
+      "By bike.",
+      "On foot."
+     ],
+     "answer": "A",
+     "why": "by bus.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-3-A3",
+     "type": "choice",
+     "stem": "What did Grandma make?",
+     "options": [
+      "Rice balls and sandwiches.",
+      "Cakes and some noodles.",
+      "Dumplings and some soup.",
+      "Pizza and some salad."
+     ],
+     "answer": "A",
+     "why": "rice balls and sandwiches.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b1-3-A4",
+     "type": "choice",
+     "stem": "What did the writer and cousin do?",
+     "options": [
+      "They flew a kite.",
+      "They rode bikes.",
+      "They swam in a lake.",
+      "They read some books."
+     ],
+     "answer": "A",
+     "why": "flew a kite.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b1-3-B1",
+     "type": "tf",
+     "stem": "The weather was rainy.",
+     "answer": "F",
+     "why": "bright and blue.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-3-B2",
+     "type": "tf",
+     "stem": "Grandma took photos.",
+     "answer": "T",
+     "why": "took photos.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-3-B3",
+     "type": "tf",
+     "stem": "They went home at five.",
+     "answer": "T",
+     "why": "at five.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b1-3-C1",
+     "type": "fill",
+     "stem": "Mum brought fruit and ____.",
+     "answers": [
+      [
+       "juice"
+      ]
+     ],
+     "why": "fruit and juice.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-3-C2",
+     "type": "fill",
+     "stem": "They played games on the ____.",
+     "answers": [
+      [
+       "grass"
+      ]
+     ],
+     "why": "on the grass.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b1-3-C3",
+     "type": "fill",
+     "stem": "It was a ____ day.",
+     "answers": [
+      [
+       "happy"
+      ]
+     ],
+     "why": "a happy day.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

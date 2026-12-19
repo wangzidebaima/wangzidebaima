@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b4-3",
+ "kind": "reading",
+ "title": "Our Class Garden",
+ "subtitle": "考点：班级活动 / 分工 / 过程",
+ "unit": "RB4",
+ "passage": [
+  "Our class has a small garden behind the school. Every Tuesday afternoon, we work there. Some students dig the soil, some plant seeds, and others water the flowers. Our science teacher, Miss Li, tells us how to take care of the plants.",
+  "We planted tomatoes and carrots in March. Two months later, they grew big. In June, we picked the vegetables and cooked a big soup in the school kitchen. It was delicious! We also made a sign for the garden: “Plant a seed, grow a dream.” Working together makes us happy."
+ ],
+ "vocab": "garden 花园 · dig 挖 · soil 土壤 · seed 种子 · plant 种植 · delicious 美味的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b4-3-A1",
+     "type": "choice",
+     "stem": "Where is the class garden?",
+     "options": [
+      "Behind the school.",
+      "In front of the school.",
+      "Next to the park.",
+      "On the roof."
+     ],
+     "answer": "A",
+     "why": "behind the school.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-3-A2",
+     "type": "choice",
+     "stem": "When do the students work in the garden?",
+     "options": [
+      "Every Tuesday afternoon.",
+      "Every Monday morning.",
+      "Every Friday evening.",
+      "Every Sunday noon."
+     ],
+     "answer": "A",
+     "why": "Every Tuesday afternoon.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-3-A3",
+     "type": "choice",
+     "stem": "What did they plant in March?",
+     "options": [
+      "Tomatoes and carrots.",
+      "Roses and tulips.",
+      "Apples and pears.",
+      "Rice and wheat."
+     ],
+     "answer": "A",
+     "why": "tomatoes and carrots.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-3-A4",
+     "type": "choice",
+     "stem": "What did they do in June?",
+     "options": [
+      "Picked vegetables and cooked soup.",
+      "Sold all of the vegetables.",
+      "Dug up the whole big garden to rest.",
+      "Took a long trip with school."
+     ],
+     "answer": "A",
+     "why": "picked the vegetables and cooked a big soup.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b4-3-B1",
+     "type": "tf",
+     "stem": "Miss Li is the science teacher.",
+     "answer": "T",
+     "why": "our science teacher, Miss Li.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-3-B2",
+     "type": "tf",
+     "stem": "The soup tasted bad.",
+     "answer": "F",
+     "why": "It was delicious.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-3-B3",
+     "type": "tf",
+     "stem": "The students made a sign for the garden.",
+     "answer": "T",
+     "why": "made a sign.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b4-3-C1",
+     "type": "fill",
+     "stem": "Some students ____ the flowers.",
+     "answers": [
+      [
+       "water"
+      ]
+     ],
+     "why": "water the flowers.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-3-C2",
+     "type": "fill",
+     "stem": "The vegetables grew ____ in two months.",
+     "answers": [
+      [
+       "big"
+      ]
+     ],
+     "why": "grew big.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-3-C3",
+     "type": "fill",
+     "stem": "Working ____ makes us happy.",
+     "answers": [
+      [
+       "together"
+      ]
+     ],
+     "why": "working together.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

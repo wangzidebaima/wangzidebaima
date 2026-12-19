@@ -1,0 +1,177 @@
+{
+ "id": "g7gram-1",
+ "kind": "cn",
+ "title": "语法专项一：be 动词与代词",
+ "subtitle": "考点：am / is / are · 人称代词 · 物主代词 · this / these",
+ "unit": "GR",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7gram-1-A1",
+     "type": "choice",
+     "stem": "____ name is Tom.",
+     "options": [
+      "I",
+      "My",
+      "Me",
+      "Mine"
+     ],
+     "answer": "B",
+     "why": "名词 name 前面要用物主代词（形容词性），I 的物主代词是 my。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-A2",
+     "type": "choice",
+     "stem": "She ____ a student.",
+     "options": [
+      "am",
+      "are",
+      "is",
+      "be"
+     ],
+     "answer": "C",
+     "why": "主语 she 是第三人称单数，be 动词用 is。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-A3",
+     "type": "choice",
+     "stem": "____ are my friends.",
+     "options": [
+      "This",
+      "That",
+      "It",
+      "These"
+     ],
+     "answer": "D",
+     "why": "are 后面是复数 friends，主语也要是复数，用 these。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-A4",
+     "type": "choice",
+     "stem": "— Are you Lucy? — No, ____.",
+     "options": [
+      "I amn’t",
+      "I isn’t",
+      "I not",
+      "I’m not"
+     ],
+     "answer": "D",
+     "why": "Are you...? 的否定回答是 No, I’m not. （am not 没有 amn’t 的缩写。）",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-A5",
+     "type": "choice",
+     "stem": "Look at the girl. ____ is my sister.",
+     "options": [
+      "Her",
+      "She",
+      "Hers",
+      "He"
+     ],
+     "answer": "B",
+     "why": "主语位置用主格代词，指女孩用 she。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-A6",
+     "type": "choice",
+     "stem": "This is Mr Li. ____ is our English teacher.",
+     "options": [
+      "His",
+      "He",
+      "Him",
+      "She"
+     ],
+     "answer": "B",
+     "why": "Mr Li 是男性，作主语用 he。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7gram-1-B1",
+     "type": "tf",
+     "stem": "“They is from China.” 是正确的句子。",
+     "answer": "F",
+     "why": "they 是复数，be 动词应该用 are：They are from China.",
+     "pts": 1
+    },
+    {
+     "id": "g7gram-1-B2",
+     "type": "tf",
+     "stem": "“My name is Jack. I’m twelve.” 是正确的句子。",
+     "answer": "T",
+     "why": "My name is...，I’m = I am，都正确。",
+     "pts": 1
+    },
+    {
+     "id": "g7gram-1-B3",
+     "type": "tf",
+     "stem": "“Is this your pen? Yes, it is.” 是正确的对话。",
+     "answer": "T",
+     "why": "Is this...? 用 it 回答：Yes, it is.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7gram-1-C1",
+     "type": "fill",
+     "stem": "____ (I) brother is in Class 3.",
+     "answers": [
+      [
+       "My",
+       "my"
+      ]
+     ],
+     "why": "名词前用物主代词 my。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-C2",
+     "type": "fill",
+     "stem": "Look! ____ (they) are playing football.",
+     "answers": [
+      [
+       "They",
+       "they"
+      ]
+     ],
+     "why": "主语位置用主格 they。",
+     "pts": 2
+    },
+    {
+     "id": "g7gram-1-C3",
+     "type": "fill",
+     "stem": "How ____ you today?",
+     "answers": [
+      [
+       "are"
+      ]
+     ],
+     "why": "you 搭配 are：How are you today?",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

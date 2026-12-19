@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K4d",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K4d-A1",
+     "type": "choice",
+     "stem": "看拼音「gāng」，是哪个字？",
+     "options": [
+      "撑",
+      "冈",
+      "咛",
+      "恋"
+     ],
+     "answer": "B",
+     "why": "gāng 就是“冈”（枫树上的喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A2",
+     "type": "choice",
+     "stem": "看拼音「xíng」，是哪个字？",
+     "options": [
+      "型",
+      "克",
+      "橡",
+      "渡"
+     ],
+     "answer": "A",
+     "why": "xíng 就是“型”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A3",
+     "type": "choice",
+     "stem": "看拼音「zhū」，是哪个字？",
+     "options": [
+      "郊",
+      "姨",
+      "株",
+      "案"
+     ],
+     "answer": "C",
+     "why": "zhū 就是“株”（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A4",
+     "type": "choice",
+     "stem": "看拼音「wēi」，是哪个字？",
+     "options": [
+      "微",
+      "叮",
+      "求",
+      "咛"
+     ],
+     "answer": "A",
+     "why": "wēi 就是“微”（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A5",
+     "type": "choice",
+     "stem": "看拼音「jiāo」，是哪个字？",
+     "options": [
+      "骄",
+      "骑",
+      "冈",
+      "境"
+     ],
+     "answer": "A",
+     "why": "jiāo 就是“骄”（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A6",
+     "type": "choice",
+     "stem": "看拼音「qí」，是哪个字？",
+     "options": [
+      "骑",
+      "郁",
+      "坦",
+      "渡"
+     ],
+     "answer": "A",
+     "why": "qí 就是“骑”（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A7",
+     "type": "choice",
+     "stem": "看拼音「jìng」，是哪个字？",
+     "options": [
+      "梦",
+      "境",
+      "枪",
+      "克"
+     ],
+     "answer": "B",
+     "why": "jìng 就是“境”（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A8",
+     "type": "choice",
+     "stem": "看拼音「xiàng」，是哪个字？",
+     "options": [
+      "恋",
+      "求",
+      "橡",
+      "骄"
+     ],
+     "answer": "C",
+     "why": "xiàng 就是“橡”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A9",
+     "type": "choice",
+     "stem": "看拼音「dīng」，是哪个字？",
+     "options": [
+      "叮",
+      "渡",
+      "橡",
+      "姨"
+     ],
+     "answer": "A",
+     "why": "dīng 就是“叮”（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4d-A10",
+     "type": "choice",
+     "stem": "看拼音「qiāng」，是哪个字？",
+     "options": [
+      "境",
+      "姨",
+      "枪",
+      "郊"
+     ],
+     "answer": "C",
+     "why": "qiāng 就是“枪”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

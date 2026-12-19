@@ -1,0 +1,178 @@
+{
+ "id": "g4r-a4",
+ "kind": "reading",
+ "title": "A Trip to the Zoo",
+ "subtitle": "考点：动物 / 特征 / 喜好 / 描述",
+ "unit": "E4RA",
+ "passage": [
+  "Last Sunday, Tom’s class went to the zoo. It was a sunny day, and everyone was excited. First, they saw the pandas. The pandas were black and white. They were eating bamboo and looked very lazy.",
+  "Next, they went to see the monkeys. The monkeys were jumping and playing in the trees. Tom gave one monkey a banana. “It is so funny!” he said. At noon, they had lunch under a big tree.",
+  "The last animal they saw was the elephant. It had a long nose and big ears. Tom took many photos. He had a wonderful day."
+ ],
+ "vocab": "zoo 动物园 · excited 兴奋的 · panda 熊猫 · bamboo 竹子 · lazy 懒的 · monkey 猴子 · elephant 大象 · photo 照片",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-a4-A1",
+     "type": "choice",
+     "stem": "When did Tom’s class go to the zoo?",
+     "options": [
+      "Last Sunday.",
+      "Last Saturday.",
+      "Yesterday.",
+      "This Monday."
+     ],
+     "answer": "A",
+     "why": "原文：Last Sunday, Tom’s class went to the zoo.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a4-A2",
+     "type": "choice",
+     "stem": "What were the pandas doing?",
+     "options": [
+      "Eating bamboo.",
+      "Jumping in the trees.",
+      "Sleeping under a tree.",
+      "Playing with a ball."
+     ],
+     "answer": "A",
+     "why": "原文：They were eating bamboo.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a4-A3",
+     "type": "choice",
+     "stem": "What did Tom give the monkey?",
+     "options": [
+      "A banana.",
+      "An apple.",
+      "Some bamboo.",
+      "A photo."
+     ],
+     "answer": "A",
+     "why": "原文：Tom gave one monkey a banana.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a4-A4",
+     "type": "choice",
+     "stem": "What did the elephant look like?",
+     "options": [
+      "It was black and white.",
+      "It had a long nose and big ears.",
+      "It was small and lazy.",
+      "It had a short tail."
+     ],
+     "answer": "B",
+     "why": "原文：It had a long nose and big ears.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-a4-B1",
+     "type": "tf",
+     "stem": "It rained on the day of the trip.",
+     "answer": "F",
+     "why": "原文：It was a sunny day。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a4-B2",
+     "type": "tf",
+     "stem": "They had lunch under a big tree.",
+     "answer": "T",
+     "why": "原文：they had lunch under a big tree.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a4-B3",
+     "type": "tf",
+     "stem": "The elephant was the first animal they saw.",
+     "answer": "F",
+     "why": "原文：first 看的是熊猫，大象是 the last animal。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "pandas",
+    "bamboo",
+    "monkeys",
+    "elephant",
+    "photos"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g4r-a4-C1",
+     "type": "fill",
+     "stem": "The ____ were black and white.",
+     "answers": [
+      [
+       "pandas"
+      ]
+     ],
+     "why": "原文：The pandas were black and white。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a4-C2",
+     "type": "fill",
+     "stem": "The ____ were jumping in the trees.",
+     "answers": [
+      [
+       "monkeys"
+      ]
+     ],
+     "why": "原文：The monkeys were jumping… in the trees。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a4-C3",
+     "type": "fill",
+     "stem": "Tom took many ____.",
+     "answers": [
+      [
+       "photos"
+      ]
+     ],
+     "why": "原文：Tom took many photos。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g4r-a4-D1",
+     "type": "self",
+     "stem": "What animal do you like? Why? （用英语写 1~2 句）",
+     "ref": "I like pandas because they are cute.",
+     "points": [
+      "说出动物",
+      "说出原因"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

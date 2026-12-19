@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v7-1",
+ "kind": "listening",
+ "title": "A New Student",
+ "subtitle": "对话",
+ "unit": "E3U7",
+ "speakers": {
+  "Sam": "c1",
+  "Lily": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Sam",
+   "t": "Hi! I'm Sam. What's your name?"
+  },
+  {
+   "s": "Lily",
+   "t": "My name's Lily. I'm a new student."
+  },
+  {
+   "s": "Sam",
+   "t": "Where are you from, Lily?"
+  },
+  {
+   "s": "Lily",
+   "t": "I'm from Canada. This is my classmate, Amy."
+  },
+  {
+   "s": "Sam",
+   "t": "Hello, Amy! Welcome to our class."
+  },
+  {
+   "s": "Lily",
+   "t": "Thank you!"
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v7-1-A1",
+     "type": "choice",
+     "stem": "Who is the new student?",
+     "options": [
+      "Lily.",
+      "Sam.",
+      "Amy."
+     ],
+     "answer": "C",
+     "why": "My name's Lily. I'm a new student.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-1-A2",
+     "type": "choice",
+     "stem": "Where is Lily from?",
+     "options": [
+      "China.",
+      "Canada.",
+      "The UK."
+     ],
+     "answer": "B",
+     "why": "I'm from Canada.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-1-A3",
+     "type": "choice",
+     "stem": "Who is Amy?",
+     "options": [
+      "Lily's classmate.",
+      "Sam's sister.",
+      "A new teacher."
+     ],
+     "answer": "A",
+     "why": "This is my classmate, Amy.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v7-1-B1",
+     "type": "fill",
+     "stem": "Lily is from ____.",
+     "answers": [
+      [
+       "canada"
+      ]
+     ],
+     "why": "I'm from Canada.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-1-B2",
+     "type": "fill",
+     "stem": "Lily is a new ____.",
+     "answers": [
+      [
+       "student"
+      ]
+     ],
+     "why": "I'm a new student.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

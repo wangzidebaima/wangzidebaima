@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b7-1",
+ "kind": "reading",
+ "title": "A Trip to Beijing",
+ "subtitle": "考点：旅游 / 景点 / 感受",
+ "unit": "RB7",
+ "passage": [
+  "Last summer holiday, I went to Beijing with my parents. We stayed there for five days. On the first day, we visited the Palace Museum. It was huge, and the buildings were red and gold. I took a lot of photos.",
+  "On the second day, we climbed the Great Wall at Badaling. It was very hot, and I was tired, but the view was wonderful. We also ate Beijing roast duck. It was crispy and delicious. On the last day, we went to the Summer Palace and rowed a boat on the lake. I really want to visit Beijing again."
+ ],
+ "vocab": "palace 宫殿 · huge 巨大的 · view 景色 · roast duck 烤鸭 · crispy 酥脆的 · row 划船",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b7-1-A1",
+     "type": "choice",
+     "stem": "How long did they stay in Beijing?",
+     "options": [
+      "For five days.",
+      "For two days.",
+      "For ten days.",
+      "For a month."
+     ],
+     "answer": "A",
+     "why": "five days.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-1-A2",
+     "type": "choice",
+     "stem": "What did the writer do on the first day?",
+     "options": [
+      "Visited the Palace Museum.",
+      "Climbed the Great Wall.",
+      "Rowed a boat on a lake.",
+      "Ate roast duck."
+     ],
+     "answer": "A",
+     "why": "visited the Palace Museum.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-1-A3",
+     "type": "choice",
+     "stem": "How was the view at Badaling?",
+     "options": [
+      "It was wonderful.",
+      "It was boring.",
+      "It was cloudy.",
+      "It was terrible."
+     ],
+     "answer": "A",
+     "why": "the view was wonderful.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-1-A4",
+     "type": "choice",
+     "stem": "What did they do at the Summer Palace?",
+     "options": [
+      "Rowed a boat on the lake.",
+      "Took a long bus tour round.",
+      "Climbed a very tall hill.",
+      "Bought some new stamps there."
+     ],
+     "answer": "A",
+     "why": "rowed a boat on the lake.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b7-1-B1",
+     "type": "tf",
+     "stem": "The writer went to Beijing with his parents.",
+     "answer": "T",
+     "why": "with my parents.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-1-B2",
+     "type": "tf",
+     "stem": "The roast duck was not tasty.",
+     "answer": "F",
+     "why": "crispy and delicious.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-1-B3",
+     "type": "tf",
+     "stem": "He wants to visit Beijing again.",
+     "answer": "T",
+     "why": "visit Beijing again.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b7-1-C1",
+     "type": "fill",
+     "stem": "The Palace Museum was ____.",
+     "answers": [
+      [
+       "huge"
+      ]
+     ],
+     "why": "It was huge.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-1-C2",
+     "type": "fill",
+     "stem": "They climbed the Great Wall at ____.",
+     "answers": [
+      [
+       "Badaling"
+      ]
+     ],
+     "why": "at Badaling.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-1-C3",
+     "type": "fill",
+     "stem": "The writer took a lot of ____.",
+     "answers": [
+      [
+       "photos"
+      ]
+     ],
+     "why": "a lot of photos.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

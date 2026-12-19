@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u7-2",
+ "kind": "reading",
+ "title": "Where Are You From?",
+ "subtitle": "考点：国家 / Where are you from? / I am from ...",
+ "unit": "E3U7",
+ "dialogue": [
+  {
+   "s": "Lily",
+   "t": "Where are you from, Jack?"
+  },
+  {
+   "s": "Jack",
+   "t": "I am from America. And you?"
+  },
+  {
+   "s": "Lily",
+   "t": "I am from China."
+  },
+  {
+   "s": "Jack",
+   "t": "Is Anna from China, too?"
+  },
+  {
+   "s": "Lily",
+   "t": "No, she isn't. She is from England."
+  },
+  {
+   "s": "Jack",
+   "t": "Oh, I see."
+  }
+ ],
+ "vocab": "where 哪里 · from 来自 · America 美国 · China 中国 · England 英国 · too 也",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u7-2-A1",
+     "type": "choice",
+     "stem": "Where is Jack from?",
+     "options": [
+      "England",
+      "China",
+      "America"
+     ],
+     "answer": "C",
+     "why": "I am from America.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u7-2-A2",
+     "type": "choice",
+     "stem": "Where is Lily from?",
+     "options": [
+      "China",
+      "Canada",
+      "America"
+     ],
+     "answer": "A",
+     "why": "I am from China.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u7-2-A3",
+     "type": "choice",
+     "stem": "Where is Anna from?",
+     "options": [
+      "China",
+      "England",
+      "America"
+     ],
+     "answer": "B",
+     "why": "She is from England.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u7-2-B1",
+     "type": "tf",
+     "stem": "Jack is from America.",
+     "answer": "T",
+     "why": "I am from America.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u7-2-B2",
+     "type": "tf",
+     "stem": "Anna is from China.",
+     "answer": "F",
+     "why": "Anna is from England.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u7-2-B3",
+     "type": "tf",
+     "stem": "Lily asks, \"Where are you from?\"",
+     "answer": "T",
+     "why": "Where are you from, Jack?",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u7-2-C1",
+     "type": "fill",
+     "stem": "I am ____ China.",
+     "answers": [
+      [
+       "from"
+      ]
+     ],
+     "why": "I am from China.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u7-2-C2",
+     "type": "fill",
+     "stem": "Anna is from ____.",
+     "answers": [
+      [
+       "england"
+      ]
+     ],
+     "why": "She is from England.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u7-2-C3",
+     "type": "fill",
+     "stem": "Jack is from ____.",
+     "answers": [
+      [
+       "america"
+      ]
+     ],
+     "why": "I am from America.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

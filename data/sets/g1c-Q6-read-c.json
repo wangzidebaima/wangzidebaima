@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q6-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-read-c-A1",
+     "type": "choice",
+     "stem": "“呢”怎么读？",
+     "options": [
+      "nào",
+      "niáng",
+      "ne",
+      "nán"
+     ],
+     "answer": "C",
+     "why": "“呢”读 ne（要下雨了）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A2",
+     "type": "choice",
+     "stem": "“棍”怎么读？",
+     "options": [
+      "gǎn",
+      "gùn",
+      "gù",
+      "gēn"
+     ],
+     "answer": "B",
+     "why": "“棍”读 gùn（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A3",
+     "type": "choice",
+     "stem": "“忙”怎么读？",
+     "options": [
+      "máng",
+      "dēng",
+      "líng",
+      "tāng"
+     ],
+     "answer": "A",
+     "why": "“忙”读 máng（要下雨了）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A4",
+     "type": "choice",
+     "stem": "“亮”怎么读？",
+     "options": [
+      "píng",
+      "dǎng",
+      "chéng",
+      "liàng"
+     ],
+     "answer": "D",
+     "why": "“亮”读 liàng（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A5",
+     "type": "choice",
+     "stem": "“淘”怎么读？",
+     "options": [
+      "táo",
+      "tái",
+      "tián",
+      "tíng"
+     ],
+     "answer": "A",
+     "why": "“淘”读 táo（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A6",
+     "type": "choice",
+     "stem": "“坪”怎么读？",
+     "options": [
+      "xiàng",
+      "píng",
+      "jìng",
+      "pào"
+     ],
+     "answer": "B",
+     "why": "“坪”读 píng（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A7",
+     "type": "choice",
+     "stem": "“角”怎么读？",
+     "options": [
+      "jìn",
+      "jì",
+      "jué",
+      "jiǎo"
+     ],
+     "answer": "D",
+     "why": "“角”读 jiǎo（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A8",
+     "type": "choice",
+     "stem": "“牵”怎么读？",
+     "options": [
+      "qǐng",
+      "qiān",
+      "dān",
+      "biān"
+     ],
+     "answer": "B",
+     "why": "“牵”读 qiān（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A9",
+     "type": "choice",
+     "stem": "“透”怎么读？",
+     "options": [
+      "yòu",
+      "tòu",
+      "tōu",
+      "tīng"
+     ],
+     "answer": "B",
+     "why": "“透”读 tòu（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-c-A10",
+     "type": "choice",
+     "stem": "“消”怎么读？",
+     "options": [
+      "xiā",
+      "xiāo",
+      "xiāng",
+      "xiē"
+     ],
+     "answer": "B",
+     "why": "“消”读 xiāo（要下雨了）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

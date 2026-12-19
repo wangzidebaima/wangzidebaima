@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b6-1",
+ "kind": "reading",
+ "title": "The Great Wall",
+ "subtitle": "考点：历史古迹 / 数字 / 原因",
+ "unit": "E8B6",
+ "passage": [
+  "The Great Wall is one of the greatest buildings in the world. It was built over more than two thousand years to keep enemies out of ancient China. Together, all the walls are more than twenty thousand kilometres long.",
+  "Many parts were built with stone and brick, and workers had to carry the heavy materials up steep mountains. Along the wall, there were towers where soldiers watched for enemies and sent signals with smoke or fire.",
+  "Today, the best-known parts, like Badaling and Mutianyu, welcome millions of visitors every year. Walking on the wall, you can feel the long history and the great wisdom of the Chinese people."
+ ],
+ "vocab": "ancient 古代的 · brick 砖 · steep 陡峭的 · soldier 士兵 · signal 信号 · wisdom 智慧",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b6-1-A1",
+     "type": "choice",
+     "stem": "Why was the Great Wall built?",
+     "options": [
+      "To keep enemies out.",
+      "To grow rice and wheat.",
+      "To mark a new school.",
+      "To hold sports games."
+     ],
+     "answer": "A",
+     "why": "to keep enemies out of ancient China.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-1-A2",
+     "type": "choice",
+     "stem": "How long did the building work take?",
+     "options": [
+      "More than two thousand years.",
+      "About twenty years in all.",
+      "Less than a hundred years.",
+      "Exactly five hundred years."
+     ],
+     "answer": "A",
+     "why": "built over more than two thousand years.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-1-A3",
+     "type": "choice",
+     "stem": "How did soldiers send signals?",
+     "options": [
+      "With smoke or fire.",
+      "With red flags only.",
+      "With mobile phones.",
+      "With loud church bells."
+     ],
+     "answer": "A",
+     "why": "with smoke or fire.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-1-A4",
+     "type": "choice",
+     "stem": "What can visitors feel on the wall?",
+     "options": [
+      "The long history of China.",
+      "The cold of the desert.",
+      "The speed of a train.",
+      "The noise of the city."
+     ],
+     "answer": "A",
+     "why": "feel the long history.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b6-1-B1",
+     "type": "tf",
+     "stem": "All the walls together are very short.",
+     "answer": "F",
+     "why": "more than twenty thousand kilometres.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-1-B2",
+     "type": "tf",
+     "stem": "Workers carried heavy materials up steep mountains.",
+     "answer": "T",
+     "why": "carry the heavy materials up steep mountains.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-1-B3",
+     "type": "tf",
+     "stem": "Badaling and Mutianyu get few visitors.",
+     "answer": "F",
+     "why": "millions of visitors every year.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b6-1-C1",
+     "type": "fill",
+     "stem": "Many parts were built with stone and ____.",
+     "answers": [
+      [
+       "brick"
+      ]
+     ],
+     "why": "stone and brick.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-1-C2",
+     "type": "fill",
+     "stem": "Soldiers watched for ____ from the towers.",
+     "answers": [
+      [
+       "enemies"
+      ]
+     ],
+     "why": "watched for enemies.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-1-C3",
+     "type": "fill",
+     "stem": "Millions of ____ come every year.",
+     "answers": [
+      [
+       "visitors"
+      ]
+     ],
+     "why": "millions of visitors.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

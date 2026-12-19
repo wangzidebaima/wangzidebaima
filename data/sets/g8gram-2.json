@@ -1,0 +1,178 @@
+{
+ "id": "g8gram-2",
+ "kind": "cn",
+ "title": "语法专项二：一般过去时与过去进行时",
+ "subtitle": "考点：规则/不规则动词 · did · was/were doing · when / while",
+ "unit": "GR8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8gram-2-A1",
+     "type": "choice",
+     "stem": "I ____ a good film last night.",
+     "options": [
+      "saw",
+      "see",
+      "seen",
+      "am seeing"
+     ],
+     "answer": "A",
+     "why": "last night 表示过去，see 的过去式是 saw。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-A2",
+     "type": "choice",
+     "stem": "She ____ to the park yesterday.",
+     "options": [
+      "doesn’t go",
+      "didn’t went",
+      "not went",
+      "didn’t go"
+     ],
+     "answer": "D",
+     "why": "一般过去时否定：didn’t + 动词原形。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-A3",
+     "type": "choice",
+     "stem": "— ____ you at home at eight last night? — Yes, I was.",
+     "options": [
+      "Was",
+      "Did",
+      "Were",
+      "Do"
+     ],
+     "answer": "C",
+     "why": "回答用 was，主语 you 的过去式是 were。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-A4",
+     "type": "choice",
+     "stem": "When I got home, my mother ____ dinner.",
+     "options": [
+      "cooks",
+      "cooked",
+      "was cooking",
+      "has cooked"
+     ],
+     "answer": "C",
+     "why": "回家时妈妈“正在做”饭，用过去进行时 was cooking。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-A5",
+     "type": "choice",
+     "stem": "He ____ TV while his sister was doing homework.",
+     "options": [
+      "watched",
+      "was watching",
+      "watches",
+      "is watching"
+     ],
+     "answer": "B",
+     "why": "while 引导的从句用过去进行时，主句也是同一时刻进行的动作。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-A6",
+     "type": "choice",
+     "stem": "Where ____ you go on your last holiday?",
+     "options": [
+      "do",
+      "are",
+      "did",
+      "were"
+     ],
+     "answer": "C",
+     "why": "一般过去时的特殊疑问句：did + 主语 + 动词原形。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8gram-2-B1",
+     "type": "tf",
+     "stem": "“He didn’t came to school yesterday.” 是正确的句子。",
+     "answer": "F",
+     "why": "didn’t 后面动词要用原形：He didn’t come.",
+     "pts": 1
+    },
+    {
+     "id": "g8gram-2-B2",
+     "type": "tf",
+     "stem": "“They were playing football when it began to rain.” 是正确的句子。",
+     "answer": "T",
+     "why": "雨开始下时，他们“正在”踢球。",
+     "pts": 1
+    },
+    {
+     "id": "g8gram-2-B3",
+     "type": "tf",
+     "stem": "“I buyed a new bike last week.” 是正确的句子。",
+     "answer": "F",
+     "why": "buy 的过去式是不规则的 bought。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8gram-2-C1",
+     "type": "fill",
+     "stem": "Tom ____ (take) a lot of photos last summer.",
+     "answers": [
+      [
+       "took"
+      ]
+     ],
+     "why": "take 的过去式是 took。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-C2",
+     "type": "fill",
+     "stem": "We ____ (have) dinner when the phone rang.",
+     "answers": [
+      [
+       "were having"
+      ]
+     ],
+     "why": "when 引导的短动作发生时，长动作用过去进行时：were having。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-2-C3",
+     "type": "fill",
+     "stem": "What ____ you ____ (do) at nine last night?",
+     "answers": [
+      [
+       "were"
+      ],
+      [
+       "doing"
+      ]
+     ],
+     "why": "具体时间点上“正在做”的事，用过去进行时：were ... doing。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

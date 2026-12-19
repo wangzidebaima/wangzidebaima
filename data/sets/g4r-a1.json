@@ -1,0 +1,178 @@
+{
+ "id": "g4r-a1",
+ "kind": "reading",
+ "title": "Mike’s Weekend",
+ "subtitle": "考点：周末活动 / 一般现在时 / 时间",
+ "unit": "E4RA",
+ "passage": [
+  "Mike is a boy of ten. He likes weekends because he does not have to go to school. On Saturday morning, he gets up at eight. He has milk and bread for breakfast, and then he cleans his room.",
+  "In the afternoon, Mike goes to the library with his sister. He borrows two storybooks there. In the evening, the whole family has dinner together. Mike helps his mother wash the dishes.",
+  "On Sunday, they go to the park. Mike rides his bike and his sister flies a kite. They go home at five and watch TV. Mike thinks his weekend is great."
+ ],
+ "vocab": "weekend 周末 · clean 打扫 · library 图书馆 · borrow 借 · storybook 故事书 · wash 洗 · dishes 碗碟 · ride 骑",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-a1-A1",
+     "type": "choice",
+     "stem": "What time does Mike get up on Saturday?",
+     "options": [
+      "At seven.",
+      "At nine.",
+      "At eight.",
+      "At half past six."
+     ],
+     "answer": "C",
+     "why": "原文：he gets up at eight.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a1-A2",
+     "type": "choice",
+     "stem": "Where does Mike go in the afternoon?",
+     "options": [
+      "To the park.",
+      "To the zoo.",
+      "To the library.",
+      "To school."
+     ],
+     "answer": "C",
+     "why": "原文：Mike goes to the library with his sister.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a1-A3",
+     "type": "choice",
+     "stem": "What does Mike do after dinner?",
+     "options": [
+      "He cleans his room.",
+      "He rides his bike.",
+      "He helps wash the dishes.",
+      "He borrows books."
+     ],
+     "answer": "C",
+     "why": "原文：Mike helps his mother wash the dishes.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-a1-A4",
+     "type": "choice",
+     "stem": "What does Mike’s sister do in the park?",
+     "options": [
+      "She rides a bike.",
+      "She flies a kite.",
+      "She reads a book.",
+      "She watches TV."
+     ],
+     "answer": "B",
+     "why": "原文：his sister flies a kite.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-a1-B1",
+     "type": "tf",
+     "stem": "Mike goes to school on Saturday.",
+     "answer": "F",
+     "why": "原文：he does not have to go to school。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a1-B2",
+     "type": "tf",
+     "stem": "Mike borrows two storybooks.",
+     "answer": "T",
+     "why": "原文：He borrows two storybooks there.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a1-B3",
+     "type": "tf",
+     "stem": "They go home at six on Sunday.",
+     "answer": "F",
+     "why": "原文：They go home at five。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "library",
+    "dishes",
+    "bike",
+    "kite",
+    "breakfast"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g4r-a1-C1",
+     "type": "fill",
+     "stem": "Mike has milk and bread for ____.",
+     "answers": [
+      [
+       "breakfast"
+      ]
+     ],
+     "why": "原文：milk and bread for breakfast。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a1-C2",
+     "type": "fill",
+     "stem": "Mike rides his ____ in the park.",
+     "answers": [
+      [
+       "bike"
+      ]
+     ],
+     "why": "原文：Mike rides his bike。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-a1-C3",
+     "type": "fill",
+     "stem": "His sister flies a ____.",
+     "answers": [
+      [
+       "kite"
+      ]
+     ],
+     "why": "原文：flies a kite。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g4r-a1-D1",
+     "type": "self",
+     "stem": "What do you do at the weekend? （用英语写 1~2 句）",
+     "ref": "I do my homework and play with my friends.",
+     "points": [
+      "说出做的事",
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

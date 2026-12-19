@@ -1,0 +1,151 @@
+{
+ "id": "g5r-b3-3",
+ "kind": "reading",
+ "title": "Saving Water",
+ "subtitle": "考点：环保建议 / 数据 / 行动",
+ "unit": "E5B3",
+ "passage": [
+  "Water is important for all living things, but only a small part of the water on Earth is clean enough to drink. In many places, people have to walk for hours to get a bucket of water. So we should all save water.",
+  "There are many easy ways to do it. Turn off the tap while you brush your teeth. This can save about six litres of water each time. Take a short shower instead of a bath. Use the water from washing rice to water the flowers. Repair a leaking tap as soon as you can. If everyone does a little, we can save a lot."
+ ],
+ "vocab": "living things 生物 · bucket 桶 · tap 水龙头 · litre 升 · leak 漏 · repair 修理",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-b3-3-A1",
+     "type": "choice",
+     "stem": "Why should we save water?",
+     "options": [
+      "Only a little water is clean to drink.",
+      "Water is too heavy to carry far.",
+      "Water is very expensive in many places.",
+      "Water is not important to us now."
+     ],
+     "answer": "A",
+     "why": "only a small part ... clean enough to drink.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b3-3-A2",
+     "type": "choice",
+     "stem": "How much water can we save by turning off the tap?",
+     "options": [
+      "About six litres each time.",
+      "About one litre a year.",
+      "About sixty litres a day.",
+      "About half a glass."
+     ],
+     "answer": "A",
+     "why": "about six litres of water each time.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b3-3-A3",
+     "type": "choice",
+     "stem": "What can we do with water from washing rice?",
+     "options": [
+      "Water the flowers.",
+      "Drink it up quickly.",
+      "Wash the big car.",
+      "Pour it all away."
+     ],
+     "answer": "A",
+     "why": "water the flowers.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b3-3-A4",
+     "type": "choice",
+     "stem": "What should we do with a leaking tap?",
+     "options": [
+      "Repair it as soon as possible.",
+      "Wait for a whole month or two.",
+      "Ignore it completely and go on.",
+      "Cover it with a big towel."
+     ],
+     "answer": "A",
+     "why": "repair a leaking tap as soon as you can.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-b3-3-B1",
+     "type": "tf",
+     "stem": "Showers use more water than baths.",
+     "answer": "F",
+     "why": "a short shower instead of a bath.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b3-3-B2",
+     "type": "tf",
+     "stem": "In some places, people walk for hours to get water.",
+     "answer": "T",
+     "why": "walk for hours.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b3-3-B3",
+     "type": "tf",
+     "stem": "If everyone does a little, we can save a lot.",
+     "answer": "T",
+     "why": "save a lot.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g5r-b3-3-C1",
+     "type": "fill",
+     "stem": "Turn off the ____ while you brush your teeth.",
+     "answers": [
+      [
+       "tap"
+      ]
+     ],
+     "why": "turn off the tap.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b3-3-C2",
+     "type": "fill",
+     "stem": "Take a short ____ instead of a bath.",
+     "answers": [
+      [
+       "shower"
+      ]
+     ],
+     "why": "a short shower.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b3-3-C3",
+     "type": "fill",
+     "stem": "Water is important for all ____ things.",
+     "answers": [
+      [
+       "living"
+      ]
+     ],
+     "why": "all living things.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

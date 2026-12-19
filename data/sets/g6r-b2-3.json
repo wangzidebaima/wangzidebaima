@@ -1,0 +1,151 @@
+{
+ "id": "g6r-b2-3",
+ "kind": "reading",
+ "title": "World Food Festival",
+ "subtitle": "考点：多国饮食 / 文化交流 / 一般过去时",
+ "unit": "E6B2",
+ "passage": [
+  "Our school held a World Food Festival last Friday. Students from many countries brought food from their homes. There were Japanese sushi, Italian pizza, Mexican tacos and Chinese dumplings.",
+  "I tried a taco for the first time. It was spicy but tasty. My classmate Maria, who comes from Mexico, taught me how to make one. We learned that food can tell us a lot about a country’s culture. I hope we can hold the festival again next year."
+ ],
+ "vocab": "festival 节日 · sushi 寿司 · spicy 辣的 · tasty 好吃的 · culture 文化",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g6r-b2-3-A1",
+     "type": "choice",
+     "stem": "When was the festival?",
+     "options": [
+      "Last Friday.",
+      "Last Monday.",
+      "Last Sunday.",
+      "Last Tuesday."
+     ],
+     "answer": "A",
+     "why": "World Food Festival last Friday.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b2-3-A2",
+     "type": "choice",
+     "stem": "Who brought food to the festival?",
+     "options": [
+      "Students from many countries.",
+      "Teachers from the school kitchen.",
+      "Parents from the town nearby.",
+      "Cooks from a restaurant."
+     ],
+     "answer": "A",
+     "why": "Students from many countries brought food.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b2-3-A3",
+     "type": "choice",
+     "stem": "How was the taco?",
+     "options": [
+      "Spicy but tasty.",
+      "Sweet and sour.",
+      "Cold and hard.",
+      "Plain and cheap."
+     ],
+     "answer": "A",
+     "why": "It was spicy but tasty.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b2-3-A4",
+     "type": "choice",
+     "stem": "Who taught the writer to make a taco?",
+     "options": [
+      "A classmate from Mexico.",
+      "A teacher from Japan.",
+      "A cook from Italy.",
+      "A friend from China."
+     ],
+     "answer": "A",
+     "why": "Maria, who comes from Mexico, taught me.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g6r-b2-3-B1",
+     "type": "tf",
+     "stem": "The writer ate a taco before the festival.",
+     "answer": "F",
+     "why": "for the first time.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b2-3-B2",
+     "type": "tf",
+     "stem": "Maria comes from Mexico.",
+     "answer": "T",
+     "why": "Maria, who comes from Mexico.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b2-3-B3",
+     "type": "tf",
+     "stem": "Food can tell us about culture.",
+     "answer": "T",
+     "why": "food can tell us a lot about a country’s culture.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g6r-b2-3-C1",
+     "type": "fill",
+     "stem": "There was Japanese ____ at the festival.",
+     "answers": [
+      [
+       "sushi"
+      ]
+     ],
+     "why": "Japanese sushi.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b2-3-C2",
+     "type": "fill",
+     "stem": "The taco was spicy but ____.",
+     "answers": [
+      [
+       "tasty"
+      ]
+     ],
+     "why": "spicy but tasty.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b2-3-C3",
+     "type": "fill",
+     "stem": "I hope we can hold it again ____ year.",
+     "answers": [
+      [
+       "next"
+      ]
+     ],
+     "why": "again next year.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

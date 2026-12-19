@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q6-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-read-b-A1",
+     "type": "choice",
+     "stem": "“首”怎么读？",
+     "options": [
+      "zǒu",
+      "suǒ",
+      "shǒu",
+      "shuāng"
+     ],
+     "answer": "C",
+     "why": "“首”读 shǒu（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A2",
+     "type": "choice",
+     "stem": "“椅”怎么读？",
+     "options": [
+      "yáo",
+      "yǐ",
+      "yāo",
+      "yì"
+     ],
+     "answer": "B",
+     "why": "“椅”读 yǐ（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A3",
+     "type": "choice",
+     "stem": "“虾”怎么读？",
+     "options": [
+      "xià",
+      "xiā",
+      "xiān",
+      "xí"
+     ],
+     "answer": "B",
+     "why": "“虾”读 xiā（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A4",
+     "type": "choice",
+     "stem": "“诗”怎么读？",
+     "options": [
+      "sūn",
+      "shū",
+      "shén",
+      "shī"
+     ],
+     "answer": "D",
+     "why": "“诗”读 shī（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A5",
+     "type": "choice",
+     "stem": "“沉”怎么读？",
+     "options": [
+      "cāi",
+      "cè",
+      "chén",
+      "chuī"
+     ],
+     "answer": "C",
+     "why": "“沉”读 chén（要下雨了）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A6",
+     "type": "choice",
+     "stem": "“偷”怎么读？",
+     "options": [
+      "tái",
+      "tōu",
+      "tā",
+      "tài"
+     ],
+     "answer": "B",
+     "why": "“偷”读 tōu（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A7",
+     "type": "choice",
+     "stem": "“扇”怎么读？",
+     "options": [
+      "dàn",
+      "sūn",
+      "shí",
+      "shàn"
+     ],
+     "answer": "D",
+     "why": "“扇”读 shàn（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A8",
+     "type": "choice",
+     "stem": "“豆”怎么读？",
+     "options": [
+      "dǐng",
+      "duǒ",
+      "dòu",
+      "dīng"
+     ],
+     "answer": "C",
+     "why": "“豆”读 dòu（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A9",
+     "type": "choice",
+     "stem": "“浮”怎么读？",
+     "options": [
+      "fù",
+      "fàn",
+      "fáng",
+      "fú"
+     ],
+     "answer": "D",
+     "why": "“浮”读 fú（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-b-A10",
+     "type": "choice",
+     "stem": "“迈”怎么读？",
+     "options": [
+      "mài",
+      "mián",
+      "mǔ",
+      "máo"
+     ],
+     "answer": "A",
+     "why": "“迈”读 mài（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

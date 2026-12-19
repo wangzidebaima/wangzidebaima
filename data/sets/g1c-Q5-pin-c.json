@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q5-pin-c",
+ "kind": "cn",
+ "title": "看拼音选字（三）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q5-pin-c-A1",
+     "type": "choice",
+     "stem": "看拼音「shēn」，是哪个字？",
+     "options": [
+      "网",
+      "习",
+      "粮",
+      "身"
+     ],
+     "answer": "D",
+     "why": "shēn 就是“身”（操场上）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A2",
+     "type": "choice",
+     "stem": "看拼音「biān」，是哪个字？",
+     "options": [
+      "运",
+      "真",
+      "蚁",
+      "鞭"
+     ],
+     "answer": "D",
+     "why": "biān 就是“鞭”（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A3",
+     "type": "choice",
+     "stem": "看拼音「kù」，是哪个字？",
+     "options": [
+      "玉",
+      "知",
+      "酷",
+      "霞"
+     ],
+     "answer": "C",
+     "why": "kù 就是“酷”（古对今）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A4",
+     "type": "choice",
+     "stem": "看拼音「mā」，是哪个字？",
+     "options": [
+      "妈",
+      "铃",
+      "暑",
+      "圆"
+     ],
+     "answer": "A",
+     "why": "mā 就是“妈”（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A5",
+     "type": "choice",
+     "stem": "看拼音「xī」，是哪个字？",
+     "options": [
+      "铃",
+      "袍",
+      "夕",
+      "妈"
+     ],
+     "answer": "C",
+     "why": "xī 就是“夕”（古对今）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A6",
+     "type": "choice",
+     "stem": "看拼音「qīng」，是哪个字？",
+     "options": [
+      "轻",
+      "初",
+      "教",
+      "之"
+     ],
+     "answer": "A",
+     "why": "qīng 就是“轻”（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A7",
+     "type": "choice",
+     "stem": "看拼音「chuān」，是哪个字？",
+     "options": [
+      "杨",
+      "穿",
+      "泡",
+      "习"
+     ],
+     "answer": "B",
+     "why": "chuān 就是“穿”（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A8",
+     "type": "choice",
+     "stem": "看拼音「xiá」，是哪个字？",
+     "options": [
+      "运",
+      "细",
+      "霞",
+      "沙"
+     ],
+     "answer": "C",
+     "why": "xiá 就是“霞”（古对今）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A9",
+     "type": "choice",
+     "stem": "看拼音「wù」，是哪个字？",
+     "options": [
+      "踢",
+      "暖",
+      "物",
+      "体"
+     ],
+     "answer": "C",
+     "why": "wù 就是“物”（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-pin-c-A10",
+     "type": "choice",
+     "stem": "看拼音「tī」，是哪个字？",
+     "options": [
+      "捉",
+      "跑",
+      "相",
+      "踢"
+     ],
+     "answer": "D",
+     "why": "tī 就是“踢”（操场上）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

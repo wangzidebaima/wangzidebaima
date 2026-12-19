@@ -1,0 +1,112 @@
+{
+ "id": "g3l-v9-1",
+ "kind": "listening",
+ "title": "Can I Use Your Eraser?",
+ "subtitle": "对话",
+ "unit": "E3U9",
+ "speakers": {
+  "Tom": "c1",
+  "Amy": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Tom",
+   "t": "Excuse me, Amy. Can I use your eraser, please?"
+  },
+  {
+   "s": "Amy",
+   "t": "Sure. Here you are."
+  },
+  {
+   "s": "Tom",
+   "t": "Thank you."
+  },
+  {
+   "s": "Amy",
+   "t": "No problem. Do you have a ruler?"
+  },
+  {
+   "s": "Tom",
+   "t": "Yes, I do. Here it is."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v9-1-A1",
+     "type": "choice",
+     "stem": "What does Tom use?",
+     "options": [
+      "Amy's ruler.",
+      "Amy's pen.",
+      "Amy's eraser."
+     ],
+     "answer": "C",
+     "why": "Can I use your eraser, please?",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-1-A2",
+     "type": "choice",
+     "stem": "What does Amy say?",
+     "options": [
+      "Here you are.",
+      "You're welcome.",
+      "After you."
+     ],
+     "answer": "A",
+     "why": "Sure. Here you are.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-1-A3",
+     "type": "choice",
+     "stem": "Does Tom have a ruler?",
+     "options": [
+      "No, he doesn't.",
+      "Yes, he does.",
+      "He has two."
+     ],
+     "answer": "B",
+     "why": "Yes, I do. Here it is.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v9-1-B1",
+     "type": "fill",
+     "stem": "Tom asks, \"Can I use your ____, please?\"",
+     "answers": [
+      [
+       "eraser"
+      ]
+     ],
+     "why": "Can I use your eraser, please?",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-1-B2",
+     "type": "fill",
+     "stem": "Amy says, \"Sure. Here you ____.\"",
+     "answers": [
+      [
+       "are"
+      ]
+     ],
+     "why": "Sure. Here you are.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

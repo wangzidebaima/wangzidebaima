@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q4-read-c",
+ "kind": "cn",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-read-c-A1",
+     "type": "choice",
+     "stem": "“视”怎么读？",
+     "options": [
+      "suǒ",
+      "shì",
+      "shén",
+      "sù"
+     ],
+     "answer": "B",
+     "why": "“视”读 shì（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A2",
+     "type": "choice",
+     "stem": "“粽”怎么读？",
+     "options": [
+      "zhàn",
+      "zòng",
+      "dǐng",
+      "liàng"
+     ],
+     "answer": "B",
+     "why": "“粽”读 zòng（端午粽）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A3",
+     "type": "choice",
+     "stem": "“肉”怎么读？",
+     "options": [
+      "dòu",
+      "rè",
+      "rù",
+      "ròu"
+     ],
+     "answer": "D",
+     "why": "“肉”读 ròu（端午粽）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A4",
+     "type": "choice",
+     "stem": "“窗”怎么读？",
+     "options": [
+      "chuāng",
+      "pěng",
+      "qǐng",
+      "dīng"
+     ],
+     "answer": "A",
+     "why": "“窗”读 chuāng（夜色）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A5",
+     "type": "choice",
+     "stem": "“床”怎么读？",
+     "options": [
+      "máng",
+      "liàng",
+      "xióng",
+      "chuáng"
+     ],
+     "answer": "D",
+     "why": "“床”读 chuáng（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A6",
+     "type": "choice",
+     "stem": "“静”怎么读？",
+     "options": [
+      "rēng",
+      "jìng",
+      "wàng",
+      "tōng"
+     ],
+     "answer": "B",
+     "why": "“静”读 jìng（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A7",
+     "type": "choice",
+     "stem": "“机”怎么读？",
+     "options": [
+      "jiǎo",
+      "jī",
+      "jū",
+      "jiào"
+     ],
+     "answer": "B",
+     "why": "“机”读 jī（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A8",
+     "type": "choice",
+     "stem": "“电”怎么读？",
+     "options": [
+      "diàn",
+      "niàn",
+      "duǒ",
+      "dēng"
+     ],
+     "answer": "A",
+     "why": "“电”读 diàn（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A9",
+     "type": "choice",
+     "stem": "“台”怎么读？",
+     "options": [
+      "tián",
+      "pái",
+      "tái",
+      "tíng"
+     ],
+     "answer": "C",
+     "why": "“台”读 tái（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-c-A10",
+     "type": "choice",
+     "stem": "“被”怎么读？",
+     "options": [
+      "bèi",
+      "bù",
+      "wèi",
+      "bá"
+     ],
+     "answer": "A",
+     "why": "“被”读 bèi（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

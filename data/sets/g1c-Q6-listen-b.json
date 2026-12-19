@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q6-listen-b",
+ "kind": "cn",
+ "title": "听音选字（二）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-listen-b-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "浮",
+      "篮",
+      "展",
+      "荷"
+     ],
+     "answer": "C",
+     "why": "这个字是“展”，读 zhǎn（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "展。展。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "泉",
+      "照",
+      "牵",
+      "晶"
+     ],
+     "answer": "A",
+     "why": "这个字是“泉”，读 quán（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "泉。泉。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "淘",
+      "透",
+      "忙",
+      "朵"
+     ],
+     "answer": "A",
+     "why": "这个字是“淘”，读 táo（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "淘。淘。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "摇",
+      "泪",
+      "淘",
+      "椅"
+     ],
+     "answer": "B",
+     "why": "这个字是“泪”，读 lèi（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "泪。泪。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "摇",
+      "晶",
+      "闷",
+      "浪"
+     ],
+     "answer": "A",
+     "why": "这个字是“摇”，读 yáo（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "摇。摇。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "装",
+      "娃",
+      "珠",
+      "萍"
+     ],
+     "answer": "D",
+     "why": "这个字是“萍”，读 píng（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "萍。萍。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "诗",
+      "汤",
+      "篮",
+      "消"
+     ],
+     "answer": "A",
+     "why": "这个字是“诗”，读 shī（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "诗。诗。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "忙",
+      "惜",
+      "篮",
+      "萍"
+     ],
+     "answer": "A",
+     "why": "这个字是“忙”，读 máng（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "忙。忙。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "首",
+      "柔",
+      "汤",
+      "悄"
+     ],
+     "answer": "D",
+     "why": "这个字是“悄”，读 qiāo（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "悄。悄。"
+    },
+    {
+     "id": "g1c-Q6-listen-b-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "摇",
+      "篮",
+      "蚊",
+      "浮"
+     ],
+     "answer": "C",
+     "why": "这个字是“蚊”，读 wén（语文园地六）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "蚊。蚊。"
+    }
+   ]
+  }
+ ]
+}

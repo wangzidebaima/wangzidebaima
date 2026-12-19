@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q2-pin-c",
+ "kind": "cn",
+ "title": "看拼音选字（三）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-pin-c-A1",
+     "type": "choice",
+     "stem": "看拼音「gào」，是哪个字？",
+     "options": [
+      "井",
+      "告",
+      "宽",
+      "太"
+     ],
+     "answer": "B",
+     "why": "gào 就是“告”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A2",
+     "type": "choice",
+     "stem": "看拼音「shì」，是哪个字？",
+     "options": [
+      "光",
+      "士",
+      "村",
+      "幸"
+     ],
+     "answer": "B",
+     "why": "shì 就是“士”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A3",
+     "type": "choice",
+     "stem": "看拼音「sù」，是哪个字？",
+     "options": [
+      "士",
+      "诉",
+      "涂",
+      "党"
+     ],
+     "answer": "B",
+     "why": "sù 就是“诉”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A4",
+     "type": "choice",
+     "stem": "看拼音「lì」，是哪个字？",
+     "options": [
+      "党",
+      "丽",
+      "阳",
+      "主"
+     ],
+     "answer": "B",
+     "why": "lì 就是“丽”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A5",
+     "type": "choice",
+     "stem": "看拼音「zuò」，是哪个字？",
+     "options": [
+      "座",
+      "涂",
+      "广",
+      "村"
+     ],
+     "answer": "A",
+     "why": "zuò 就是“座”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A6",
+     "type": "choice",
+     "stem": "看拼音「máo」，是哪个字？",
+     "options": [
+      "热",
+      "主",
+      "毛",
+      "席"
+     ],
+     "answer": "C",
+     "why": "máo 就是“毛”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A7",
+     "type": "choice",
+     "stem": "看拼音「tián」，是哪个字？",
+     "options": [
+      "战",
+      "试",
+      "填",
+      "京"
+     ],
+     "answer": "C",
+     "why": "tián 就是“填”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A8",
+     "type": "choice",
+     "stem": "看拼音「qīn」，是哪个字？",
+     "options": [
+      "亲",
+      "村",
+      "场",
+      "产"
+     ],
+     "answer": "A",
+     "why": "qīn 就是“亲”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A9",
+     "type": "choice",
+     "stem": "看拼音「guāng」，是哪个字？",
+     "options": [
+      "热",
+      "光",
+      "涂",
+      "练"
+     ],
+     "answer": "B",
+     "why": "guāng 就是“光”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-c-A10",
+     "type": "choice",
+     "stem": "看拼音「zhǔ」，是哪个字？",
+     "options": [
+      "战",
+      "洁",
+      "告",
+      "主"
+     ],
+     "answer": "D",
+     "why": "zhǔ 就是“主”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

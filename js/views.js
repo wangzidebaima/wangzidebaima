@@ -449,6 +449,7 @@ function reviewCard(u) {
   const rows = [];
   if (words) rows.push(h('a', { class: 'row', href: '#/learn/review' }, h('div', {}, h('b', {}, `🔁 单词复习 ${words} 个`), h('small', {}, '到了该再见一面的日子，记更牢')), h('span', { class: 'chip' }, '开始')));
   if (stale) rows.push(h('a', { class: 'row', href: '#/errors' }, h('div', {}, h('b', {}, `📕 错题复习 ${stale} 道`), h('small', {}, '答对 2 次（要隔一天）就毕业；会了也能自己移出去')), h('span', { class: 'chip' }, '开始')));
+  try { const mc = mixCard(u); if (mc) rows.push(mc); } catch (e) { /* 混合复习出错不影响首页 */ }
   if (!rows.length) return null;
   return h('section', { class: 'tasks' }, h('h2', { class: 'sh' }, '今日复习'), h('div', { class: 'list' }, rows));
 }
@@ -582,7 +583,7 @@ export function cnReadings(id) {
   const order = Object.keys(X.lib.unitNames || {});
   const ms = s.sets.filter(m => m.kind === 'reading').sort((a, b) => order.indexOf(a.unit) - order.indexOf(b.unit));
   // R4x = 进阶阅读（更长、题型更全，按文体分组）；其余是原来的基础短文
-  const adv = (m) => /^R4\d$/.test(m.unit);
+  const adv = (m) => /^R[4-9]\d$/.test(m.unit);
   const row = (m, tag) => { const rec = p.sets[m.id]; return h('a', { class: 'row', href: '#/set/' + m.id }, h('div', {}, h('b', {}, m.title), h('small', {}, tag ? `${m.subtitle} · ${(unitName(m.unit) || '').split(' ')[0]}` : m.subtitle)), h('span', { class: 'chip' + (rec ? ' ok' : '') }, rec ? `上次 ${rec.last.ok}/${rec.last.total}` : '未做')); };
   const advs = ms.filter(adv), basic = ms.filter(m => !adv(m));
   const blocks = [h('p', { class: 'note' }, '先读短文，再回答问题。不认识的字，点题目下面的“听题”，手机读给你听。')];
@@ -668,6 +669,62 @@ export async function mixedTest(id) {
     qs.forEach(q => { if (q.type !== 'choice' || !q.options) return; const right = q.options['ABCDEFG'.indexOf(q.answer)], o = sh(q.options); q.options = o; q.answer = 'ABCDEFG'[o.indexOf(right)]; });
     mount(runQuiz({ uid: u.id, mk: 'cnknow', mode: 'exam', title: s.title + ' 综合测', subtitle: `${qs.length} 题 · ${name}，做完看分数`, sections: [{ title: '', questions: qs }], recTitle: s.title + ' 综合测',
       back, metaFor: () => ({ title: s.title + ' 综合测', src: 'rand', sub: id, kind: 'rand' }), again: run }));
+  };
+  run();
+}
+// ---------------- 今日混合复习 ----------------
+// 把孩子已经做过、但一周以上没碰的题集（再加上错题本里的薄弱题集）跨科目混在一起，每天抽 10 题。
+// 目的：做对过的内容也隔一阵再见一面，不要一个单元做完就再也不出现。
+// 挑题集只看本机记录（不用加载题目），所以首页可以同步判断要不要显示卡片。
+const MIX_GAP = 7, MIX_TITLE = '今日混合复习';
+function mixCandidates(u) {
+  const p = S.P(u.id), seen = S.mixSeen(u.id), lastD = {};
+  (p.log || []).forEach(x => { if (x.setId && x.d > (lastD[x.setId] || '')) lastD[x.setId] = x.d; });
+  const cut = new Date(); cut.setDate(cut.getDate() - MIX_GAP);
+  const cutS = `${cut.getFullYear()}-${String(cut.getMonth() + 1).padStart(2, '0')}-${String(cut.getDate()).padStart(2, '0')}`;
+  const weak = new Set(Object.values(p.wrong || {}).map(e => e.meta && e.meta.setId).filter(Boolean));
+  const bySub = [];
+  (u.subjects || []).forEach(id => {
+    const sb = subj(id); if (!sb) return;
+    const list = sb.sets.filter(m => m.kind === 'cn' && lastD[m.id]).map(m => {
+      const last = [lastD[m.id], seen[m.id]].filter(Boolean).sort().pop(), rec = p.sets[m.id], acc = rec && rec.last && rec.last.total ? rec.last.ok / rec.last.total : 1;
+      return { id: m.id, title: m.title, sub: id, last, acc, weak: weak.has(m.id) };
+    }).filter(x => x.last <= cutS || (x.weak && x.last < S.today())).sort((a, b) => (b.weak - a.weak) || (a.last < b.last ? -1 : a.last > b.last ? 1 : a.acc - b.acc));
+    if (list.length) bySub.push(list);
+  });
+  // 跨科轮流取，保证混得开
+  const out = []; while (out.length < 10 && bySub.some(l => l.length)) for (const l of bySub) { if (out.length >= 10) break; if (l.length) out.push(l.shift()); }
+  return out;
+}
+export function mixCard(u) {
+  const p = S.P(u.id);
+  if ((p.log || []).some(x => x.d === S.today() && x.title === MIX_TITLE)) return null;
+  const c = mixCandidates(u); if (c.length < 4) return null;
+  return h('a', { class: 'row', href: '#/dailymix' }, h('div', {}, h('b', {}, '🔀 今日混合复习 10 题'), h('small', {}, `来自 ${c.length} 个已经一周以上没碰的单元，混着做，防遗忘`)), h('span', { class: 'chip' }, '开始'));
+}
+export async function dailyMix() {
+  const u = user(), back = '#/';
+  const c = mixCandidates(u);
+  if (c.length < 4) { toast('今天没有需要回顾的内容，继续保持！'); nav(back); return; }
+  mount(page('今日混合复习', h('p', { class: 'note' }, '出题中…'), { back }));
+  const sh = (arr) => { arr = arr.slice(); for (let i = arr.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [arr[i], arr[j]] = [arr[j], arr[i]]; } return arr; };
+  const pools = [];
+  for (const m of c) {
+    try {
+      const st = await loadSet(m.id); if (st.passage) continue;
+      const qs = []; st.sections.forEach(sec => sec.questions.forEach(q => { if (q.type !== 'self' && validQ(q)) qs.push({ ...q, _meta: { setId: m.id, title: m.title, src: 'bank', sub: m.sub, kind: 'cn' } }); }));
+      if (qs.length) pools.push(sh(qs));
+    } catch (e) { /* 单个题集失败不影响其余 */ }
+  }
+  if (pools.length < 3) { toast('题目加载失败，请检查网络后重试'); nav(back); return; }
+  const per = pools.length >= 10 ? 1 : 2, picked = [];
+  pools.forEach(pl => picked.push(...pl.slice(0, per)));
+  const run = () => {
+    const qs = JSON.parse(JSON.stringify(sh(picked).slice(0, 10)));
+    qs.forEach(q => { if (q.type !== 'choice' || !q.options) return; const right = q.options['ABCDEFG'.indexOf(q.answer)], o = sh(q.options); q.options = o; q.answer = 'ABCDEFG'[o.indexOf(right)]; });
+    S.markMixSeen(u.id, pools.length ? c.map(m => m.id) : []);
+    mount(runQuiz({ uid: u.id, mk: 'cnknow', mode: 'exam', title: MIX_TITLE, subtitle: `${qs.length} 题 · 来自 ${c.length} 个一周以上没碰的单元，做完看分数`, sections: [{ title: '', questions: qs }], recTitle: MIX_TITLE,
+      back, metaFor: q => q._meta || { title: MIX_TITLE, src: 'rand', sub: (c[0] || {}).sub, kind: 'rand' } }));
   };
   run();
 }
@@ -1105,7 +1162,7 @@ function runQuiz(o) {
   o.t0 = o.t0 || Date.now();
   o = { ...o, sections: o.sections.map(sec => ({ ...sec, questions: sec.questions.filter(validQ) })).filter(sec => sec.questions.length) };
   const live = (o.mode || modeOf(o.uid, o.mk)) === 'live';
-  const ans = {}, qs = [], done = {};
+  const ans = {}, qs = [], done = {}, guess = {};
   o.sections.forEach(sec => sec.questions.forEach(q0 => { const q = { ...q0 }; if (sec.bank) { q.bank = sec.bank; q.bankMode = sec.bankMode; } qs.push(q); }));
   const N = qs.length;
   if (!N) { mount(page(o.title, h('p', { class: 'note' }, '这套题暂时打不开，换一套试试～'), { back: o.back })); return; }
@@ -1128,12 +1185,12 @@ function runQuiz(o) {
     try {
       // 只是打开看了一眼（一题没答、也没翻页）别留草稿，否则下次进来会误报「上次做到第 1 题」
       if (!Object.keys(ans).length && cur === 0) { sessionStorage.removeItem(draftKey); return; }
-      sessionStorage.setItem(draftKey, JSON.stringify({ ids: qids, cur, ans, t: Date.now() }));
+      sessionStorage.setItem(draftKey, JSON.stringify({ ids: qids, cur, ans, g: guess, t: Date.now() }));
     } catch (e) { /* 存储不可用就当没草稿 */ }
   };
   const clearDraft = () => { if (draftKey) { try { sessionStorage.removeItem(draftKey); } catch (e) { /* ignore */ } } };
   const draft = readDraft();
-  if (draft) Object.assign(ans, draft.ans);
+  if (draft) { Object.assign(ans, draft.ans); if (draft.g && typeof draft.g === 'object') Object.assign(guess, draft.g); }
   let cur = draft ? Math.min(N - 1, Math.max(0, Number(draft.cur) || 0)) : 0, curNode = null;
   const prog = h('div', { class: 'qprog' });
   const stage = h('div', { class: 'stage' });
@@ -1153,6 +1210,9 @@ function runQuiz(o) {
       // 星星和错题本是「客观做对/做错」的账，自评掺进去会把它搅浑；
       // 更要紧的是错题本会把这题反复推给孩子重做，可它本来就没有标准答案可练。
       r.self = true;
+    } else if (g.ok && guess[q.id] && (q.type === 'choice' || q.type === 'tf')) {
+      // 蒙对的：星星照给（说实话不吃亏），但题放进错题本，隔两天再考，不让它毕业
+      r.guessed = true; r.star = S.award(o.uid, q, meta.src, meta.sub, cap()); S.addGuess(o.uid, clean, meta);
     } else if (g.ok) { r.gone = S.rightWrong(o.uid, q.id); r.star = S.award(o.uid, q, meta.src, meta.sub, cap()); } else S.addWrong(o.uid, clean, meta);
     done[q.id] = r; return r;
   }
@@ -1207,6 +1267,11 @@ function runQuiz(o) {
     const q = qs[cur];
     stage.replaceChildren();
     curNode = renderQ(q, cur + 1, ans, update, !live);
+    // 选择题 / 判断题：让孩子自己说一句「这题是不是蒙的」，蒙对的题也要再见一面
+    if ((q.type === 'choice' || q.type === 'tf') && !(done[q.id] && done[q.id].self)) {
+      const cb = h('input', { type: 'checkbox', checked: !!guess[q.id], disabled: !!done[q.id], onchange: () => { if (cb.checked) guess[q.id] = 1; else delete guess[q.id]; saveDraft(); } });
+      curNode.append(h('label', { class: 'guessb' }, cb, h('span', {}, '🎲 这题我是蒙的（不扣星，蒙对的题过两天会再考你一次）')));
+    }
     stage.append(curNode);
     if (done[q.id]) {
       curNode.classList.add('locked', done[q.id].g.ok ? 'lok' : 'lbad');
@@ -1225,6 +1290,7 @@ function runQuiz(o) {
     if (!gradedQs.length) { toast('先答几题再交卷～'); return; }
     const results = gradedQs.map(q => { const r = settle(q); r.no = qs.indexOf(q) + 1; return r; });
     let newStars = 0, capped = 0, pts = 0, ptsAll = 0, okN = 0, selfN = 0, selfOk = 0, wrongN = 0;
+    const guessN = results.filter(r => r.guessed).length;
     results.forEach(r => {
       // 自评题走单独一路账：不进对错统计、不进星星、不进错题本，只告诉孩子自己评得怎么样
       if (r.self) { selfN++; if (r.g.ok) selfOk++; return; }
@@ -1238,7 +1304,7 @@ function runQuiz(o) {
     // 做完当场查一遍成就，有新解锁立刻报喜
     B.checkAndGrant(o.uid).forEach(x => toast(`🏅 解锁成就：${x.icon} ${x.name}`, 4000));
     keypad.close();
-    mount(resultsNode(o, results, { newStars, capped, okN, pts, ptsAll, total, selfN, selfOk, wrongN, restQs, mode: live ? 'live' : 'exam' }));
+    mount(resultsNode(o, results, { newStars, capped, okN, pts, ptsAll, total, selfN, selfOk, wrongN, guessN, restQs, mode: live ? 'live' : 'exam' }));
   }
   draw();
   return page(o.title, [
@@ -1256,6 +1322,7 @@ function resultsNode(o, results, sum) {
     sum.ptsAll !== total ? h('p', { class: 'pts' }, `（有的题分值高，按分值算是 ${sum.pts} / ${sum.ptsAll} 分）`) : null,
     h('p', { class: 'praise' }, (sum.restQs && sum.restQs.length) ? `先做了 ${total} 题。` : praiseText(ratio)),
     h('div', { class: 'earn' + (sum.newStars ? ' on' : '') }, sum.newStars ? `⭐ × ${sum.newStars}` : '这次没有新星星'),
+    sum.guessN ? h('p', { class: 'note' }, `🎲 你标了 ${sum.guessN} 题是蒙的，已经放进错题本，过两天再考一次；不蒙地答对就算真会了。`) : null,
     had > 0 ? h('p', { class: 'note' }, `有 ${had} 题以前已经得过星星，一题只得一颗哦。`) : null,
     sum.capped ? h('p', { class: 'note' }, `今天的星星已经拿满 ${cap()} 颗，明天再来～（做对的题明天再做还能得星）`) : null,
     sum.selfN ? h('p', { class: 'note' }, `另有 ${sum.selfN} 道自评题（自己评的：${sum.selfOk} 题说对了）——不算星星也不进错题本。`) : null,
@@ -1484,7 +1551,7 @@ export function errors() {
   const entries = Object.entries(groups).sort((a, b) => b[1].length - a[1].length);
   // 「还是不会」：看完解析也不懂的题，孩子自己标的，家长在专区里能看到同一份清单
   const stuckRows = () => S.stuckList(u.id).map(e => h('div', { class: 'row static' },
-    h('div', {}, h('b', {}, (e.meta && e.meta.title) || '练习题'), h('small', {}, String(e.q.stem || '').replace(/_{2,}/g, '__').slice(0, 40))),
+    h('div', {}, h('b', {}, ((e.guess && !e.n) ? '🎲 ' : '') + ((e.meta && e.meta.title) || '练习题')), h('small', {}, String(e.q.stem || '').replace(/_{2,}/g, '__').slice(0, 40))),
     h('div', { class: 'chips' },
       h('button', { type: 'button', class: 'btn small ghost', onclick: () => askForHelp(u, e.q) }, '📤 问家长'),
       h('button', { type: 'button', class: 'btn small ghost', onclick: (ev) => { S.setStuck(u.id, e.q.id, false); toast('好啦，弄懂了！'); const box = ev.currentTarget.closest('.list'); box.replaceChildren(...stuckRows()); } }, '✓ 弄懂了'))));
@@ -1500,7 +1567,7 @@ export function errors() {
   };
   manageRows();
   mount(page('错题本', [
-    h('p', { class: 'note' }, `一共 ${list.length} 道，分成 ${entries.length} 类。点下面一类，就只练这一类；每次最多 10 题，会优先挑最久没练的。答对 2 次（要隔一天）就毕业；已经会了也能自己移出去。`),
+    h('p', { class: 'note' }, `一共 ${list.length} 道，分成 ${entries.length} 类。点下面一类，就只练这一类；每次最多 10 题，会优先挑最久没练的。答对 2 次（要隔一天）就毕业；标过「蒙的」的 🎲 题也在这里；已经会了也能自己移出去。`),
     reasonCard(u),
     h('button', { class: 'btn primary wide', onclick: () => start(list, '') }, '全部混着重做'),
     h('details', { class: 'mgmt', style: 'margin:10px 0', open: wrongManageOpen, ontoggle: (e) => { wrongManageOpen = e.target.open; } }, h('summary', {}, '🧹 我会了，自己移出去（点开逐题看）'), manage),

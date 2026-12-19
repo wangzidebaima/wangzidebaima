@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q4-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-read-b-A1",
+     "type": "choice",
+     "stem": "“胆”怎么读？",
+     "options": [
+      "dǎn",
+      "diū",
+      "duǒ",
+      "chǎn"
+     ],
+     "answer": "A",
+     "why": "“胆”读 dǎn（夜色）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A2",
+     "type": "choice",
+     "stem": "“低”怎么读？",
+     "options": [
+      "dī",
+      "dǎng",
+      "dǎn",
+      "dìng"
+     ],
+     "answer": "A",
+     "why": "“低”读 dī（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A3",
+     "type": "choice",
+     "stem": "“米”怎么读？",
+     "options": [
+      "mǐ",
+      "měi",
+      "mí",
+      "ma"
+     ],
+     "answer": "A",
+     "why": "“米”读 mǐ（端午粽）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A4",
+     "type": "choice",
+     "stem": "“勇”怎么读？",
+     "options": [
+      "ràng",
+      "yì",
+      "yǒng",
+      "zhǒng"
+     ],
+     "answer": "C",
+     "why": "“勇”读 yǒng（夜色）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A5",
+     "type": "choice",
+     "stem": "“举”怎么读？",
+     "options": [
+      "jǔ",
+      "jīng",
+      "jù",
+      "jué"
+     ],
+     "answer": "A",
+     "why": "“举”读 jǔ（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A6",
+     "type": "choice",
+     "stem": "“部”怎么读？",
+     "options": [
+      "bào",
+      "bù",
+      "bèi",
+      "bì"
+     ],
+     "answer": "B",
+     "why": "“部”读 bù（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A7",
+     "type": "choice",
+     "stem": "“再”怎么读？",
+     "options": [
+      "zhì",
+      "zài",
+      "zào",
+      "zhù"
+     ],
+     "answer": "B",
+     "why": "“再”读 zài（夜色）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A8",
+     "type": "choice",
+     "stem": "“支”怎么读？",
+     "options": [
+      "zǎo",
+      "zhāng",
+      "zhī",
+      "zěn"
+     ],
+     "answer": "C",
+     "why": "“支”读 zhī（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A9",
+     "type": "choice",
+     "stem": "“鲜”怎么读？",
+     "options": [
+      "zhuān",
+      "xiāo",
+      "biān",
+      "xiān"
+     ],
+     "answer": "D",
+     "why": "“鲜”读 xiān（端午粽）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-read-b-A10",
+     "type": "choice",
+     "stem": "“敢”怎么读？",
+     "options": [
+      "gēn",
+      "jiǎn",
+      "gǎn",
+      "mǎn"
+     ],
+     "answer": "C",
+     "why": "“敢”读 gǎn（夜色）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

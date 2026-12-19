@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q6-listen-c",
+ "kind": "cn",
+ "title": "听音选字（三）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-listen-c-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "牵",
+      "翅",
+      "首",
+      "淘"
+     ],
+     "answer": "B",
+     "why": "这个字是“翅”，读 chì（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "翅。翅。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "腰",
+      "汤",
+      "展",
+      "吗"
+     ],
+     "answer": "D",
+     "why": "这个字是“吗”，读 ma（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "吗。吗。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "扇",
+      "惜",
+      "浪",
+      "给"
+     ],
+     "answer": "B",
+     "why": "这个字是“惜”，读 xī（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "惜。惜。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "忙",
+      "泪",
+      "阴",
+      "蚊"
+     ],
+     "answer": "C",
+     "why": "这个字是“阴”，读 yīn（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "阴。阴。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "给",
+      "角",
+      "停",
+      "扇"
+     ],
+     "answer": "B",
+     "why": "这个字是“角”，读 jiǎo（古诗二首）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "角。角。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "蚊",
+      "吧",
+      "豆",
+      "坪"
+     ],
+     "answer": "C",
+     "why": "这个字是“豆”，读 dòu（语文园地六）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "豆。豆。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "淘",
+      "吧",
+      "篮",
+      "悄"
+     ],
+     "answer": "B",
+     "why": "这个字是“吧”，读 ba（要下雨了）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "吧。吧。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "浮",
+      "壳",
+      "荷",
+      "斗"
+     ],
+     "answer": "B",
+     "why": "这个字是“壳”，读 ké（浪花）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "壳。壳。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "娃",
+      "扇",
+      "织",
+      "面"
+     ],
+     "answer": "B",
+     "why": "这个字是“扇”，读 shàn（语文园地六）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "扇。扇。"
+    },
+    {
+     "id": "g1c-Q6-listen-c-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "膀",
+      "淘",
+      "珠",
+      "吗"
+     ],
+     "answer": "C",
+     "why": "这个字是“珠”，读 zhū（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "珠。珠。"
+    }
+   ]
+  }
+ ]
+}

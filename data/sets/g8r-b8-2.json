@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b8-2",
+ "kind": "reading",
+ "title": "My Dream Job",
+ "subtitle": "考点：职业与梦想 / 对比 / 观点",
+ "unit": "E8B8",
+ "passage": [
+  "When I was little, I wanted to be an astronaut because I thought flying in space looked cool. Later, I wanted to be a singer, then a football player. My dreams kept changing.",
+  "Last week, our class had a Career Day. A doctor, a firefighter and a software engineer came to talk about their work. The doctor said that she has to study for many years and that her job can be tiring, but she feels happy every time she helps a patient.",
+  "After listening to them, I understood that a good job is not only about money or fame. It is about doing something you enjoy that also helps other people. I have not decided yet, but I know I must work hard at school now."
+ ],
+ "vocab": "astronaut 宇航员 · career 职业 · firefighter 消防员 · engineer 工程师 · patient 病人 · fame 名声",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b8-2-A1",
+     "type": "choice",
+     "stem": "Why did the writer want to be an astronaut?",
+     "options": [
+      "Flying in space looked cool.",
+      "Space was close to home.",
+      "The pay was very high.",
+      "His father was one."
+     ],
+     "answer": "A",
+     "why": "flying in space looked cool.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-2-A2",
+     "type": "choice",
+     "stem": "Who came to the Career Day?",
+     "options": [
+      "A doctor, a firefighter and an engineer.",
+      "A singer, a farmer and a driver too.",
+      "A teacher, a cook and a pilot too.",
+      "A writer, a reporter and a clerk too."
+     ],
+     "answer": "A",
+     "why": "A doctor, a firefighter and a software engineer.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-2-A3",
+     "type": "choice",
+     "stem": "How does the doctor feel about her job?",
+     "options": [
+      "Happy when she helps patients.",
+      "Bored with all of her patients.",
+      "Angry about the very long hours.",
+      "Sorry about her years of study."
+     ],
+     "answer": "A",
+     "why": "happy every time she helps a patient.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-2-A4",
+     "type": "choice",
+     "stem": "What did the writer learn?",
+     "options": [
+      "A good job is more than money.",
+      "Money is the only goal.",
+      "Fame is the most important.",
+      "Jobs are all the same."
+     ],
+     "answer": "A",
+     "why": "not only about money or fame.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b8-2-B1",
+     "type": "tf",
+     "stem": "The writer’s dreams never changed.",
+     "answer": "F",
+     "why": "My dreams kept changing.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-2-B2",
+     "type": "tf",
+     "stem": "The writer has chosen a job already.",
+     "answer": "F",
+     "why": "I have not decided yet.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-2-B3",
+     "type": "tf",
+     "stem": "A good job should also help other people.",
+     "answer": "T",
+     "why": "also helps other people.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b8-2-C1",
+     "type": "fill",
+     "stem": "The class had a ____ Day last week.",
+     "answers": [
+      [
+       "Career"
+      ]
+     ],
+     "why": "Career Day.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-2-C2",
+     "type": "fill",
+     "stem": "The doctor studied for many ____.",
+     "answers": [
+      [
+       "years"
+      ]
+     ],
+     "why": "many years.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-2-C3",
+     "type": "fill",
+     "stem": "The writer must work hard at ____ now.",
+     "answers": [
+      [
+       "school"
+      ]
+     ],
+     "why": "at school now.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

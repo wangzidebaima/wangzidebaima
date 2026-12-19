@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b6-2",
+ "kind": "reading",
+ "title": "The Cooking Club",
+ "subtitle": "考点：社团活动 / 技能 / 感受",
+ "unit": "RB6",
+ "passage": [
+  "I joined the cooking club this term. We meet every Thursday afternoon in the school kitchen. Our teacher, Mrs. Wang, shows us how to make different dishes. Last week, we learned to make dumplings.",
+  "It was not easy. My dumplings looked like little boats, and some of them broke in the water. My friend Lily made beautiful ones, so she helped me. Mrs. Wang said, “Don’t worry. Everyone makes mistakes at first.” In the end, we ate the dumplings together, and they were delicious. Now I can cook some simple dishes at home for my parents."
+ ],
+ "vocab": "kitchen 厨房 · dish 菜肴 · dumpling 饺子 · mistake 错误 · delicious 美味的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b6-2-A1",
+     "type": "choice",
+     "stem": "When does the cooking club meet?",
+     "options": [
+      "Every Thursday afternoon.",
+      "Every Monday morning.",
+      "Every Saturday evening.",
+      "Every Tuesday noon."
+     ],
+     "answer": "A",
+     "why": "every Thursday afternoon.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-2-A2",
+     "type": "choice",
+     "stem": "What did they learn to make last week?",
+     "options": [
+      "Dumplings.",
+      "Noodles.",
+      "Cakes.",
+      "Soup."
+     ],
+     "answer": "A",
+     "why": "dumplings.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-2-A3",
+     "type": "choice",
+     "stem": "Who helped the writer?",
+     "options": [
+      "Lily.",
+      "Mrs. Wang.",
+      "His mother.",
+      "Anna."
+     ],
+     "answer": "A",
+     "why": "Lily made beautiful ones, so she helped me.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b6-2-A4",
+     "type": "choice",
+     "stem": "What can the writer do now?",
+     "options": [
+      "Cook simple dishes for his parents.",
+      "Make a big birthday cake for all.",
+      "Open a small restaurant in town.",
+      "Teach a cooking class at school."
+     ],
+     "answer": "A",
+     "why": "cook some simple dishes at home for my parents.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b6-2-B1",
+     "type": "tf",
+     "stem": "The writer’s dumplings looked beautiful.",
+     "answer": "F",
+     "why": "looked like little boats.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-2-B2",
+     "type": "tf",
+     "stem": "Mrs. Wang is the cooking teacher.",
+     "answer": "T",
+     "why": "Our teacher, Mrs. Wang.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-2-B3",
+     "type": "tf",
+     "stem": "They ate the dumplings together.",
+     "answer": "T",
+     "why": "ate the dumplings together.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b6-2-C1",
+     "type": "fill",
+     "stem": "The club meets in the school ____.",
+     "answers": [
+      [
+       "kitchen"
+      ]
+     ],
+     "why": "school kitchen.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-2-C2",
+     "type": "fill",
+     "stem": "Some dumplings ____ in the water.",
+     "answers": [
+      [
+       "broke"
+      ]
+     ],
+     "why": "broke in the water.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b6-2-C3",
+     "type": "fill",
+     "stem": "Everyone makes ____ at first.",
+     "answers": [
+      [
+       "mistakes"
+      ]
+     ],
+     "why": "makes mistakes.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

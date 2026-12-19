@@ -1,0 +1,157 @@
+{
+ "id": "g3r-u8-2",
+ "kind": "reading",
+ "title": "I Love My Mum",
+ "subtitle": "考点：家人 / 爱 / 感谢",
+ "unit": "E3U8",
+ "dialogue": [
+  {
+   "s": "Amy",
+   "t": "Today is Mother's Day."
+  },
+  {
+   "s": "Ben",
+   "t": "What do you do for your mum, Amy?"
+  },
+  {
+   "s": "Amy",
+   "t": "I make a card and give her a hug."
+  },
+  {
+   "s": "Ben",
+   "t": "That is nice. I wash the dishes."
+  },
+  {
+   "s": "Amy",
+   "t": "Your mum is happy, I think."
+  },
+  {
+   "s": "Ben",
+   "t": "Yes! I love my mum very much."
+  }
+ ],
+ "vocab": "today 今天 · Mother's Day 母亲节 · card 卡片 · hug 拥抱 · wash 洗 · dish 碟子 · love 爱",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u8-2-A1",
+     "type": "choice",
+     "stem": "What day is today?",
+     "options": [
+      "Teachers' Day.",
+      "Children's Day.",
+      "Mother's Day."
+     ],
+     "answer": "C",
+     "why": "Today is Mother's Day.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u8-2-A2",
+     "type": "choice",
+     "stem": "What does Amy give her mum?",
+     "options": [
+      "A hug.",
+      "A cake.",
+      "A toy."
+     ],
+     "answer": "A",
+     "why": "I make a card and give her a hug.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u8-2-A3",
+     "type": "choice",
+     "stem": "What does Ben do?",
+     "options": [
+      "Cooks dinner.",
+      "Washes the dishes.",
+      "Cleans the room."
+     ],
+     "answer": "B",
+     "why": "I wash the dishes.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u8-2-B1",
+     "type": "tf",
+     "stem": "Amy makes a card.",
+     "answer": "T",
+     "why": "I make a card.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-2-B2",
+     "type": "tf",
+     "stem": "Ben washes the car.",
+     "answer": "F",
+     "why": "He washes the dishes.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-2-B3",
+     "type": "tf",
+     "stem": "Ben loves his mum very much.",
+     "answer": "T",
+     "why": "I love my mum very much.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u8-2-C1",
+     "type": "fill",
+     "stem": "Today is ____ Day.",
+     "answers": [
+      [
+       "mother's",
+       "mothers"
+      ]
+     ],
+     "why": "Today is Mother's Day.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-2-C2",
+     "type": "fill",
+     "stem": "Amy gives her mum a ____.",
+     "answers": [
+      [
+       "hug"
+      ]
+     ],
+     "why": "give her a hug.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-2-C3",
+     "type": "fill",
+     "stem": "I ____ the dishes.",
+     "answers": [
+      [
+       "wash"
+      ]
+     ],
+     "why": "I wash the dishes.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

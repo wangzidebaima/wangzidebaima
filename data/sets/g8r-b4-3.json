@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b4-3",
+ "kind": "reading",
+ "title": "Robots in Our Homes",
+ "subtitle": "考点：科技与生活 / 观点 / 优缺点",
+ "unit": "E8B4",
+ "passage": [
+  "More and more families now have small robots at home. A cleaning robot can sweep the floor while you are at school. A smart speaker can play music, tell you the weather and even answer your questions.",
+  "These machines save us a lot of time. They are also very helpful for old people who live alone. For example, a robot can remind them to take medicine.",
+  "However, some experts worry that people may depend on machines too much. If children let robots do everything, they may lose chances to learn and to talk with others. So we should use technology wisely and keep a balance."
+ ],
+ "vocab": "sweep 打扫 · remind 提醒 · medicine 药 · depend on 依赖 · wisely 明智地 · balance 平衡",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b4-3-A1",
+     "type": "choice",
+     "stem": "What can a cleaning robot do?",
+     "options": [
+      "Sweep the floor.",
+      "Cook dinner.",
+      "Teach lessons.",
+      "Drive a car."
+     ],
+     "answer": "A",
+     "why": "sweep the floor.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-3-A2",
+     "type": "choice",
+     "stem": "How can robots help old people?",
+     "options": [
+      "They remind them to take medicine.",
+      "They take them to school each day.",
+      "They play football with them daily.",
+      "They write long letters for them."
+     ],
+     "answer": "A",
+     "why": "remind them to take medicine.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-3-A3",
+     "type": "choice",
+     "stem": "What do some experts worry about?",
+     "options": [
+      "People may depend on machines too much.",
+      "Robots are getting much too cheap.",
+      "Robots are moving around much too slowly.",
+      "Robots can no longer move around at all."
+     ],
+     "answer": "A",
+     "why": "depend on machines too much.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-3-A4",
+     "type": "choice",
+     "stem": "What is the writer’s advice?",
+     "options": [
+      "Use technology wisely.",
+      "Never use robots.",
+      "Buy more robots.",
+      "Break the machines."
+     ],
+     "answer": "A",
+     "why": "use technology wisely and keep a balance.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b4-3-B1",
+     "type": "tf",
+     "stem": "Robots save people a lot of time.",
+     "answer": "T",
+     "why": "save us a lot of time.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-3-B2",
+     "type": "tf",
+     "stem": "A smart speaker can tell the weather.",
+     "answer": "T",
+     "why": "tell you the weather.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-3-B3",
+     "type": "tf",
+     "stem": "All experts think robots are perfect.",
+     "answer": "F",
+     "why": "some experts worry.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b4-3-C1",
+     "type": "fill",
+     "stem": "A smart speaker can play ____.",
+     "answers": [
+      [
+       "music"
+      ]
+     ],
+     "why": "play music.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-3-C2",
+     "type": "fill",
+     "stem": "Old people who live ____ may need help.",
+     "answers": [
+      [
+       "alone"
+      ]
+     ],
+     "why": "live alone.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-3-C3",
+     "type": "fill",
+     "stem": "We should keep a ____ between machines and people.",
+     "answers": [
+      [
+       "balance"
+      ]
+     ],
+     "why": "keep a balance.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

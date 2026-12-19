@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b7-3",
+ "kind": "reading",
+ "title": "A Visit to the Zoo",
+ "subtitle": "考点：动物园 / 描写 / 感受",
+ "unit": "RB7",
+ "passage": [
+  "Yesterday was Sunday, so my class went to the city zoo. We went there by bus, and it took us forty minutes. At the gate, our teacher gave each of us a map.",
+  "First, we saw the monkeys. They jumped from tree to tree and made funny noises. Then we visited the elephants. They were so big, and one of them used its nose to drink water. My favourite animals were the giraffes. They were very tall and ate leaves from the tops of trees. We had lunch under a big tree at noon. In the afternoon, we watched a bird show. It was really great, and we came back home happily."
+ ],
+ "vocab": "zoo 动物园 · gate 大门 · monkey 猴子 · elephant 大象 · giraffe 长颈鹿 · noise 噪音",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b7-3-A1",
+     "type": "choice",
+     "stem": "How did the class go to the zoo?",
+     "options": [
+      "By bus.",
+      "By train.",
+      "By bike.",
+      "On foot."
+     ],
+     "answer": "A",
+     "why": "by bus.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-3-A2",
+     "type": "choice",
+     "stem": "How long did it take?",
+     "options": [
+      "Forty minutes.",
+      "Four minutes.",
+      "Four hours.",
+      "Fourteen minutes."
+     ],
+     "answer": "A",
+     "why": "forty minutes.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-3-A3",
+     "type": "choice",
+     "stem": "What was the writer’s favourite animal?",
+     "options": [
+      "The giraffe.",
+      "The monkey.",
+      "The elephant.",
+      "The bird."
+     ],
+     "answer": "A",
+     "why": "My favourite animals were the giraffes.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b7-3-A4",
+     "type": "choice",
+     "stem": "What did they do in the afternoon?",
+     "options": [
+      "Watched a bird show.",
+      "Had lunch under a tree.",
+      "Took the bus home.",
+      "Saw the monkeys."
+     ],
+     "answer": "A",
+     "why": "watched a bird show.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b7-3-B1",
+     "type": "tf",
+     "stem": "The teacher gave each student a map.",
+     "answer": "T",
+     "why": "gave each of us a map.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-3-B2",
+     "type": "tf",
+     "stem": "The monkeys sat still all the time.",
+     "answer": "F",
+     "why": "jumped from tree to tree.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-3-B3",
+     "type": "tf",
+     "stem": "They had lunch under a big tree.",
+     "answer": "T",
+     "why": "under a big tree.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b7-3-C1",
+     "type": "fill",
+     "stem": "The elephant used its ____ to drink water.",
+     "answers": [
+      [
+       "nose"
+      ]
+     ],
+     "why": "used its nose.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-3-C2",
+     "type": "fill",
+     "stem": "Giraffes ate leaves from the ____ of trees.",
+     "answers": [
+      [
+       "tops"
+      ]
+     ],
+     "why": "tops of trees.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b7-3-C3",
+     "type": "fill",
+     "stem": "Yesterday was ____.",
+     "answers": [
+      [
+       "Sunday"
+      ]
+     ],
+     "why": "Yesterday was Sunday.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

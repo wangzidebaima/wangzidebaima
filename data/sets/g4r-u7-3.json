@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u7-3",
+ "kind": "reading",
+ "title": "Don’t Be Late!",
+ "subtitle": "考点：迟到 / 时间 / 否定祈使",
+ "unit": "E4U7",
+ "passage": [
+  "Ben is late for class today. He gets up at seven o’clock, but he watches TV for a long time. At eight o’clock, he runs to school.",
+  "“Excuse me, Miss Green. I am sorry,” says Ben. Miss Green says, “Please sit down. Don’t be late again.” Ben says, “I will get up early tomorrow.”"
+ ],
+ "vocab": "late 迟到的 · sorry 抱歉的 · again 再一次 · early 早 · tomorrow 明天",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u7-3-A1",
+     "type": "choice",
+     "stem": "When does Ben get up?",
+     "options": [
+      "At seven o’clock.",
+      "At six o’clock.",
+      "At eight o’clock.",
+      "At nine o’clock."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“gets up at seven o’clock.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u7-3-A2",
+     "type": "choice",
+     "stem": "Why is Ben late?",
+     "options": [
+      "He watches TV for a long time.",
+      "He loses his bag.",
+      "He is sick today.",
+      "He helps his mum."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“watches TV for a long time.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u7-3-A3",
+     "type": "choice",
+     "stem": "What does Ben say to the teacher?",
+     "options": [
+      "I am sorry.",
+      "I am hungry.",
+      "I am ready.",
+      "I am tired."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“I am sorry.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u7-3-A4",
+     "type": "choice",
+     "stem": "What will Ben do tomorrow?",
+     "options": [
+      "Get up early.",
+      "Stay at home.",
+      "Watch more TV.",
+      "Run to the shop."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“get up early tomorrow.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u7-3-B1",
+     "type": "tf",
+     "stem": "Ben is on time today.",
+     "answer": "F",
+     "why": "短文中写道“Ben is late.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u7-3-B2",
+     "type": "tf",
+     "stem": "Miss Green is Ben’s teacher.",
+     "answer": "T",
+     "why": "短文中写道“Miss Green says.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u7-3-B3",
+     "type": "tf",
+     "stem": "Ben walks to school slowly.",
+     "answer": "F",
+     "why": "短文中写道“he runs to school.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u7-3-C1",
+     "type": "fill",
+     "stem": "Ben is ____ for class today.",
+     "answers": [
+      [
+       "late"
+      ]
+     ],
+     "why": "原文是“late for class.”，所以空里填 late。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u7-3-C2",
+     "type": "fill",
+     "stem": "At eight o’clock, he ____ to school.",
+     "answers": [
+      [
+       "runs"
+      ]
+     ],
+     "why": "原文是“runs to school.”，所以空里填 runs。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u7-3-C3",
+     "type": "fill",
+     "stem": "Miss Green says, “Don’t be late ____.”",
+     "answers": [
+      [
+       "again"
+      ]
+     ],
+     "why": "原文是“late again.”，所以空里填 again。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

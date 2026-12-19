@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b3-2",
+ "kind": "reading",
+ "title": "Paper Cutting",
+ "subtitle": "考点：民间艺术 / 细节理解 / 用途",
+ "unit": "E8B3",
+ "passage": [
+  "Paper cutting is a traditional Chinese art. It is more than two thousand years old. People use scissors or knives to cut pictures out of red paper.",
+  "Common patterns include flowers, animals and lucky words such as “福”. People often put paper cuttings on windows and doors during Spring Festival to bring good luck.",
+  "Some artists can cut very small and fine patterns. My grandmother can make a paper cutting of a whole village in just one afternoon. She is now teaching me how to do it."
+ ],
+ "vocab": "traditional 传统的 · scissors 剪刀 · pattern 图案 · lucky 幸运的 · fine 精细的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b3-2-A1",
+     "type": "choice",
+     "stem": "How old is paper cutting?",
+     "options": [
+      "More than two thousand years old.",
+      "About twenty years old or a bit more.",
+      "Only two hundred years old or so.",
+      "Less than ten years old at most."
+     ],
+     "answer": "A",
+     "why": "more than two thousand years old.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-2-A2",
+     "type": "choice",
+     "stem": "What colour of paper is often used?",
+     "options": [
+      "Red.",
+      "Blue.",
+      "Black.",
+      "Green."
+     ],
+     "answer": "A",
+     "why": "red paper.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-2-A3",
+     "type": "choice",
+     "stem": "Why do people put paper cuttings on windows?",
+     "options": [
+      "To bring good luck.",
+      "To keep out cold.",
+      "To hide the glass.",
+      "To save money."
+     ],
+     "answer": "A",
+     "why": "to bring good luck.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-2-A4",
+     "type": "choice",
+     "stem": "Who is teaching the writer?",
+     "options": [
+      "Her grandmother.",
+      "Her teacher.",
+      "Her mother.",
+      "An artist on TV."
+     ],
+     "answer": "A",
+     "why": "My grandmother ... teaching me.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b3-2-B1",
+     "type": "tf",
+     "stem": "Paper cutting is a modern art.",
+     "answer": "F",
+     "why": "a traditional Chinese art.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-2-B2",
+     "type": "tf",
+     "stem": "The writer’s grandmother can cut a village in an afternoon.",
+     "answer": "T",
+     "why": "a whole village in just one afternoon.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-2-B3",
+     "type": "tf",
+     "stem": "Paper cuttings are used during Spring Festival.",
+     "answer": "T",
+     "why": "during Spring Festival.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b3-2-C1",
+     "type": "fill",
+     "stem": "People cut pictures with scissors or ____.",
+     "answers": [
+      [
+       "knives"
+      ]
+     ],
+     "why": "scissors or knives.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-2-C2",
+     "type": "fill",
+     "stem": "A common lucky word is “____”.",
+     "answers": [
+      [
+       "福"
+      ]
+     ],
+     "why": "such as “福”.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-2-C3",
+     "type": "fill",
+     "stem": "Grandmother is ____ the writer how to do it.",
+     "answers": [
+      [
+       "teaching"
+      ]
+     ],
+     "why": "teaching me.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

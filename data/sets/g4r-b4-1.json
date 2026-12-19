@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b4-1",
+ "kind": "reading",
+ "title": "Making Breakfast",
+ "subtitle": "考点：做饭步骤 / 食物 / 顺序",
+ "unit": "E4B4",
+ "passage": [
+  "On Sunday morning, I make breakfast for my family. First, I boil two eggs for ten minutes. Then I cut some bread and put cheese on it. Next, I pour milk into four cups.",
+  "My father likes coffee, so I help him make it. Finally, I put everything on the table. My family says, “Wow, it’s delicious!” I feel very proud."
+ ],
+ "vocab": "boil 煮 · cheese 奶酪 · pour 倒 · coffee 咖啡 · delicious 美味的 · proud 自豪的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b4-1-A1",
+     "type": "choice",
+     "stem": "When does the writer make breakfast?",
+     "options": [
+      "On Sunday morning.",
+      "On Monday morning.",
+      "On Friday evening.",
+      "On Saturday night."
+     ],
+     "answer": "A",
+     "why": "On Sunday morning.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-1-A2",
+     "type": "choice",
+     "stem": "How long does he boil the eggs?",
+     "options": [
+      "Ten minutes.",
+      "Two minutes.",
+      "Twenty minutes.",
+      "One hour."
+     ],
+     "answer": "A",
+     "why": "ten minutes.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-1-A3",
+     "type": "choice",
+     "stem": "What does he put on the bread?",
+     "options": [
+      "Cheese.",
+      "Jam.",
+      "Fish.",
+      "Honey."
+     ],
+     "answer": "A",
+     "why": "put cheese on it.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-1-A4",
+     "type": "choice",
+     "stem": "How does the writer feel at last?",
+     "options": [
+      "Very proud.",
+      "Very tired.",
+      "Very angry.",
+      "Very sleepy."
+     ],
+     "answer": "A",
+     "why": "I feel very proud.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b4-1-B1",
+     "type": "tf",
+     "stem": "He pours milk into four cups.",
+     "answer": "T",
+     "why": "four cups.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-1-B2",
+     "type": "tf",
+     "stem": "His father likes tea.",
+     "answer": "F",
+     "why": "coffee.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-1-B3",
+     "type": "tf",
+     "stem": "The family thinks breakfast is delicious.",
+     "answer": "T",
+     "why": "delicious.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b4-1-C1",
+     "type": "fill",
+     "stem": "First, he boils two ____.",
+     "answers": [
+      [
+       "eggs"
+      ]
+     ],
+     "why": "boil two eggs.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-1-C2",
+     "type": "fill",
+     "stem": "He cuts some ____.",
+     "answers": [
+      [
+       "bread"
+      ]
+     ],
+     "why": "cut some bread.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-1-C3",
+     "type": "fill",
+     "stem": "At last, he puts everything on the ____.",
+     "answers": [
+      [
+       "table"
+      ]
+     ],
+     "why": "on the table.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

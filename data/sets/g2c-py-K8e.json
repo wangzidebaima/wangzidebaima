@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K8e",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K8e-A1",
+     "type": "choice",
+     "stem": "看拼音「cuàn」，是哪个字？",
+     "options": [
+      "柿",
+      "箭",
+      "窜",
+      "继"
+     ],
+     "answer": "C",
+     "why": "cuàn 就是“窜”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A2",
+     "type": "choice",
+     "stem": "看拼音「dì」，是哪个字？",
+     "options": [
+      "帝",
+      "窜",
+      "润",
+      "功"
+     ],
+     "answer": "A",
+     "why": "dì 就是“帝”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A3",
+     "type": "choice",
+     "stem": "看拼音「yuán」，是哪个字？",
+     "options": [
+      "垮",
+      "洪",
+      "源",
+      "疏"
+     ],
+     "answer": "C",
+     "why": "yuán 就是“源”（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A4",
+     "type": "choice",
+     "stem": "看拼音「àn」，是哪个字？",
+     "options": [
+      "铲",
+      "按",
+      "段",
+      "启"
+     ],
+     "answer": "B",
+     "why": "àn 就是“按”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A5",
+     "type": "choice",
+     "stem": "看拼音「qū」，是哪个字？",
+     "options": [
+      "翻",
+      "坟",
+      "断",
+      "驱"
+     ],
+     "answer": "D",
+     "why": "qū 就是“驱”（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A6",
+     "type": "choice",
+     "stem": "看拼音「lèi」，是哪个字？",
+     "options": [
+      "值",
+      "类",
+      "互",
+      "帽"
+     ],
+     "answer": "B",
+     "why": "lèi 就是“类”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A7",
+     "type": "choice",
+     "stem": "看拼音「shàn」，是哪个字？",
+     "options": [
+      "善",
+      "按",
+      "段",
+      "帽"
+     ],
+     "answer": "A",
+     "why": "shàn 就是“善”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A8",
+     "type": "choice",
+     "stem": "看拼音「rùn」，是哪个字？",
+     "options": [
+      "翻",
+      "箭",
+      "润",
+      "按"
+     ],
+     "answer": "C",
+     "why": "rùn 就是“润”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A9",
+     "type": "choice",
+     "stem": "看拼音「jù」，是哪个字？",
+     "options": [
+      "炬",
+      "润",
+      "替",
+      "设"
+     ],
+     "answer": "A",
+     "why": "jù 就是“炬”（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8e-A10",
+     "type": "choice",
+     "stem": "看拼音「duàn」，是哪个字？",
+     "options": [
+      "恢",
+      "断",
+      "坟",
+      "训"
+     ],
+     "answer": "B",
+     "why": "duàn 就是“断”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

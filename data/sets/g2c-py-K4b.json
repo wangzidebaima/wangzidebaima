@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K4b",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K4b-A1",
+     "type": "choice",
+     "stem": "“境”怎么读？",
+     "options": [
+      "jìng",
+      "jié",
+      "jīn",
+      "táng"
+     ],
+     "answer": "A",
+     "why": "“境”读 jìng（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A2",
+     "type": "choice",
+     "stem": "“坦”怎么读？",
+     "options": [
+      "kǎn",
+      "tīng",
+      "tǎn",
+      "téng"
+     ],
+     "answer": "C",
+     "why": "“坦”读 tǎn（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A3",
+     "type": "choice",
+     "stem": "“姨”怎么读？",
+     "options": [
+      "yōng",
+      "yí",
+      "yáo",
+      "yuán"
+     ],
+     "answer": "B",
+     "why": "“姨”读 yí（枫树上的喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A4",
+     "type": "choice",
+     "stem": "“郊”怎么读？",
+     "options": [
+      "jié",
+      "xiāo",
+      "jiàn",
+      "jiāo"
+     ],
+     "answer": "D",
+     "why": "“郊”读 jiāo（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A5",
+     "type": "choice",
+     "stem": "“求”怎么读？",
+     "options": [
+      "qiāng",
+      "qiǎo",
+      "qiú",
+      "qǐ"
+     ],
+     "answer": "C",
+     "why": "“求”读 qiú（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A6",
+     "type": "choice",
+     "stem": "“匹”怎么读？",
+     "options": [
+      "pái",
+      "pǐn",
+      "pǐ",
+      "péng"
+     ],
+     "answer": "C",
+     "why": "“匹”读 pǐ（一匹出色的马）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A7",
+     "type": "choice",
+     "stem": "“咛”怎么读？",
+     "options": [
+      "jiàng",
+      "gāng",
+      "sòng",
+      "níng"
+     ],
+     "answer": "D",
+     "why": "“咛”读 níng（彩色的梦）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A8",
+     "type": "choice",
+     "stem": "“懂”怎么读？",
+     "options": [
+      "dīng",
+      "dǒng",
+      "fāng",
+      "lìng"
+     ],
+     "answer": "B",
+     "why": "“懂”读 dǒng（枫树上的喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A9",
+     "type": "choice",
+     "stem": "“案”怎么读？",
+     "options": [
+      "shàn",
+      "àn",
+      "xiàn",
+      "xuàn"
+     ],
+     "answer": "B",
+     "why": "“案”读 àn（枫树上的喜鹊）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K4b-A10",
+     "type": "choice",
+     "stem": "“型”怎么读？",
+     "options": [
+      "tǒng",
+      "xíng",
+      "zhōng",
+      "fāng"
+     ],
+     "answer": "B",
+     "why": "“型”读 xíng（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

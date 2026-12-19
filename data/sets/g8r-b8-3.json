@@ -1,0 +1,154 @@
+{
+ "id": "g8r-b8-3",
+ "kind": "reading",
+ "title": "A Letter from a High School Student",
+ "subtitle": "考点：书信 / 建议 / 过渡期",
+ "unit": "E8B8",
+ "passage": [
+  "Dear Jenny,",
+  "You asked me what high school is like. To be honest, the first month was not easy. The classes are harder, and there is more homework. I also missed my old friends from junior school.",
+  "But things have become better. I joined the science club and made some new friends who love experiments as much as I do. My advice for you: don’t be afraid to ask teachers for help, and try to keep a regular timetable for sleeping and studying.",
+  "Remember that everyone feels nervous at the beginning. If you stay positive and keep working hard, you will soon find your place. Write back soon!",
+  "Best wishes, Tom"
+ ],
+ "vocab": "honest 诚实的 · junior 初级的 · experiment 实验 · advice 建议 · timetable 时间表 · positive 积极的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b8-3-A1",
+     "type": "choice",
+     "stem": "How did Tom feel in the first month?",
+     "options": [
+      "It was not easy for him.",
+      "It was perfect for him.",
+      "It was boring for him.",
+      "It was a holiday for him."
+     ],
+     "answer": "A",
+     "why": "the first month was not easy.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-3-A2",
+     "type": "choice",
+     "stem": "What club did Tom join?",
+     "options": [
+      "The science club.",
+      "The music club.",
+      "The drama club.",
+      "The chess club."
+     ],
+     "answer": "A",
+     "why": "the science club.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-3-A3",
+     "type": "choice",
+     "stem": "What does Tom advise Jenny to do?",
+     "options": [
+      "Ask teachers for help.",
+      "Hide her worries.",
+      "Skip hard classes.",
+      "Stay up late daily."
+     ],
+     "answer": "A",
+     "why": "ask teachers for help.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b8-3-A4",
+     "type": "choice",
+     "stem": "What is the letter mainly about?",
+     "options": [
+      "Advice for starting high school.",
+      "A trip to the sea with friends.",
+      "A new kind of food in town.",
+      "A sports match at the weekend."
+     ],
+     "answer": "A",
+     "why": "advice about high school.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b8-3-B1",
+     "type": "tf",
+     "stem": "Tom missed his old friends.",
+     "answer": "T",
+     "why": "missed my old friends.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-3-B2",
+     "type": "tf",
+     "stem": "Everyone feels nervous at the beginning.",
+     "answer": "T",
+     "why": "everyone feels nervous at the beginning.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-3-B3",
+     "type": "tf",
+     "stem": "Tom has made no new friends.",
+     "answer": "F",
+     "why": "made some new friends.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b8-3-C1",
+     "type": "fill",
+     "stem": "The classes are ____ and there is more homework.",
+     "answers": [
+      [
+       "harder"
+      ]
+     ],
+     "why": "The classes are harder.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-3-C2",
+     "type": "fill",
+     "stem": "Keep a regular ____ for sleeping and studying.",
+     "answers": [
+      [
+       "timetable"
+      ]
+     ],
+     "why": "a regular timetable.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b8-3-C3",
+     "type": "fill",
+     "stem": "Stay ____ and keep working hard.",
+     "answers": [
+      [
+       "positive"
+      ]
+     ],
+     "why": "stay positive.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

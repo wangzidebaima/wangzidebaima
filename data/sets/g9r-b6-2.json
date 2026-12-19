@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b6-2",
+ "kind": "reading",
+ "title": "Why Is the Sky Blue?",
+ "subtitle": "考点：科普说明 / 因果 / 解释",
+ "unit": "E9B6",
+ "passage": [
+  "On a clear day, the sky looks blue, and at sunset it turns red or orange. Why does the colour change? The answer lies in the way sunlight travels through the air.",
+  "Sunlight looks white, but it is really a mixture of many colours, from red to violet. When light enters the Earth’s air, it meets tiny gas particles. Blue light has a short wavelength, so it is scattered in all directions much more than red light. That is why we see blue from every part of the sky.",
+  "At sunset, the sun is low and its light has to pass through much more air before it reaches our eyes. Most of the blue light is scattered away on the way, and mainly red and orange light is left. This is why sunsets are so colourful."
+ ],
+ "vocab": "mixture 混合物 · violet 紫色 · particle 微粒 · wavelength 波长 · scatter 散射 · direction 方向",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b6-2-A1",
+     "type": "choice",
+     "stem": "What is sunlight really?",
+     "options": [
+      "A mixture of many colours.",
+      "Only a pure white colour.",
+      "Only a single blue light.",
+      "Only a single red light."
+     ],
+     "answer": "A",
+     "why": "a mixture of many colours.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b6-2-A2",
+     "type": "choice",
+     "stem": "Why do we see blue sky?",
+     "options": [
+      "Blue light is scattered more in the air.",
+      "The sea reflects its own colour up.",
+      "Blue light is the brightest light of all.",
+      "Clouds paint the whole sky a bright blue."
+     ],
+     "answer": "A",
+     "why": "scattered ... much more than red light.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b6-2-A3",
+     "type": "choice",
+     "stem": "Why is the sunset red or orange?",
+     "options": [
+      "Sunlight passes through more air.",
+      "The sun becomes much hotter then.",
+      "The sky gets much closer to us.",
+      "The clouds turn into red fire."
+     ],
+     "answer": "A",
+     "why": "pass through much more air.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b6-2-A4",
+     "type": "choice",
+     "stem": "What is left at sunset?",
+     "options": [
+      "Mainly red and orange light.",
+      "Mainly blue and green light.",
+      "Mainly white and black light.",
+      "Mainly violet and grey light."
+     ],
+     "answer": "A",
+     "why": "mainly red and orange light is left.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b6-2-B1",
+     "type": "tf",
+     "stem": "Sunlight is really a mixture of colours.",
+     "answer": "T",
+     "why": "a mixture of many colours.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b6-2-B2",
+     "type": "tf",
+     "stem": "Red light is scattered more than blue light.",
+     "answer": "F",
+     "why": "blue ... much more than red.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b6-2-B3",
+     "type": "tf",
+     "stem": "At sunset, the sun is low.",
+     "answer": "T",
+     "why": "the sun is low.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b6-2-C1",
+     "type": "fill",
+     "stem": "Blue light has a short ____.",
+     "answers": [
+      [
+       "wavelength"
+      ]
+     ],
+     "why": "short wavelength.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b6-2-C2",
+     "type": "fill",
+     "stem": "Light meets tiny gas ____.",
+     "answers": [
+      [
+       "particles"
+      ]
+     ],
+     "why": "gas particles.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b6-2-C3",
+     "type": "fill",
+     "stem": "Sunsets are very ____.",
+     "answers": [
+      [
+       "colourful"
+      ]
+     ],
+     "why": "so colourful.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

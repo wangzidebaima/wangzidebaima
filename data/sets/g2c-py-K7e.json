@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K7e",
+ "title": "看拼音选字（二）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K7e-A1",
+     "type": "choice",
+     "stem": "看拼音「wú」，是哪个字？",
+     "options": [
+      "帚",
+      "烂",
+      "蜈",
+      "竖"
+     ],
+     "answer": "C",
+     "why": "wú 就是“蜈”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A2",
+     "type": "choice",
+     "stem": "看拼音「biān」，是哪个字？",
+     "options": [
+      "璃",
+      "茵",
+      "编",
+      "换"
+     ],
+     "answer": "C",
+     "why": "biān 就是“编”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A3",
+     "type": "choice",
+     "stem": "看拼音「zhào」，是哪个字？",
+     "options": [
+      "纺",
+      "罩",
+      "茵",
+      "璃"
+     ],
+     "answer": "B",
+     "why": "zhào 就是“罩”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A4",
+     "type": "choice",
+     "stem": "看拼音「guī」，是哪个字？",
+     "options": [
+      "集",
+      "编",
+      "规",
+      "牌"
+     ],
+     "answer": "C",
+     "why": "guī 就是“规”（小毛虫）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A5",
+     "type": "choice",
+     "stem": "看拼音「pái」，是哪个字？",
+     "options": [
+      "编",
+      "罩",
+      "集",
+      "牌"
+     ],
+     "answer": "D",
+     "why": "pái 就是“牌”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A6",
+     "type": "choice",
+     "stem": "看拼音「jī」，是哪个字？",
+     "options": [
+      "泳",
+      "舞",
+      "罩",
+      "箕"
+     ],
+     "answer": "D",
+     "why": "jī 就是“箕”（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A7",
+     "type": "choice",
+     "stem": "看拼音「gù」，是哪个字？",
+     "options": [
+      "玻",
+      "砍",
+      "顾",
+      "另"
+     ],
+     "answer": "C",
+     "why": "gù 就是“顾”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A8",
+     "type": "choice",
+     "stem": "看拼音「cōng」，是哪个字？",
+     "options": [
+      "顾",
+      "茵",
+      "寂",
+      "匆"
+     ],
+     "answer": "D",
+     "why": "cōng 就是“匆”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A9",
+     "type": "choice",
+     "stem": "看拼音「pā」，是哪个字？",
+     "options": [
+      "纺",
+      "趴",
+      "寞",
+      "烦"
+     ],
+     "answer": "B",
+     "why": "pā 就是“趴”（蜘蛛开店）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K7e-A10",
+     "type": "choice",
+     "stem": "看拼音「làn」，是哪个字？",
+     "options": [
+      "璃",
+      "舞",
+      "换",
+      "烂"
+     ],
+     "answer": "D",
+     "why": "làn 就是“烂”（青蛙卖泥塘）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b3-1",
+ "kind": "reading",
+ "title": "The Dragon Boat Festival",
+ "subtitle": "考点：传统节日 / 习俗 / 来源",
+ "unit": "E8B3",
+ "passage": [
+  "The Dragon Boat Festival falls on the fifth day of the fifth lunar month. People celebrate it to remember Qu Yuan, a great poet of ancient China who loved his country.",
+  "On this day, people eat zongzi, which is made of sticky rice and wrapped in bamboo leaves. Many places also hold dragon boat races. Teams of strong men and women row long boats with a dragon head.",
+  "Today, the festival is celebrated not only in China but also in some other countries in Asia. In 2009, it was put on the UNESCO list of world cultural heritage."
+ ],
+ "vocab": "lunar 农历的 · ancient 古代的 · sticky rice 糯米 · row 划(船) · heritage 遗产",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b3-1-A1",
+     "type": "choice",
+     "stem": "When is the Dragon Boat Festival?",
+     "options": [
+      "On the fifth day of the fifth lunar month.",
+      "On the first day of the new year.",
+      "On the fifteenth day of the eighth month.",
+      "On the twenty-fifth day of December."
+     ],
+     "answer": "A",
+     "why": "fifth day of the fifth lunar month.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-1-A2",
+     "type": "choice",
+     "stem": "Who do people remember on this day?",
+     "options": [
+      "Qu Yuan.",
+      "Confucius.",
+      "Li Bai.",
+      "Lu Xun."
+     ],
+     "answer": "A",
+     "why": "Qu Yuan.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-1-A3",
+     "type": "choice",
+     "stem": "What is zongzi made of?",
+     "options": [
+      "Sticky rice.",
+      "Noodles.",
+      "Potatoes.",
+      "Corn."
+     ],
+     "answer": "A",
+     "why": "sticky rice wrapped in bamboo leaves.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b3-1-A4",
+     "type": "choice",
+     "stem": "What happened in 2009?",
+     "options": [
+      "The festival was put on a UNESCO list.",
+      "The first long boat race was held.",
+      "The great poet Qu Yuan was born.",
+      "The festival began in a foreign land."
+     ],
+     "answer": "A",
+     "why": "In 2009, it was put on the UNESCO list.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b3-1-B1",
+     "type": "tf",
+     "stem": "Qu Yuan was a poet.",
+     "answer": "T",
+     "why": "a great poet.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-1-B2",
+     "type": "tf",
+     "stem": "Only China celebrates this festival.",
+     "answer": "F",
+     "why": "also some other countries in Asia.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-1-B3",
+     "type": "tf",
+     "stem": "The long boats have a dragon head.",
+     "answer": "T",
+     "why": "with a dragon head.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b3-1-C1",
+     "type": "fill",
+     "stem": "Zongzi is wrapped in ____ leaves.",
+     "answers": [
+      [
+       "bamboo"
+      ]
+     ],
+     "why": "bamboo leaves.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-1-C2",
+     "type": "fill",
+     "stem": "People hold dragon boat ____.",
+     "answers": [
+      [
+       "races"
+      ]
+     ],
+     "why": "dragon boat races.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b3-1-C3",
+     "type": "fill",
+     "stem": "The festival is on the ____ day of the fifth lunar month.",
+     "answers": [
+      [
+       "fifth"
+      ]
+     ],
+     "why": "fifth day.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

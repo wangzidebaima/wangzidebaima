@@ -1,0 +1,151 @@
+{
+ "id": "g5r-b1-2",
+ "kind": "reading",
+ "title": "Our New Apartment",
+ "subtitle": "考点：搬家 / 房间描述 / 比较",
+ "unit": "E5B1",
+ "passage": [
+  "Last month, my family moved to a new apartment. It is on the tenth floor, so we take the lift every day. The new apartment is bigger than the old one. It has three bedrooms, a living room, a kitchen and two bathrooms.",
+  "My room is at the end of the hall. It has a big window, so it is brighter than my old room. I put my desk near the window and my bookshelf next to the door. From my window, I can see a small park and a river. My mother says the air is fresher here. I like my new home."
+ ],
+ "vocab": "apartment 公寓 · lift 电梯 · bathroom 浴室 · hall 走廊 · bright 明亮的 · fresh 新鲜的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-b1-2-A1",
+     "type": "choice",
+     "stem": "Which floor is the new apartment on?",
+     "options": [
+      "The tenth floor.",
+      "The second floor.",
+      "The twelfth floor.",
+      "The first floor."
+     ],
+     "answer": "A",
+     "why": "tenth floor.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-2-A2",
+     "type": "choice",
+     "stem": "How many bedrooms are there?",
+     "options": [
+      "Three.",
+      "Two.",
+      "Four.",
+      "One."
+     ],
+     "answer": "A",
+     "why": "three bedrooms.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-2-A3",
+     "type": "choice",
+     "stem": "Why is the writer’s room brighter?",
+     "options": [
+      "It has a big window.",
+      "It has a new lamp.",
+      "It is next to the kitchen.",
+      "It is on the ground floor."
+     ],
+     "answer": "A",
+     "why": "a big window, so it is brighter.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b1-2-A4",
+     "type": "choice",
+     "stem": "What can the writer see from the window?",
+     "options": [
+      "A small park and a river.",
+      "A school and a hospital.",
+      "A busy road and a mall.",
+      "A zoo and a lake."
+     ],
+     "answer": "A",
+     "why": "a small park and a river.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-b1-2-B1",
+     "type": "tf",
+     "stem": "The new apartment is smaller than the old one.",
+     "answer": "F",
+     "why": "bigger.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-2-B2",
+     "type": "tf",
+     "stem": "The family takes the lift every day.",
+     "answer": "T",
+     "why": "take the lift every day.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-2-B3",
+     "type": "tf",
+     "stem": "The writer likes the new home.",
+     "answer": "T",
+     "why": "I like my new home.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g5r-b1-2-C1",
+     "type": "fill",
+     "stem": "The apartment has a living room and a ____.",
+     "answers": [
+      [
+       "kitchen"
+      ]
+     ],
+     "why": "a kitchen.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-2-C2",
+     "type": "fill",
+     "stem": "The desk is near the ____.",
+     "answers": [
+      [
+       "window"
+      ]
+     ],
+     "why": "near the window.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b1-2-C3",
+     "type": "fill",
+     "stem": "The air is ____ here.",
+     "answers": [
+      [
+       "fresher"
+      ]
+     ],
+     "why": "fresher here.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

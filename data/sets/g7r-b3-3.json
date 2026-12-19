@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b3-3",
+ "kind": "reading",
+ "title": "A Lost Puppy",
+ "subtitle": "考点：事件叙述 / 顺序 / 品质",
+ "unit": "RB3",
+ "passage": [
+  "One cold evening, Lucy heard a small cry outside her door. She opened it and found a little brown puppy. It was wet and hungry, and it looked very afraid. Lucy took it into the house, dried it with a towel and gave it some milk.",
+  "The next day, Lucy put up a notice on the street: “Found: a brown puppy. Please call 555-0123.” Two days later, a boy called. The puppy was his dog, Max, and he had been looking for it for three days. “Thank you!” the boy said happily. Lucy was glad too, but she was a little sad to say goodbye."
+ ],
+ "vocab": "puppy 小狗 · wet 湿的 · towel 毛巾 · notice 告示 · glad 高兴的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b3-3-A1",
+     "type": "choice",
+     "stem": "What did Lucy find outside her door?",
+     "options": [
+      "A little brown puppy.",
+      "A small white cat.",
+      "A big black dog.",
+      "A tiny yellow bird."
+     ],
+     "answer": "A",
+     "why": "a little brown puppy.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b3-3-A2",
+     "type": "choice",
+     "stem": "What did Lucy give the puppy?",
+     "options": [
+      "Some milk.",
+      "Some bread.",
+      "Some meat.",
+      "Some juice."
+     ],
+     "answer": "A",
+     "why": "some milk.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b3-3-A3",
+     "type": "choice",
+     "stem": "What did Lucy put up on the street?",
+     "options": [
+      "A notice.",
+      "A map.",
+      "A photo.",
+      "A toy."
+     ],
+     "answer": "A",
+     "why": "a notice.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b3-3-A4",
+     "type": "choice",
+     "stem": "Who was the puppy’s owner?",
+     "options": [
+      "A boy.",
+      "A girl.",
+      "An old man.",
+      "A woman."
+     ],
+     "answer": "A",
+     "why": "a boy called.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b3-3-B1",
+     "type": "tf",
+     "stem": "The puppy was dry and happy at first.",
+     "answer": "F",
+     "why": "wet and hungry.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b3-3-B2",
+     "type": "tf",
+     "stem": "The boy looked for his dog for three days.",
+     "answer": "T",
+     "why": "for three days.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b3-3-B3",
+     "type": "tf",
+     "stem": "Lucy was a little sad to say goodbye.",
+     "answer": "T",
+     "why": "a little sad.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b3-3-C1",
+     "type": "fill",
+     "stem": "The puppy’s name is ____.",
+     "answers": [
+      [
+       "Max"
+      ]
+     ],
+     "why": "Max.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b3-3-C2",
+     "type": "fill",
+     "stem": "Lucy dried it with a ____.",
+     "answers": [
+      [
+       "towel"
+      ]
+     ],
+     "why": "with a towel.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b3-3-C3",
+     "type": "fill",
+     "stem": "One cold ____ she heard a cry.",
+     "answers": [
+      [
+       "evening"
+      ]
+     ],
+     "why": "One cold evening.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

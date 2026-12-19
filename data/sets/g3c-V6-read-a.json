@@ -1,0 +1,157 @@
+{
+ "id": "g3c-V6-read-a",
+ "kind": "cn",
+ "title": "看字选拼音（一）",
+ "subtitle": "生字认读，选出正确的拼音",
+ "unit": "V6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3c-V6-read-a-A1",
+     "type": "choice",
+     "stem": "“歉”怎么读？",
+     "options": [
+      "juàn",
+      "qián",
+      "qiàn",
+      "xiàn"
+     ],
+     "answer": "C",
+     "why": "“歉”读 qiàn（我不能失信）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A2",
+     "type": "choice",
+     "stem": "“屿”怎么读？",
+     "options": [
+      "yàng",
+      "yǔ",
+      "yíng",
+      "yóu"
+     ],
+     "answer": "B",
+     "why": "“屿”读 yǔ（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A3",
+     "type": "choice",
+     "stem": "“婴”怎么读？",
+     "options": [
+      "yì",
+      "yīng",
+      "zhàng",
+      "zòng"
+     ],
+     "answer": "B",
+     "why": "“婴”读 yīng（肥皂泡）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A4",
+     "type": "choice",
+     "stem": "“碎”怎么读？",
+     "options": [
+      "sǎng",
+      "huì",
+      "suì",
+      "shuò"
+     ],
+     "answer": "C",
+     "why": "“碎”读 suì（童年的水墨画）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A5",
+     "type": "choice",
+     "stem": "“诺”怎么读？",
+     "options": [
+      "nǎo",
+      "nì",
+      "nuò",
+      "shuò"
+     ],
+     "answer": "C",
+     "why": "“诺”读 nuò（我不能失信）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A6",
+     "type": "choice",
+     "stem": "“舰”怎么读？",
+     "options": [
+      "diàn",
+      "jiàn",
+      "jiā",
+      "jiǎo"
+     ],
+     "answer": "B",
+     "why": "“舰”读 jiàn（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A7",
+     "type": "choice",
+     "stem": "“耀”怎么读？",
+     "options": [
+      "yāo",
+      "yào",
+      "yíng",
+      "yuè"
+     ],
+     "answer": "B",
+     "why": "“耀”读 yào（我不能失信）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A8",
+     "type": "choice",
+     "stem": "“巅”怎么读？",
+     "options": [
+      "diāo",
+      "diàn",
+      "diān",
+      "diē"
+     ],
+     "answer": "C",
+     "why": "“巅”读 diān（肥皂泡）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A9",
+     "type": "choice",
+     "stem": "“婉”怎么读？",
+     "options": [
+      "wǎn",
+      "rǎn",
+      "wù",
+      "jiǎn"
+     ],
+     "answer": "A",
+     "why": "“婉”读 wǎn（灰雀）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-a-A10",
+     "type": "choice",
+     "stem": "“溶”怎么读？",
+     "options": [
+      "róng",
+      "jiàng",
+      "yàng",
+      "líng"
+     ],
+     "answer": "A",
+     "why": "“溶”读 róng（肥皂泡）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

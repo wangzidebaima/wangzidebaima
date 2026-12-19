@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K3c",
+ "title": "看字选拼音（三）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K3",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K3c-A1",
+     "type": "choice",
+     "stem": "“邦”怎么读？",
+     "options": [
+      "bàn",
+      "bāng",
+      "jiàng",
+      "sòng"
+     ],
+     "answer": "B",
+     "why": "“邦”读 bāng（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A2",
+     "type": "choice",
+     "stem": "“腻”怎么读？",
+     "options": [
+      "nóng",
+      "níng",
+      "nì",
+      "nǔ"
+     ],
+     "answer": "C",
+     "why": "“腻”读 nì（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A3",
+     "type": "choice",
+     "stem": "“宵”怎么读？",
+     "options": [
+      "diāo",
+      "xiāo",
+      "xuàn",
+      "jiāo"
+     ],
+     "answer": "B",
+     "why": "“宵”读 xiāo（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A4",
+     "type": "choice",
+     "stem": "“峡”怎么读？",
+     "options": [
+      "xiàng",
+      "xiǎng",
+      "xiǎo",
+      "xiá"
+     ],
+     "answer": "D",
+     "why": "“峡”读 xiá（神州谣）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A5",
+     "type": "choice",
+     "stem": "“统”怎么读？",
+     "options": [
+      "xiāng",
+      "míng",
+      "tǒng",
+      "pèng"
+     ],
+     "answer": "C",
+     "why": "“统”读 tǒng（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A6",
+     "type": "choice",
+     "stem": "“耸”怎么读？",
+     "options": [
+      "sǒng",
+      "chéng",
+      "yǒng",
+      "níng"
+     ],
+     "answer": "A",
+     "why": "“耸”读 sǒng（神州谣）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A7",
+     "type": "choice",
+     "stem": "“津”怎么读？",
+     "options": [
+      "jīn",
+      "jù",
+      "jǐn",
+      "jīng"
+     ],
+     "answer": "A",
+     "why": "“津”读 jīn（语文园地三）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A8",
+     "type": "choice",
+     "stem": "“易”怎么读？",
+     "options": [
+      "yá",
+      "yì",
+      "yīn",
+      "yíng"
+     ],
+     "answer": "B",
+     "why": "“易”读 yì（“贝”的故事）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A9",
+     "type": "choice",
+     "stem": "“菊”怎么读？",
+     "options": [
+      "jù",
+      "jú",
+      "jiàng",
+      "jiǎn"
+     ],
+     "answer": "B",
+     "why": "“菊”读 jú（传统节日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K3c-A10",
+     "type": "choice",
+     "stem": "“损”怎么读？",
+     "options": [
+      "shù",
+      "sǔn",
+      "sòng",
+      "shí"
+     ],
+     "answer": "B",
+     "why": "“损”读 sǔn（“贝”的故事）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u10-2",
+ "kind": "reading",
+ "title": "A Healthy Lunch",
+ "subtitle": "考点：健康饮食 / vegetables / fruit",
+ "unit": "E3U10",
+ "dialogue": [
+  {
+   "s": "Ben",
+   "t": "What is in your lunch box, Lily?"
+  },
+  {
+   "s": "Lily",
+   "t": "I have rice, fish and some green vegetables."
+  },
+  {
+   "s": "Ben",
+   "t": "I have a hamburger and French fries."
+  },
+  {
+   "s": "Lily",
+   "t": "That is not healthy. Try some vegetables, Ben."
+  },
+  {
+   "s": "Ben",
+   "t": "OK. Can I have your carrots?"
+  },
+  {
+   "s": "Lily",
+   "t": "Sure. Eat more vegetables and fruit every day."
+  }
+ ],
+ "vocab": "lunch 午餐 · rice 米饭 · fish 鱼 · vegetable 蔬菜 · hamburger 汉堡 · healthy 健康的 · carrot 胡萝卜",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u10-2-A1",
+     "type": "choice",
+     "stem": "What does Lily have for lunch?",
+     "options": [
+      "Rice, fish and vegetables.",
+      "A hamburger and a cake.",
+      "Noodles and some eggs."
+     ],
+     "answer": "A",
+     "why": "I have rice, fish and some green vegetables.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u10-2-A2",
+     "type": "choice",
+     "stem": "What does Ben have?",
+     "options": [
+      "Rice and fish.",
+      "A hamburger and fries.",
+      "Fruit and some milk."
+     ],
+     "answer": "B",
+     "why": "I have a hamburger and French fries.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u10-2-A3",
+     "type": "choice",
+     "stem": "What does Ben want?",
+     "options": [
+      "Lily's fish.",
+      "Lily's rice.",
+      "Lily's carrots."
+     ],
+     "answer": "C",
+     "why": "Can I have your carrots?",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u10-2-B1",
+     "type": "tf",
+     "stem": "Lily's lunch is healthy.",
+     "answer": "T",
+     "why": "Lily eats rice, fish and vegetables.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-2-B2",
+     "type": "tf",
+     "stem": "Ben has rice and fish.",
+     "answer": "F",
+     "why": "Ben has a hamburger and fries.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-2-B3",
+     "type": "tf",
+     "stem": "Lily says \"Eat more vegetables and fruit\".",
+     "answer": "T",
+     "why": "Eat more vegetables and fruit every day.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u10-2-C1",
+     "type": "fill",
+     "stem": "I have rice, fish and ____ vegetables.",
+     "answers": [
+      [
+       "green"
+      ]
+     ],
+     "why": "some green vegetables",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-2-C2",
+     "type": "fill",
+     "stem": "That is not ____.",
+     "answers": [
+      [
+       "healthy"
+      ]
+     ],
+     "why": "That is not healthy.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-2-C3",
+     "type": "fill",
+     "stem": "Can I have your ____?",
+     "answers": [
+      [
+       "carrots"
+      ]
+     ],
+     "why": "Can I have your carrots?",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

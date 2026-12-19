@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b4-3",
+ "kind": "reading",
+ "title": "Learning a Foreign Language",
+ "subtitle": "考点：语言学习 / 建议 / 益处",
+ "unit": "E9B4",
+ "passage": [
+  "Learning a second language is not only about words and grammar. It also opens a door to another culture. When you can read a country’s newspapers or talk with its people, you start to see the world through their eyes.",
+  "Research shows that people who speak two languages are often better at focusing and solving problems. They may also protect their brains from ageing. Besides, being able to speak a foreign language can help you find better jobs in the future.",
+  "To learn well, you do not have to live abroad. Listen to songs and watch films in the language, make friends online and speak as much as you can, even if you make mistakes. Every time you try, you move one step closer to your goal."
+ ],
+ "vocab": "grammar 语法 · culture 文化 · research 研究 · focus 集中注意力 · ageing 衰老 · abroad 在国外",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b4-3-A1",
+     "type": "choice",
+     "stem": "What does a second language open?",
+     "options": [
+      "A door to another culture.",
+      "A window in a new house.",
+      "A shop in a foreign land.",
+      "A gate to a quiet park."
+     ],
+     "answer": "A",
+     "why": "opens a door to another culture.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-3-A2",
+     "type": "choice",
+     "stem": "What are bilingual people often better at?",
+     "options": [
+      "Focusing and solving problems.",
+      "Running and jumping high.",
+      "Singing and dancing well.",
+      "Drawing and writing poems."
+     ],
+     "answer": "A",
+     "why": "focusing and solving problems.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-3-A3",
+     "type": "choice",
+     "stem": "Do we have to live abroad to learn well?",
+     "options": [
+      "No, we can study at home.",
+      "Yes, we must move away.",
+      "Yes, we need a teacher.",
+      "No, we should not try."
+     ],
+     "answer": "A",
+     "why": "do not have to live abroad.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b4-3-A4",
+     "type": "choice",
+     "stem": "What is the writer’s advice about mistakes?",
+     "options": [
+      "Speak as much as you can anyway.",
+      "Never speak until you are perfect.",
+      "Hide whenever you make errors.",
+      "Give up when you feel very shy."
+     ],
+     "answer": "A",
+     "why": "speak as much as you can, even if you make mistakes.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b4-3-B1",
+     "type": "tf",
+     "stem": "A foreign language may help you find better jobs.",
+     "answer": "T",
+     "why": "find better jobs.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-3-B2",
+     "type": "tf",
+     "stem": "Learning a language is only about grammar.",
+     "answer": "F",
+     "why": "not only about words and grammar.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-3-B3",
+     "type": "tf",
+     "stem": "Watching films in the language can help.",
+     "answer": "T",
+     "why": "watch films in the language.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b4-3-C1",
+     "type": "fill",
+     "stem": "You see the world through their ____.",
+     "answers": [
+      [
+       "eyes"
+      ]
+     ],
+     "why": "through their eyes.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-3-C2",
+     "type": "fill",
+     "stem": "Bilingual people may protect their ____ from ageing.",
+     "answers": [
+      [
+       "brains"
+      ]
+     ],
+     "why": "protect their brains.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b4-3-C3",
+     "type": "fill",
+     "stem": "You can make friends ____.",
+     "answers": [
+      [
+       "online"
+      ]
+     ],
+     "why": "make friends online.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

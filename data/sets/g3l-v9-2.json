@@ -1,0 +1,112 @@
+{
+ "id": "g3l-v9-2",
+ "kind": "listening",
+ "title": "In My Bag",
+ "subtitle": "对话",
+ "unit": "E3U9",
+ "speakers": {
+  "Ben": "c1",
+  "Lily": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Ben",
+   "t": "What do you have in your bag, Lily?"
+  },
+  {
+   "s": "Lily",
+   "t": "I have two pencils, a pen and a book."
+  },
+  {
+   "s": "Ben",
+   "t": "I have some paper, too."
+  },
+  {
+   "s": "Lily",
+   "t": "What are these? Are they your books?"
+  },
+  {
+   "s": "Ben",
+   "t": "No, they aren't. They're my pictures."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v9-2-A1",
+     "type": "choice",
+     "stem": "How many pencils does Lily have?",
+     "options": [
+      "One.",
+      "Three.",
+      "Two."
+     ],
+     "answer": "C",
+     "why": "I have two pencils, a pen and a book.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-2-A2",
+     "type": "choice",
+     "stem": "What else does Ben have?",
+     "options": [
+      "Some paper.",
+      "A ruler.",
+      "An eraser."
+     ],
+     "answer": "A",
+     "why": "I have some paper, too.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-2-A3",
+     "type": "choice",
+     "stem": "What are \"these\"?",
+     "options": [
+      "Lily's books.",
+      "Ben's pictures.",
+      "Ben's books."
+     ],
+     "answer": "B",
+     "why": "They're my pictures.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v9-2-B1",
+     "type": "fill",
+     "stem": "Lily has two ____.",
+     "answers": [
+      [
+       "pencils"
+      ]
+     ],
+     "why": "I have two pencils, a pen and a book.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-2-B2",
+     "type": "fill",
+     "stem": "They're Ben's ____.",
+     "answers": [
+      [
+       "pictures"
+      ]
+     ],
+     "why": "They're my pictures.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

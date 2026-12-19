@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q1-pin-a",
+ "kind": "cn",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-pin-a-A1",
+     "type": "choice",
+     "stem": "看拼音「yǎn」，是哪个字？",
+     "options": [
+      "护",
+      "古",
+      "怕",
+      "眼"
+     ],
+     "answer": "D",
+     "why": "yǎn 就是“眼”（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A2",
+     "type": "choice",
+     "stem": "看拼音「rù」，是哪个字？",
+     "options": [
+      "保",
+      "吹",
+      "合",
+      "入"
+     ],
+     "answer": "D",
+     "why": "rù 就是“入”（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A3",
+     "type": "choice",
+     "stem": "看拼音「dòng」，是哪个字？",
+     "options": [
+      "李",
+      "欢",
+      "霜",
+      "动"
+     ],
+     "answer": "D",
+     "why": "dòng 就是“动”（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A4",
+     "type": "choice",
+     "stem": "看拼音「luò」，是哪个字？",
+     "options": [
+      "落",
+      "弓",
+      "令",
+      "张"
+     ],
+     "answer": "A",
+     "why": "luò 就是“落”（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A5",
+     "type": "choice",
+     "stem": "看拼音「shuāng」，是哪个字？",
+     "options": [
+      "让",
+      "霜",
+      "图",
+      "令"
+     ],
+     "answer": "B",
+     "why": "shuāng 就是“霜”（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A6",
+     "type": "choice",
+     "stem": "看拼音「lǐ」，是哪个字？",
+     "options": [
+      "计",
+      "万",
+      "算",
+      "李"
+     ],
+     "answer": "D",
+     "why": "lǐ 就是“李”（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A7",
+     "type": "choice",
+     "stem": "看拼音「liáng」，是哪个字？",
+     "options": [
+      "胡",
+      "形",
+      "边",
+      "凉"
+     ],
+     "answer": "D",
+     "why": "liáng 就是“凉”（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A8",
+     "type": "choice",
+     "stem": "看拼音「zǔ」，是哪个字？",
+     "options": [
+      "形",
+      "情",
+      "团",
+      "组"
+     ],
+     "answer": "D",
+     "why": "zǔ 就是“组”（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A9",
+     "type": "choice",
+     "stem": "看拼音「chuī」，是哪个字？",
+     "options": [
+      "吹",
+      "团",
+      "晴",
+      "河"
+     ],
+     "answer": "A",
+     "why": "chuī 就是“吹”（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-pin-a-A10",
+     "type": "choice",
+     "stem": "看拼音「kǎ」，是哪个字？",
+     "options": [
+      "卡",
+      "吹",
+      "攻",
+      "图"
+     ],
+     "answer": "A",
+     "why": "kǎ 就是“卡”（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

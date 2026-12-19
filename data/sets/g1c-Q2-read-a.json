@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q2-read-a",
+ "kind": "cn",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-read-a-A1",
+     "type": "choice",
+     "stem": "“住”怎么读？",
+     "options": [
+      "zài",
+      "zhù",
+      "zǔ",
+      "zhū"
+     ],
+     "answer": "B",
+     "why": "“住”读 zhù（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A2",
+     "type": "choice",
+     "stem": "“洁”怎么读？",
+     "options": [
+      "jié",
+      "jiǎng",
+      "jì",
+      "jǐ"
+     ],
+     "answer": "A",
+     "why": "“洁”读 jié（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A3",
+     "type": "choice",
+     "stem": "“座”怎么读？",
+     "options": [
+      "zuò",
+      "zhāi",
+      "zhēn",
+      "zòng"
+     ],
+     "answer": "A",
+     "why": "“座”读 zuò（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A4",
+     "type": "choice",
+     "stem": "“安”怎么读？",
+     "options": [
+      "ān",
+      "duān",
+      "a",
+      "huān"
+     ],
+     "answer": "A",
+     "why": "“安”读 ān（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A5",
+     "type": "choice",
+     "stem": "“席”怎么读？",
+     "options": [
+      "xiá",
+      "xìng",
+      "xì",
+      "xí"
+     ],
+     "answer": "D",
+     "why": "“席”读 xí（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A6",
+     "type": "choice",
+     "stem": "“丽”怎么读？",
+     "options": [
+      "lì",
+      "làng",
+      "lián",
+      "luò"
+     ],
+     "answer": "A",
+     "why": "“丽”读 lì（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A7",
+     "type": "choice",
+     "stem": "“产”怎么读？",
+     "options": [
+      "gǎn",
+      "cáng",
+      "chǎn",
+      "chǎng"
+     ],
+     "answer": "C",
+     "why": "“产”读 chǎn（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A8",
+     "type": "choice",
+     "stem": "“战”怎么读？",
+     "options": [
+      "zǒng",
+      "zhōng",
+      "zhàn",
+      "zòng"
+     ],
+     "answer": "C",
+     "why": "“战”读 zhàn（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A9",
+     "type": "choice",
+     "stem": "“诉”怎么读？",
+     "options": [
+      "sù",
+      "sūn",
+      "shǔ",
+      "sī"
+     ],
+     "answer": "A",
+     "why": "“诉”读 sù（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-read-a-A10",
+     "type": "choice",
+     "stem": "“宽”怎么读？",
+     "options": [
+      "kuān",
+      "quān",
+      "kǎ",
+      "qiān"
+     ],
+     "answer": "A",
+     "why": "“宽”读 kuān（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

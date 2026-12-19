@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q4-listen-c",
+ "kind": "cn",
+ "title": "听音选字（三）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-listen-c-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "煮",
+      "窗",
+      "电",
+      "甜"
+     ],
+     "answer": "D",
+     "why": "这个字是“甜”，读 tián（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "甜。甜。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "乱",
+      "讲",
+      "端",
+      "低"
+     ],
+     "answer": "A",
+     "why": "这个字是“乱”，读 luàn（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "乱。乱。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "端",
+      "睡",
+      "煮",
+      "被"
+     ],
+     "answer": "C",
+     "why": "这个字是“煮”，读 zhǔ（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "煮。煮。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "甜",
+      "裤",
+      "粽",
+      "勇"
+     ],
+     "answer": "B",
+     "why": "这个字是“裤”，读 kù（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "裤。裤。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "故",
+      "甜",
+      "电",
+      "煮"
+     ],
+     "answer": "C",
+     "why": "这个字是“电”，读 diàn（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "电。电。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "乱",
+      "支",
+      "鲜",
+      "盼"
+     ],
+     "answer": "D",
+     "why": "这个字是“盼”，读 pàn（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "盼。盼。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "睡",
+      "讲",
+      "册",
+      "思"
+     ],
+     "answer": "A",
+     "why": "这个字是“睡”，读 shuì（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "睡。睡。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "分",
+      "被",
+      "低",
+      "机"
+     ],
+     "answer": "A",
+     "why": "这个字是“分”，读 fēn（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "分。分。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "疑",
+      "册",
+      "节",
+      "窗"
+     ],
+     "answer": "C",
+     "why": "这个字是“节”，读 jié（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "节。节。"
+    },
+    {
+     "id": "g1c-Q4-listen-c-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "粽",
+      "台",
+      "低",
+      "再"
+     ],
+     "answer": "C",
+     "why": "这个字是“低”，读 dī（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "低。低。"
+    }
+   ]
+  }
+ ]
+}

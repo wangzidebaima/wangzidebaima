@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q4-pin-c",
+ "kind": "cn",
+ "title": "看拼音选字（三）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-pin-c-A1",
+     "type": "choice",
+     "stem": "看拼音「sī」，是哪个字？",
+     "options": [
+      "鲜",
+      "低",
+      "拉",
+      "思"
+     ],
+     "answer": "D",
+     "why": "sī 就是“思”（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A2",
+     "type": "choice",
+     "stem": "看拼音「bù」，是哪个字？",
+     "options": [
+      "胆",
+      "思",
+      "勇",
+      "部"
+     ],
+     "answer": "D",
+     "why": "bù 就是“部”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A3",
+     "type": "choice",
+     "stem": "看拼音「tái」，是哪个字？",
+     "options": [
+      "台",
+      "甜",
+      "勇",
+      "拉"
+     ],
+     "answer": "A",
+     "why": "tái 就是“台”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A4",
+     "type": "choice",
+     "stem": "看拼音「dī」，是哪个字？",
+     "options": [
+      "煮",
+      "勇",
+      "低",
+      "鲜"
+     ],
+     "answer": "C",
+     "why": "dī 就是“低”（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A5",
+     "type": "choice",
+     "stem": "看拼音「yí」，是哪个字？",
+     "options": [
+      "睡",
+      "疑",
+      "讲",
+      "望"
+     ],
+     "answer": "B",
+     "why": "yí 就是“疑”（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A6",
+     "type": "choice",
+     "stem": "看拼音「cè」，是哪个字？",
+     "options": [
+      "册",
+      "甜",
+      "窗",
+      "裤"
+     ],
+     "answer": "A",
+     "why": "cè 就是“册”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A7",
+     "type": "choice",
+     "stem": "看拼音「bèi」，是哪个字？",
+     "options": [
+      "睡",
+      "胆",
+      "被",
+      "台"
+     ],
+     "answer": "C",
+     "why": "bèi 就是“被”（语文园地四）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A8",
+     "type": "choice",
+     "stem": "看拼音「zài」，是哪个字？",
+     "options": [
+      "睡",
+      "台",
+      "盼",
+      "再"
+     ],
+     "answer": "D",
+     "why": "zài 就是“再”（夜色）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A9",
+     "type": "choice",
+     "stem": "看拼音「gù」，是哪个字？",
+     "options": [
+      "节",
+      "举",
+      "台",
+      "故"
+     ],
+     "answer": "D",
+     "why": "gù 就是“故”（静夜思）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q4-pin-c-A10",
+     "type": "choice",
+     "stem": "看拼音「zòng」，是哪个字？",
+     "options": [
+      "节",
+      "粽",
+      "部",
+      "枣"
+     ],
+     "answer": "B",
+     "why": "zòng 就是“粽”（端午粽）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

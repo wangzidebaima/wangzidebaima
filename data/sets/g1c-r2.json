@@ -1,0 +1,77 @@
+{
+ "id": "g1c-r2",
+ "kind": "reading",
+ "title": "小花猫和小鱼",
+ "subtitle": "阅读·小故事",
+ "unit": "R1",
+ "mk": "cnread",
+ "passage": [
+  "小花猫在河边玩。",
+  "河里有一条红红的小鱼。",
+  "小花猫说：“小鱼，我们做朋友吧！”",
+  "小鱼笑着说：“好呀！”"
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-r2-A1",
+     "type": "choice",
+     "stem": "小鱼是什么颜色的？",
+     "options": [
+      "黄色",
+      "红色",
+      "黑色"
+     ],
+     "answer": "B",
+     "why": "第二句：红红的小鱼。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r2-A2",
+     "type": "choice",
+     "stem": "小花猫在哪里玩？",
+     "options": [
+      "山上",
+      "家里",
+      "河边"
+     ],
+     "answer": "C",
+     "why": "第一句：小花猫在河边玩。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r2-A3",
+     "type": "choice",
+     "stem": "小鱼听了怎么说？",
+     "options": [
+      "好呀",
+      "不行",
+      "我不要"
+     ],
+     "answer": "A",
+     "why": "小鱼笑着说：“好呀！”",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g1c-r2-B1",
+     "type": "tf",
+     "stem": "小花猫想和小鱼做朋友。",
+     "answer": "T",
+     "why": "小花猫说：“我们做朋友吧！”",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

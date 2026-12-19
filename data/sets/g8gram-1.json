@@ -1,0 +1,175 @@
+{
+ "id": "g8gram-1",
+ "kind": "cn",
+ "title": "语法专项一：比较级与最高级",
+ "subtitle": "考点：-er / -est · more / most · as ... as · 不规则变化",
+ "unit": "GR8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8gram-1-A1",
+     "type": "choice",
+     "stem": "My brother is ____ than me.",
+     "options": [
+      "tall",
+      "tallest",
+      "taller",
+      "more tall"
+     ],
+     "answer": "C",
+     "why": "than 表示比较，用比较级 taller。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-A2",
+     "type": "choice",
+     "stem": "This is ____ book I have ever read.",
+     "options": [
+      "more interesting",
+      "most interesting",
+      "the interestingest",
+      "the most interesting"
+     ],
+     "answer": "D",
+     "why": "ever 常与最高级连用，多音节词用 the most interesting。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-A3",
+     "type": "choice",
+     "stem": "Lucy sings ____ than Anna.",
+     "options": [
+      "good",
+      "better",
+      "well",
+      "best"
+     ],
+     "answer": "B",
+     "why": "sing 是动词，修饰用副词 well，比较级是 better。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-A4",
+     "type": "choice",
+     "stem": "Of all the girls, Kate runs ____.",
+     "options": [
+      "faster",
+      "the fastest",
+      "fast",
+      "more fast"
+     ],
+     "answer": "B",
+     "why": "of all 表示范围，用最高级 the fastest。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-A5",
+     "type": "choice",
+     "stem": "The weather is getting ____ and ____.",
+     "options": [
+      "warm; warm",
+      "more warm; more warm",
+      "warmer; warmer",
+      "warmest; warmest"
+     ],
+     "answer": "C",
+     "why": "“越来越……”用 比较级 and 比较级：warmer and warmer。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-A6",
+     "type": "choice",
+     "stem": "English is not as ____ as maths for me.",
+     "options": [
+      "more difficult",
+      "most difficult",
+      "difficult",
+      "difficulter"
+     ],
+     "answer": "C",
+     "why": "as ... as 中间用形容词原级。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8gram-1-B1",
+     "type": "tf",
+     "stem": "“He is more taller than his father.” 是正确的句子。",
+     "answer": "F",
+     "why": "tall 是单音节词，比较级是 taller，不能再加 more。",
+     "pts": 1
+    },
+    {
+     "id": "g8gram-1-B2",
+     "type": "tf",
+     "stem": "“The Yellow River is longer than the Qiantang River.” 是正确的句子。",
+     "answer": "T",
+     "why": "longer than 是比较级，句子正确。",
+     "pts": 1
+    },
+    {
+     "id": "g8gram-1-B3",
+     "type": "tf",
+     "stem": "“She is the most beautiful girl in our class.” 是正确的句子。",
+     "answer": "T",
+     "why": "最高级 the most beautiful，in our class 表示范围。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8gram-1-C1",
+     "type": "fill",
+     "stem": "Winter is ____ (cold) than autumn.",
+     "answers": [
+      [
+       "colder"
+      ]
+     ],
+     "why": "比较级：cold → colder。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-C2",
+     "type": "fill",
+     "stem": "This is the ____ (good) film I’ve ever seen.",
+     "answers": [
+      [
+       "best"
+      ]
+     ],
+     "why": "good 的最高级是 best。",
+     "pts": 2
+    },
+    {
+     "id": "g8gram-1-C3",
+     "type": "fill",
+     "stem": "Of the two girls, Lily is the ____ (tall).",
+     "answers": [
+      [
+       "taller"
+      ]
+     ],
+     "why": "两者之间比较虽然用 the，但仍用比较级：the taller。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

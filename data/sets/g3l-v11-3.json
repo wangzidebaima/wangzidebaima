@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v11-3",
+ "kind": "listening",
+ "title": "My Doll and My Car",
+ "subtitle": "对话",
+ "unit": "E3U11",
+ "speakers": {
+  "Lily": "c1",
+  "Ben": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Lily",
+   "t": "What's in your box, Ben?"
+  },
+  {
+   "s": "Ben",
+   "t": "My old doll and my old car. I still love them."
+  },
+  {
+   "s": "Lily",
+   "t": "Do you have a map?"
+  },
+  {
+   "s": "Ben",
+   "t": "Yes, I do. I put the map on the shelf."
+  },
+  {
+   "s": "Lily",
+   "t": "Let's put the doll on the shelf, too."
+  },
+  {
+   "s": "Ben",
+   "t": "OK. And the car can go in the box."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v11-3-A1",
+     "type": "choice",
+     "stem": "What's in Ben's box?",
+     "options": [
+      "A ball and a cap.",
+      "Some books.",
+      "A doll and a car."
+     ],
+     "answer": "C",
+     "why": "My old doll and my old car.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v11-3-A2",
+     "type": "choice",
+     "stem": "Does Ben still love them?",
+     "options": [
+      "Yes, he does.",
+      "No, he doesn't.",
+      "He loves the car."
+     ],
+     "answer": "A",
+     "why": "I still love them.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v11-3-A3",
+     "type": "choice",
+     "stem": "Where does Ben put the map?",
+     "options": [
+      "In the box.",
+      "On the shelf.",
+      "Under the shelf."
+     ],
+     "answer": "B",
+     "why": "I put the map on the shelf.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v11-3-B1",
+     "type": "fill",
+     "stem": "Ben puts the map on the ____.",
+     "answers": [
+      [
+       "shelf"
+      ]
+     ],
+     "why": "I put the map on the shelf.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v11-3-B2",
+     "type": "fill",
+     "stem": "The car can go in the ____.",
+     "answers": [
+      [
+       "box"
+      ]
+     ],
+     "why": "And the car can go in the box.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

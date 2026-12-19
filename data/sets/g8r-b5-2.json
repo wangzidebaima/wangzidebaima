@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b5-2",
+ "kind": "reading",
+ "title": "The Last Northern White Rhino",
+ "subtitle": "考点：濒危动物 / 事实 / 态度",
+ "unit": "E8B5",
+ "passage": [
+  "The northern white rhino used to live in many parts of Africa. People hunted them for their horns, so their number dropped quickly. By 2018, only two female rhinos were left in the world, and both lived in a nature park in Kenya.",
+  "Scientists did not give up. They kept eggs from the two rhinos and used them with cells from males that had died. The new babies would be born to another kind of rhino mother, a southern white rhino.",
+  "This work is difficult and expensive, but scientists hope it will save the species. The story teaches us that it is much easier to protect animals before they are almost gone."
+ ],
+ "vocab": "rhino 犀牛 · horn 角 · female 雌性的 · species 物种 · protect 保护",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b5-2-A1",
+     "type": "choice",
+     "stem": "Why did northern white rhinos almost disappear?",
+     "options": [
+      "People hunted them for their horns.",
+      "They could not find enough water.",
+      "They moved to much colder places.",
+      "They ate some poisonous plants."
+     ],
+     "answer": "A",
+     "why": "hunted them for their horns.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-2-A2",
+     "type": "choice",
+     "stem": "How many female rhinos were left by 2018?",
+     "options": [
+      "Two of them.",
+      "Twelve of them.",
+      "Twenty of them.",
+      "Only one of them."
+     ],
+     "answer": "A",
+     "why": "only two female rhinos.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-2-A3",
+     "type": "choice",
+     "stem": "Who will be the mother of the new babies?",
+     "options": [
+      "A southern white rhino.",
+      "A young African elephant.",
+      "One of the scientists.",
+      "A northern black rhino."
+     ],
+     "answer": "A",
+     "why": "another kind of rhino mother, a southern white rhino.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-2-A4",
+     "type": "choice",
+     "stem": "What does the story teach us?",
+     "options": [
+      "Protect animals before they are almost gone.",
+      "Rhinos can easily live in cold lands.",
+      "Hunting is always good for the farms.",
+      "Scientists can solve every problem fast."
+     ],
+     "answer": "A",
+     "why": "easier to protect animals before they are almost gone.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b5-2-B1",
+     "type": "tf",
+     "stem": "The two rhinos lived in a park in Kenya.",
+     "answer": "T",
+     "why": "a nature park in Kenya.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-2-B2",
+     "type": "tf",
+     "stem": "The scientists stopped their work in 2018.",
+     "answer": "F",
+     "why": "Scientists did not give up.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-2-B3",
+     "type": "tf",
+     "stem": "The scientists’ work is cheap and easy.",
+     "answer": "F",
+     "why": "difficult and expensive.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b5-2-C1",
+     "type": "fill",
+     "stem": "The northern white rhino used to live in ____.",
+     "answers": [
+      [
+       "Africa"
+      ]
+     ],
+     "why": "parts of Africa.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-2-C2",
+     "type": "fill",
+     "stem": "Scientists kept ____ from the rhinos.",
+     "answers": [
+      [
+       "eggs"
+      ]
+     ],
+     "why": "kept eggs.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-2-C3",
+     "type": "fill",
+     "stem": "They hope to save the ____.",
+     "answers": [
+      [
+       "species"
+      ]
+     ],
+     "why": "save the species.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

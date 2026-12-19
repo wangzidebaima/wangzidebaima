@@ -1,0 +1,153 @@
+{
+ "id": "g7r-b1-2",
+ "kind": "reading",
+ "title": "A Letter to My Grandparents",
+ "subtitle": "考点：书信 / 近况 / 邀请",
+ "unit": "RB1",
+ "passage": [
+  "Dear Grandma and Grandpa,",
+  "How are you? I miss you very much. I’m writing to tell you about my new school. My classes start at eight, and I have six lessons every day. My favourite subject is English, and my English teacher is Mrs. Green. She is friendly and tells us interesting stories.",
+  "In my free time, I play basketball with my classmates. We have a school match next month. Would you like to come and watch it? Please say yes! I will wait for your answer.",
+  "Love, Tom"
+ ],
+ "vocab": "miss 想念 · favourite 最喜欢的 · lesson 课 · friendly 友好的 · match 比赛",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b1-2-A1",
+     "type": "choice",
+     "stem": "Why is Tom writing the letter?",
+     "options": [
+      "To tell about his new school.",
+      "To ask for some money.",
+      "To say sorry to them.",
+      "To thank them for a gift."
+     ],
+     "answer": "A",
+     "why": "to tell you about my new school.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-2-A2",
+     "type": "choice",
+     "stem": "How many lessons does Tom have every day?",
+     "options": [
+      "Six lessons.",
+      "Four lessons.",
+      "Five lessons.",
+      "Eight lessons."
+     ],
+     "answer": "A",
+     "why": "six lessons every day.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-2-A3",
+     "type": "choice",
+     "stem": "Who is Mrs. Green?",
+     "options": [
+      "Tom’s English teacher.",
+      "Tom’s music teacher.",
+      "Tom’s classmate.",
+      "Tom’s mother."
+     ],
+     "answer": "A",
+     "why": "my English teacher is Mrs. Green.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b1-2-A4",
+     "type": "choice",
+     "stem": "What does Tom want his grandparents to do?",
+     "options": [
+      "Watch his school match.",
+      "Visit his new school.",
+      "Send him a basketball.",
+      "Call him every day."
+     ],
+     "answer": "A",
+     "why": "come and watch it.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b1-2-B1",
+     "type": "tf",
+     "stem": "Tom’s classes start at eight.",
+     "answer": "T",
+     "why": "start at eight.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-2-B2",
+     "type": "tf",
+     "stem": "Tom’s favourite subject is maths.",
+     "answer": "F",
+     "why": "English.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-2-B3",
+     "type": "tf",
+     "stem": "The school match is next month.",
+     "answer": "T",
+     "why": "next month.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b1-2-C1",
+     "type": "fill",
+     "stem": "Tom plays ____ with his classmates.",
+     "answers": [
+      [
+       "basketball"
+      ]
+     ],
+     "why": "play basketball.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-2-C2",
+     "type": "fill",
+     "stem": "Mrs. Green tells interesting ____.",
+     "answers": [
+      [
+       "stories"
+      ]
+     ],
+     "why": "interesting stories.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b1-2-C3",
+     "type": "fill",
+     "stem": "Tom misses his grandparents very ____.",
+     "answers": [
+      [
+       "much"
+      ]
+     ],
+     "why": "miss you very much.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

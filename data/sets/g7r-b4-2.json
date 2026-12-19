@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b4-2",
+ "kind": "reading",
+ "title": "The School Sports Day",
+ "subtitle": "考点：运动会 / 项目 / 结果",
+ "unit": "RB4",
+ "passage": [
+  "Last Friday was our school Sports Day. The weather was fine, and everyone was excited. In the morning, there were running races. I took part in the 100-metre race, but I only came fourth. My friend Ben came first, and he got a gold medal.",
+  "In the afternoon, we had a tug-of-war match. Our class pulled very hard and won the match! Everyone cheered and shouted. Although I didn’t win a medal, I had a great time. Our teacher said, “Taking part is more important than winning.”"
+ ],
+ "vocab": "excited 兴奋的 · race 赛跑 · medal 奖牌 · pull 拉 · cheer 欢呼",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b4-2-A1",
+     "type": "choice",
+     "stem": "What was the weather like on Sports Day?",
+     "options": [
+      "It was fine.",
+      "It was rainy.",
+      "It was windy.",
+      "It was snowy."
+     ],
+     "answer": "A",
+     "why": "The weather was fine.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-2-A2",
+     "type": "choice",
+     "stem": "What place did the writer get in the 100-metre race?",
+     "options": [
+      "Fourth.",
+      "First.",
+      "Second.",
+      "Third."
+     ],
+     "answer": "A",
+     "why": "came fourth.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-2-A3",
+     "type": "choice",
+     "stem": "Who got a gold medal?",
+     "options": [
+      "Ben.",
+      "The writer.",
+      "The teacher.",
+      "Anna."
+     ],
+     "answer": "A",
+     "why": "Ben came first.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b4-2-A4",
+     "type": "choice",
+     "stem": "What did the teacher say?",
+     "options": [
+      "Taking part is more important.",
+      "Winning is the only thing.",
+      "Sports are not very useful.",
+      "Running is always boring."
+     ],
+     "answer": "A",
+     "why": "Taking part is more important than winning.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b4-2-B1",
+     "type": "tf",
+     "stem": "The tug-of-war was in the morning.",
+     "answer": "F",
+     "why": "in the afternoon.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-2-B2",
+     "type": "tf",
+     "stem": "The writer’s class won the tug-of-war.",
+     "answer": "T",
+     "why": "won the match.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-2-B3",
+     "type": "tf",
+     "stem": "The writer had a bad time.",
+     "answer": "F",
+     "why": "a great time.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b4-2-C1",
+     "type": "fill",
+     "stem": "Sports Day was last ____.",
+     "answers": [
+      [
+       "Friday"
+      ]
+     ],
+     "why": "Last Friday.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-2-C2",
+     "type": "fill",
+     "stem": "Ben got a ____ medal.",
+     "answers": [
+      [
+       "gold"
+      ]
+     ],
+     "why": "a gold medal.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b4-2-C3",
+     "type": "fill",
+     "stem": "Everyone cheered and ____.",
+     "answers": [
+      [
+       "shouted"
+      ]
+     ],
+     "why": "cheered and shouted.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

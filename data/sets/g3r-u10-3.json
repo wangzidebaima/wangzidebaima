@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u10-3",
+ "kind": "reading",
+ "title": "A Colourful Plate",
+ "subtitle": "考点：颜色 / 食物 / It is red / yellow / green",
+ "unit": "E3U10",
+ "dialogue": [
+  {
+   "s": "Mum",
+   "t": "Look at our plate. It is very colourful."
+  },
+  {
+   "s": "Tom",
+   "t": "I see red tomatoes."
+  },
+  {
+   "s": "Amy",
+   "t": "I see yellow corn and green peas."
+  },
+  {
+   "s": "Mum",
+   "t": "Yes. Colourful food is good for you."
+  },
+  {
+   "s": "Tom",
+   "t": "What colour is the carrot?"
+  },
+  {
+   "s": "Mum",
+   "t": "It is orange. Let's eat!"
+  }
+ ],
+ "vocab": "plate 盘子 · colourful 色彩丰富的 · tomato 西红柿 · corn 玉米 · pea 豌豆 · orange 橙色的 · carrot 胡萝卜",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u10-3-A1",
+     "type": "choice",
+     "stem": "What colour are the tomatoes?",
+     "options": [
+      "Red.",
+      "Green.",
+      "Yellow."
+     ],
+     "answer": "A",
+     "why": "I see red tomatoes.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u10-3-A2",
+     "type": "choice",
+     "stem": "What does Amy see?",
+     "options": [
+      "Fish and rice.",
+      "Corn and peas.",
+      "Eggs and bread."
+     ],
+     "answer": "B",
+     "why": "I see yellow corn and green peas.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u10-3-A3",
+     "type": "choice",
+     "stem": "What colour is the carrot?",
+     "options": [
+      "Purple.",
+      "White.",
+      "Orange."
+     ],
+     "answer": "C",
+     "why": "It is orange.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u10-3-B1",
+     "type": "tf",
+     "stem": "The plate is colourful.",
+     "answer": "T",
+     "why": "It is very colourful.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-3-B2",
+     "type": "tf",
+     "stem": "The peas are red.",
+     "answer": "F",
+     "why": "green peas",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-3-B3",
+     "type": "tf",
+     "stem": "Colourful food is good for you.",
+     "answer": "T",
+     "why": "Colourful food is good for you.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u10-3-C1",
+     "type": "fill",
+     "stem": "I see red ____.",
+     "answers": [
+      [
+       "tomatoes"
+      ]
+     ],
+     "why": "I see red tomatoes.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-3-C2",
+     "type": "fill",
+     "stem": "The corn is ____.",
+     "answers": [
+      [
+       "yellow"
+      ]
+     ],
+     "why": "yellow corn",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u10-3-C3",
+     "type": "fill",
+     "stem": "The carrot is ____.",
+     "answers": [
+      [
+       "orange"
+      ]
+     ],
+     "why": "It is orange.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

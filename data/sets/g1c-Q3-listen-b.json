@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q3-listen-b",
+ "kind": "cn",
+ "title": "听音选字（二）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q3",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q3-listen-b-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "寸",
+      "都",
+      "独",
+      "单"
+     ],
+     "answer": "A",
+     "why": "这个字是“寸”，读 cùn（语文园地三）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "寸。寸。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "然",
+      "羽",
+      "独",
+      "绳"
+     ],
+     "answer": "B",
+     "why": "这个字是“羽”，读 yǔ（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "羽。羽。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "种",
+      "全",
+      "怎",
+      "居"
+     ],
+     "answer": "D",
+     "why": "这个字是“居”，读 jū（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "居。居。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "很",
+      "邻",
+      "然",
+      "单"
+     ],
+     "answer": "A",
+     "why": "这个字是“很”，读 hěn（树和喜鹊）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "很。很。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "斤",
+      "轮",
+      "页",
+      "很"
+     ],
+     "answer": "A",
+     "why": "这个字是“斤”，读 jīn（语文园地三）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "斤。斤。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "旦",
+      "呼",
+      "急",
+      "跟"
+     ],
+     "answer": "D",
+     "why": "这个字是“跟”，读 gēn（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "跟。跟。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "球",
+      "旦",
+      "己",
+      "快"
+     ],
+     "answer": "B",
+     "why": "这个字是“旦”，读 dàn（语文园地三）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "旦。旦。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "轮",
+      "千",
+      "听",
+      "然"
+     ],
+     "answer": "A",
+     "why": "这个字是“轮”，读 lún（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "轮。轮。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "还",
+      "忽",
+      "球",
+      "页"
+     ],
+     "answer": "B",
+     "why": "这个字是“忽”，读 hū（小公鸡和小鸭子）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "忽。忽。"
+    },
+    {
+     "id": "g1c-Q3-listen-b-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "全",
+      "快",
+      "排",
+      "丁"
+     ],
+     "answer": "C",
+     "why": "这个字是“排”，读 pái（怎么都快乐）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "排。排。"
+    }
+   ]
+  }
+ ]
+}

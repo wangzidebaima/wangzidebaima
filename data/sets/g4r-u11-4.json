@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u11-4",
+ "kind": "reading",
+ "title": "A Day on the Farm",
+ "subtitle": "考点：农场体验 / 一般现在时 / 先后",
+ "unit": "E4U11",
+ "passage": [
+  "Mike’s class visits a farm on Saturday. In the morning, the children feed the chickens. They give them corn and water. Then they pick strawberries in the field.",
+  "At noon, they have a picnic under a big tree. In the afternoon, they ride a horse and watch the cows. At five o’clock, they go back to school. “It is a great day!” says Mike."
+ ],
+ "vocab": "chicken 鸡 · corn 玉米 · strawberry 草莓 · picnic 野餐 · ride 骑",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u11-4-A1",
+     "type": "choice",
+     "stem": "When does the class visit the farm?",
+     "options": [
+      "On Saturday.",
+      "On Sunday.",
+      "On Monday.",
+      "On Friday."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“on Saturday.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u11-4-A2",
+     "type": "choice",
+     "stem": "What do the children feed the chickens?",
+     "options": [
+      "Corn and water.",
+      "Bread and milk.",
+      "Rice and fish.",
+      "Grass and fruit."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“corn and water.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u11-4-A3",
+     "type": "choice",
+     "stem": "Where do they have a picnic?",
+     "options": [
+      "Under a big tree.",
+      "In the classroom.",
+      "On the bus.",
+      "By the river."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“under a big tree.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u11-4-A4",
+     "type": "choice",
+     "stem": "What do they do in the afternoon?",
+     "options": [
+      "Ride a horse and watch cows.",
+      "Pick strawberries.",
+      "Feed the chickens.",
+      "Go to bed."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“ride a horse and watch the cows.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u11-4-B1",
+     "type": "tf",
+     "stem": "The children pick strawberries in the morning.",
+     "answer": "T",
+     "why": "短文中写道“Then they pick strawberries.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u11-4-B2",
+     "type": "tf",
+     "stem": "They go back to school at noon.",
+     "answer": "F",
+     "why": "短文中写道“At five o’clock.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u11-4-B3",
+     "type": "tf",
+     "stem": "Mike thinks it is a great day.",
+     "answer": "T",
+     "why": "短文中写道“It is a great day!”，对照题干可知答案为T（对）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u11-4-C1",
+     "type": "fill",
+     "stem": "The children feed the ____ first.",
+     "answers": [
+      [
+       "chickens"
+      ]
+     ],
+     "why": "原文是“feed the chickens.”，所以空里填 chickens。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u11-4-C2",
+     "type": "fill",
+     "stem": "They have a ____ under a big tree.",
+     "answers": [
+      [
+       "picnic"
+      ]
+     ],
+     "why": "原文是“have a picnic.”，所以空里填 picnic。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u11-4-C3",
+     "type": "fill",
+     "stem": "In the afternoon, they ____ a horse.",
+     "answers": [
+      [
+       "ride"
+      ]
+     ],
+     "why": "原文是“ride a horse.”，所以空里填 ride。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

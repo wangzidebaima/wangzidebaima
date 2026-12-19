@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b5-1",
+ "kind": "reading",
+ "title": "Why Are Bees Important?",
+ "subtitle": "考点：科普 / 因果 / 数据",
+ "unit": "E8B5",
+ "passage": [
+  "Bees are small, but they do a very big job. When a bee flies from flower to flower to collect sweet juice, it carries pollen from one plant to another. This helps plants make fruit and seeds.",
+  "About one third of the food we eat depends on this work. Apples, strawberries, almonds and many vegetables all need bees. Without them, our meals would be much less colourful.",
+  "Sadly, the number of bees is falling in many places. Farmers use too many chemicals, and cities have fewer flowers. We can help by planting flowers on balconies and not using strong chemicals in gardens."
+ ],
+ "vocab": "pollen 花粉 · seed 种子 · depend on 依赖 · chemical 化学品 · balcony 阳台",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b5-1-A1",
+     "type": "choice",
+     "stem": "What do bees carry from plant to plant?",
+     "options": [
+      "Pollen from flowers.",
+      "Water from lakes.",
+      "Seeds from trees.",
+      "Leaves from bushes."
+     ],
+     "answer": "A",
+     "why": "carries pollen from one plant to another.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-1-A2",
+     "type": "choice",
+     "stem": "How much of our food depends on bees?",
+     "options": [
+      "About one third of it.",
+      "About one tenth of it.",
+      "Almost all of it.",
+      "Not much of it."
+     ],
+     "answer": "A",
+     "why": "About one third of the food we eat.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-1-A3",
+     "type": "choice",
+     "stem": "Why is the number of bees falling?",
+     "options": [
+      "Farmers use many chemicals.",
+      "Farmers plant more flowers.",
+      "Cities have more gardens.",
+      "Winters are getting warmer."
+     ],
+     "answer": "A",
+     "why": "Farmers use too many chemicals.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b5-1-A4",
+     "type": "choice",
+     "stem": "What can we do to help bees?",
+     "options": [
+      "Plant flowers on balconies.",
+      "Cut down all the trees.",
+      "Spray strong chemicals.",
+      "Build more tall towers."
+     ],
+     "answer": "A",
+     "why": "planting flowers on balconies.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b5-1-B1",
+     "type": "tf",
+     "stem": "Bees help plants make fruit and seeds.",
+     "answer": "T",
+     "why": "helps plants make fruit and seeds.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-1-B2",
+     "type": "tf",
+     "stem": "Apples do not need bees.",
+     "answer": "F",
+     "why": "Apples ... all need bees.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-1-B3",
+     "type": "tf",
+     "stem": "Cities have more flowers than before.",
+     "answer": "F",
+     "why": "cities have fewer flowers.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b5-1-C1",
+     "type": "fill",
+     "stem": "Bees collect sweet ____ from flowers.",
+     "answers": [
+      [
+       "juice"
+      ]
+     ],
+     "why": "sweet juice.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-1-C2",
+     "type": "fill",
+     "stem": "Without bees, meals would be less ____.",
+     "answers": [
+      [
+       "colourful"
+      ]
+     ],
+     "why": "less colourful.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b5-1-C3",
+     "type": "fill",
+     "stem": "We can plant flowers on ____.",
+     "answers": [
+      [
+       "balconies"
+      ]
+     ],
+     "why": "on balconies.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "id": "g3c-V6-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "生字认读，选出正确的拼音",
+ "unit": "V6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3c-V6-read-b-A1",
+     "type": "choice",
+     "stem": "“胸”怎么读？",
+     "options": [
+      "jiàng",
+      "chóng",
+      "xiōng",
+      "zhàng"
+     ],
+     "answer": "C",
+     "why": "“胸”读 xiōng（灰雀）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A2",
+     "type": "choice",
+     "stem": "“悬”怎么读？",
+     "options": [
+      "xún",
+      "xiàn",
+      "xuán",
+      "xiōng"
+     ],
+     "answer": "C",
+     "why": "“悬”读 xuán（肥皂泡）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A3",
+     "type": "choice",
+     "stem": "“旭”怎么读？",
+     "options": [
+      "xù",
+      "xì",
+      "xiù",
+      "xiāng"
+     ],
+     "answer": "A",
+     "why": "“旭”读 xù（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A4",
+     "type": "choice",
+     "stem": "“剩”怎么读？",
+     "options": [
+      "suì",
+      "shèng",
+      "cháng",
+      "jiàng"
+     ],
+     "answer": "B",
+     "why": "“剩”读 shèng（肥皂泡）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A5",
+     "type": "choice",
+     "stem": "“锚”怎么读？",
+     "options": [
+      "mù",
+      "máo",
+      "mǐn",
+      "méi"
+     ],
+     "answer": "B",
+     "why": "“锚”读 máo（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A6",
+     "type": "choice",
+     "stem": "“染”怎么读？",
+     "options": [
+      "róu",
+      "rǎn",
+      "róng",
+      "jiǎn"
+     ],
+     "answer": "B",
+     "why": "“染”读 rǎn（童年的水墨画）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A7",
+     "type": "choice",
+     "stem": "“歉”怎么读？",
+     "options": [
+      "guàn",
+      "diàn",
+      "qiàn",
+      "quǎn"
+     ],
+     "answer": "C",
+     "why": "“歉”读 qiàn（我不能失信）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A8",
+     "type": "choice",
+     "stem": "“屿”怎么读？",
+     "options": [
+      "yà",
+      "yì",
+      "yǔ",
+      "yīng"
+     ],
+     "answer": "C",
+     "why": "“屿”读 yǔ（语文园地）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A9",
+     "type": "choice",
+     "stem": "“婴”怎么读？",
+     "options": [
+      "kuàng",
+      "xiāng",
+      "yīng",
+      "gēng"
+     ],
+     "answer": "C",
+     "why": "“婴”读 yīng（肥皂泡）。",
+     "pts": 2
+    },
+    {
+     "id": "g3c-V6-read-b-A10",
+     "type": "choice",
+     "stem": "“碎”怎么读？",
+     "options": [
+      "shè",
+      "suì",
+      "shèng",
+      "shì"
+     ],
+     "answer": "B",
+     "why": "“碎”读 suì（童年的水墨画）。",
+     "pts": 2
+    }
+   ]
+  }
+ ]
+}

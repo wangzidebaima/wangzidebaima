@@ -1,0 +1,151 @@
+{
+ "id": "g5r-b2-1",
+ "kind": "reading",
+ "title": "Learning to Swim",
+ "subtitle": "考点：学习技能 / 过程 / 感受",
+ "unit": "E5B2",
+ "passage": [
+  "Last summer, I couldn’t swim, and I was afraid of the water. My father decided to teach me. Every morning, we went to the swimming pool at seven o’clock.",
+  "At first, I only held the wall and kicked my legs. Then my father held my hands and walked with me in the water. After two weeks, I could float on my back. In the third week, I swam ten metres without any help! I felt so proud. Now I swim twice a week, and I’m not afraid of water any more."
+ ],
+ "vocab": "swim 游泳 · afraid 害怕的 · kick 踢 · float 漂浮 · metre 米 · proud 自豪的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-b2-1-A1",
+     "type": "choice",
+     "stem": "Why did the writer’s father teach him?",
+     "options": [
+      "He was afraid of the water.",
+      "He wanted to join a club.",
+      "He lost a swimming race.",
+      "He was too tired to play."
+     ],
+     "answer": "A",
+     "why": "couldn’t swim, afraid of the water.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b2-1-A2",
+     "type": "choice",
+     "stem": "When did they go to the pool?",
+     "options": [
+      "At seven every morning.",
+      "At noon every day.",
+      "At night every week.",
+      "At four every afternoon."
+     ],
+     "answer": "A",
+     "why": "every morning at seven.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b2-1-A3",
+     "type": "choice",
+     "stem": "What happened after two weeks?",
+     "options": [
+      "He could float on his back.",
+      "He won a swimming race.",
+      "He swam ten metres far.",
+      "He dived into deep water."
+     ],
+     "answer": "A",
+     "why": "float on my back.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-b2-1-A4",
+     "type": "choice",
+     "stem": "How does the writer feel now?",
+     "options": [
+      "He is not afraid of water.",
+      "He still hates swimming.",
+      "He is still very afraid.",
+      "He is bored of the pool."
+     ],
+     "answer": "A",
+     "why": "not afraid of water any more.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-b2-1-B1",
+     "type": "tf",
+     "stem": "The writer swam ten metres in the third week.",
+     "answer": "T",
+     "why": "third week.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b2-1-B2",
+     "type": "tf",
+     "stem": "His mother taught him to swim.",
+     "answer": "F",
+     "why": "father.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b2-1-B3",
+     "type": "tf",
+     "stem": "He swims twice a week now.",
+     "answer": "T",
+     "why": "twice a week.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g5r-b2-1-C1",
+     "type": "fill",
+     "stem": "The writer held the ____ and kicked.",
+     "answers": [
+      [
+       "wall"
+      ]
+     ],
+     "why": "held the wall.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b2-1-C2",
+     "type": "fill",
+     "stem": "His father held his ____.",
+     "answers": [
+      [
+       "hands"
+      ]
+     ],
+     "why": "held my hands.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-b2-1-C3",
+     "type": "fill",
+     "stem": "He swam without any ____.",
+     "answers": [
+      [
+       "help"
+      ]
+     ],
+     "why": "without any help.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

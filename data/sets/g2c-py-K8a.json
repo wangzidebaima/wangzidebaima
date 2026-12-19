@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K8a",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K8a-A1",
+     "type": "choice",
+     "stem": "“炬”怎么读？",
+     "options": [
+      "jù",
+      "jiàn",
+      "jī",
+      "jì"
+     ],
+     "answer": "A",
+     "why": "“炬”读 jù（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A2",
+     "type": "choice",
+     "stem": "“驱”怎么读？",
+     "options": [
+      "qū",
+      "què",
+      "qí",
+      "qǐ"
+     ],
+     "answer": "A",
+     "why": "“驱”读 qū（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A3",
+     "type": "choice",
+     "stem": "“伤”怎么读？",
+     "options": [
+      "cōng",
+      "gāng",
+      "shāng",
+      "xiǎng"
+     ],
+     "answer": "C",
+     "why": "“伤”读 shāng（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A4",
+     "type": "choice",
+     "stem": "“钩”怎么读？",
+     "options": [
+      "gōu",
+      "guī",
+      "gāng",
+      "gū"
+     ],
+     "answer": "A",
+     "why": "“钩”读 gōu（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A5",
+     "type": "choice",
+     "stem": "“启”怎么读？",
+     "options": [
+      "qǐ",
+      "qiáo",
+      "qián",
+      "què"
+     ],
+     "answer": "A",
+     "why": "“启”读 qǐ（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A6",
+     "type": "choice",
+     "stem": "“滥”怎么读？",
+     "options": [
+      "là",
+      "diàn",
+      "duàn",
+      "làn"
+     ],
+     "answer": "D",
+     "why": "“滥”读 làn（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A7",
+     "type": "choice",
+     "stem": "“洪”怎么读？",
+     "options": [
+      "tíng",
+      "gāng",
+      "chuǎng",
+      "hóng"
+     ],
+     "answer": "D",
+     "why": "“洪”读 hóng（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A8",
+     "type": "choice",
+     "stem": "“功”怎么读？",
+     "options": [
+      "gōng",
+      "zhōng",
+      "tòng",
+      "jìng"
+     ],
+     "answer": "A",
+     "why": "“功”读 gōng（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A9",
+     "type": "choice",
+     "stem": "“训”怎么读？",
+     "options": [
+      "xù",
+      "xùn",
+      "xún",
+      "xiǎng"
+     ],
+     "answer": "B",
+     "why": "“训”读 xùn（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8a-A10",
+     "type": "choice",
+     "stem": "“桑”怎么读？",
+     "options": [
+      "sāng",
+      "tǒng",
+      "shàn",
+      "sǔn"
+     ],
+     "answer": "A",
+     "why": "“桑”读 sāng（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

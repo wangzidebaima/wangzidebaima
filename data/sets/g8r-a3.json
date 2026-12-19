@@ -1,0 +1,196 @@
+{
+ "id": "g8r-a3",
+ "kind": "reading",
+ "title": "A Letter to My Future Self",
+ "subtitle": "考点：书信体 / 现在完成时 / 主旨大意 / 情感态度",
+ "unit": "E8RA",
+ "passage": [
+  "Dear Future Me,",
+  "It is December, and I have been in Grade 8 for three months. I am writing this letter to tell you what my life is like now, so that you can read it ten years later and smile.",
+  "I have learned a lot this term. I have made new friends, and I have joined the school basketball team, although I haven’t scored many goals yet. Maths is still difficult for me. I have failed two tests, but my teacher says that failing is part of learning. I hope you have learned that lesson, too.",
+  "I have also changed some of my habits. I have stopped staying up late to play games, and I have started reading for half an hour every night. It is hard to keep going, but I feel more relaxed and happier.",
+  "I wonder what you are doing now. Have you become a doctor, as I dreamed? Have you travelled to the places on my list? Whatever has happened, I hope you are still kind, curious, and brave.",
+  "Remember: be proud of how far you have come.",
+  "Your friend, the 14-year-old you"
+ ],
+ "vocab": "future 未来 · score 得分 · fail 不及格 · habit 习惯 · stay up 熬夜 · curious 好奇的 · wonder 想知道",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-a3-A1",
+     "type": "choice",
+     "stem": "Who is the writer of the letter writing to?",
+     "options": [
+      "His or her best friend.",
+      "Himself or herself in the future.",
+      "His or her maths teacher.",
+      "His or her basketball coach."
+     ],
+     "answer": "B",
+     "why": "题目和称呼 Dear Future Me 都说明是写给未来的自己。",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a3-A2",
+     "type": "choice",
+     "stem": "What has the writer done this term?",
+     "options": [
+      "Joined the basketball team and made new friends.",
+      "Won a maths competition at school.",
+      "Moved to a new school in another city.",
+      "Learned to play the guitar very well."
+     ],
+     "answer": "A",
+     "why": "原文：I have made new friends, and I have joined the school basketball team.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a3-A3",
+     "type": "choice",
+     "stem": "What does the teacher think about failing tests?",
+     "options": [
+      "It is a serious shame.",
+      "It shows a lack of talent.",
+      "It is a normal part of learning.",
+      "It means a student should give up."
+     ],
+     "answer": "C",
+     "why": "原文：my teacher says that failing is part of learning.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a3-A4",
+     "type": "choice",
+     "stem": "Which change has the writer made?",
+     "options": [
+      "He or she plays games for half an hour every night.",
+      "He or she gets up very early every morning.",
+      "He or she has stopped playing basketball for good.",
+      "He or she reads before bed instead of staying up late."
+     ],
+     "answer": "D",
+     "why": "原文：stopped staying up late to play games, and started reading for half an hour every night.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-a3-A5",
+     "type": "choice",
+     "stem": "What is the main purpose of the letter?",
+     "options": [
+      "To ask the future self for money.",
+      "To record the present and hope for the future.",
+      "To complain about maths tests.",
+      "To invite friends to a party."
+     ],
+     "answer": "B",
+     "why": "信里介绍现在的生活，并表达对未来的期望。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-a3-B1",
+     "type": "tf",
+     "stem": "The writer has scored many goals in basketball games.",
+     "answer": "F",
+     "why": "原文：although I haven’t scored many goals yet.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a3-B2",
+     "type": "tf",
+     "stem": "The writer finds it easy to keep the new habit.",
+     "answer": "F",
+     "why": "原文：It is hard to keep going, but I feel more relaxed and happier.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a3-B3",
+     "type": "tf",
+     "stem": "The writer hopes to be a doctor in the future.",
+     "answer": "T",
+     "why": "原文：Have you become a doctor, as I dreamed?",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "habits",
+    "failed",
+    "curious",
+    "joined",
+    "proud"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g8r-a3-C1",
+     "type": "fill",
+     "stem": "The writer has changed some of his or her ____.",
+     "answers": [
+      [
+       "habits"
+      ]
+     ],
+     "why": "原文：I have also changed some of my habits.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a3-C2",
+     "type": "fill",
+     "stem": "The writer has ____ two tests, but doesn’t give up.",
+     "answers": [
+      [
+       "failed"
+      ]
+     ],
+     "why": "现在完成时 have failed。",
+     "pts": 1
+    },
+    {
+     "id": "g8r-a3-C3",
+     "type": "fill",
+     "stem": "The writer hopes the future self is still kind, ____, and brave.",
+     "answers": [
+      [
+       "curious"
+      ]
+     ],
+     "why": "原文：kind, curious, and brave。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g8r-a3-D1",
+     "type": "self",
+     "stem": "What would you like to tell your future self? （用英语写 1~2 句）",
+     "ref": "I hope you are healthy and happy, and you never give up your dream.",
+     "points": [
+      "写出一个愿望或提醒",
+      "句子通顺，可以使用 hope"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

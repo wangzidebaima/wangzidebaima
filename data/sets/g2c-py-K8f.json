@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K8f",
+ "title": "看拼音选字（二）",
+ "subtitle": "看拼音，选出对应的字",
+ "kind": "cn",
+ "unit": "K8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K8f-A1",
+     "type": "choice",
+     "stem": "看拼音「shāng」，是哪个字？",
+     "options": [
+      "伤",
+      "柿",
+      "帝",
+      "铲"
+     ],
+     "answer": "A",
+     "why": "shāng 就是“伤”（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A2",
+     "type": "choice",
+     "stem": "看拼音「xù」，是哪个字？",
+     "options": [
+      "腾",
+      "设",
+      "炬",
+      "续"
+     ],
+     "answer": "D",
+     "why": "xù 就是“续”（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A3",
+     "type": "choice",
+     "stem": "看拼音「fān」，是哪个字？",
+     "options": [
+      "灿",
+      "翻",
+      "按",
+      "箭"
+     ],
+     "answer": "B",
+     "why": "fān 就是“翻”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A4",
+     "type": "choice",
+     "stem": "看拼音「shū」，是哪个字？",
+     "options": [
+      "疏",
+      "帝",
+      "窜",
+      "灿"
+     ],
+     "answer": "A",
+     "why": "shū 就是“疏”（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A5",
+     "type": "choice",
+     "stem": "看拼音「kuǎ」，是哪个字？",
+     "options": [
+      "腾",
+      "恢",
+      "值",
+      "垮"
+     ],
+     "answer": "D",
+     "why": "kuǎ 就是“垮”（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A6",
+     "type": "choice",
+     "stem": "看拼音「téng」，是哪个字？",
+     "options": [
+      "值",
+      "腾",
+      "柿",
+      "铲"
+     ],
+     "answer": "B",
+     "why": "téng 就是“腾”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A7",
+     "type": "choice",
+     "stem": "看拼音「róng」，是哪个字？",
+     "options": [
+      "润",
+      "材",
+      "帝",
+      "熔"
+     ],
+     "answer": "D",
+     "why": "róng 就是“熔”（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A8",
+     "type": "choice",
+     "stem": "看拼音「tì」，是哪个字？",
+     "options": [
+      "败",
+      "材",
+      "替",
+      "腾"
+     ],
+     "answer": "C",
+     "why": "tì 就是“替”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A9",
+     "type": "choice",
+     "stem": "看拼音「gōng」，是哪个字？",
+     "options": [
+      "帝",
+      "窜",
+      "功",
+      "垮"
+     ],
+     "answer": "C",
+     "why": "gōng 就是“功”（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8f-A10",
+     "type": "choice",
+     "stem": "看拼音「hù」，是哪个字？",
+     "options": [
+      "腾",
+      "互",
+      "驱",
+      "按"
+     ],
+     "answer": "B",
+     "why": "hù 就是“互”（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q6-read-a",
+ "kind": "cn",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q6",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q6-read-a-A1",
+     "type": "choice",
+     "stem": "“浪”怎么读？",
+     "options": [
+      "káng",
+      "chéng",
+      "làng",
+      "lún"
+     ],
+     "answer": "C",
+     "why": "“浪”读 làng（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A2",
+     "type": "choice",
+     "stem": "“萍”怎么读？",
+     "options": [
+      "rēng",
+      "gòng",
+      "dòng",
+      "píng"
+     ],
+     "answer": "D",
+     "why": "“萍”读 píng（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A3",
+     "type": "choice",
+     "stem": "“吗”怎么读？",
+     "options": [
+      "mài",
+      "mǎn",
+      "mǐ",
+      "ma"
+     ],
+     "answer": "D",
+     "why": "“吗”读 ma（要下雨了）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A4",
+     "type": "choice",
+     "stem": "“悄”怎么读？",
+     "options": [
+      "yāo",
+      "qiāo",
+      "piāo",
+      "qīng"
+     ],
+     "answer": "B",
+     "why": "“悄”读 qiāo（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A5",
+     "type": "choice",
+     "stem": "“篮”怎么读？",
+     "options": [
+      "lán",
+      "lì",
+      "la",
+      "liǎn"
+     ],
+     "answer": "A",
+     "why": "“篮”读 lán（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A6",
+     "type": "choice",
+     "stem": "“晶”怎么读？",
+     "options": [
+      "bāng",
+      "jīng",
+      "qǐng",
+      "tīng"
+     ],
+     "answer": "B",
+     "why": "“晶”读 jīng（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A7",
+     "type": "choice",
+     "stem": "“摇”怎么读？",
+     "options": [
+      "yáo",
+      "yào",
+      "yǔ",
+      "táo"
+     ],
+     "answer": "A",
+     "why": "“摇”读 yáo（荷叶圆圆）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A8",
+     "type": "choice",
+     "stem": "“惜”怎么读？",
+     "options": [
+      "xiàng",
+      "xī",
+      "xìng",
+      "xīn"
+     ],
+     "answer": "B",
+     "why": "“惜”读 xī（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A9",
+     "type": "choice",
+     "stem": "“织”怎么读？",
+     "options": [
+      "zhī",
+      "zhì",
+      "zòng",
+      "zhí"
+     ],
+     "answer": "A",
+     "why": "“织”读 zhī（语文园地六）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q6-read-a-A10",
+     "type": "choice",
+     "stem": "“次”怎么读？",
+     "options": [
+      "cāi",
+      "cì",
+      "chàng",
+      "cáng"
+     ],
+     "answer": "B",
+     "why": "“次”读 cì（浪花）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

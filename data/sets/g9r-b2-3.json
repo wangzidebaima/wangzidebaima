@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b2-3",
+ "kind": "reading",
+ "title": "A Teacher Who Changed Lives",
+ "subtitle": "考点：教师故事 / 细节 / 情感",
+ "unit": "E9B2",
+ "passage": [
+  "Zhang Guimei is a headmaster in a mountain area of Yunnan. When she first arrived, many girls there left school early because their families thought education was useless for girls.",
+  "Ms. Zhang visited their homes again and again, sometimes walking for hours on mountain roads. She told parents that studying could change their daughters’ futures. When some families still said no, she brought the girls to her school and took care of them herself.",
+  "Since then, more than two thousand girls have gone on to university. Many of them came back to teach in the mountains. “I only hope that every child can see a wider world,” Ms. Zhang says, smiling."
+ ],
+ "vocab": "headmaster 校长 · useless 无用的 · visit 家访 · future 未来 · wider 更宽广的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b2-3-A1",
+     "type": "choice",
+     "stem": "Why did many girls leave school early?",
+     "options": [
+      "Their families thought education was useless.",
+      "The school was too far away from home.",
+      "The teachers were always very unkind to them.",
+      "The classes were much too hard for all of them."
+     ],
+     "answer": "A",
+     "why": "thought education was useless for girls.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b2-3-A2",
+     "type": "choice",
+     "stem": "How did Ms. Zhang reach the families?",
+     "options": [
+      "She walked to their homes for hours.",
+      "She sent letters from her office.",
+      "She phoned them every evening.",
+      "She waited for them at school."
+     ],
+     "answer": "A",
+     "why": "walking for hours on mountain roads.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b2-3-A3",
+     "type": "choice",
+     "stem": "What happened to many of the girls?",
+     "options": [
+      "They went on to university.",
+      "They moved to another country.",
+      "They stopped learning to read.",
+      "They stayed home as farmers."
+     ],
+     "answer": "A",
+     "why": "gone on to university.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b2-3-A4",
+     "type": "choice",
+     "stem": "What does Ms. Zhang hope for?",
+     "options": [
+      "Every child can see a wider world.",
+      "Every child can earn lots of money.",
+      "Every child can live in the city.",
+      "Every child can become a teacher."
+     ],
+     "answer": "A",
+     "why": "every child can see a wider world.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b2-3-B1",
+     "type": "tf",
+     "stem": "Ms. Zhang works in Yunnan.",
+     "answer": "T",
+     "why": "Yunnan.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b2-3-B2",
+     "type": "tf",
+     "stem": "Some girls came back to teach in the mountains.",
+     "answer": "T",
+     "why": "came back to teach in the mountains.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b2-3-B3",
+     "type": "tf",
+     "stem": "All families agreed with Ms. Zhang at once.",
+     "answer": "F",
+     "why": "some families still said no.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b2-3-C1",
+     "type": "fill",
+     "stem": "Ms. Zhang is a ____ in a mountain area.",
+     "answers": [
+      [
+       "headmaster"
+      ]
+     ],
+     "why": "a headmaster.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b2-3-C2",
+     "type": "fill",
+     "stem": "More than two thousand girls went to ____.",
+     "answers": [
+      [
+       "university"
+      ]
+     ],
+     "why": "to university.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b2-3-C3",
+     "type": "fill",
+     "stem": "She visited homes again and ____.",
+     "answers": [
+      [
+       "again"
+      ]
+     ],
+     "why": "again and again.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

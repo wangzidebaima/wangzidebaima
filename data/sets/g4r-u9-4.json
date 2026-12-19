@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u9-4",
+ "kind": "reading",
+ "title": "Sam Is Late",
+ "subtitle": "考点：时间 / 公交 / 原因 / 一般过去时",
+ "unit": "E4U9",
+ "passage": [
+  "Sam missed the bus this morning. He got up at seven fifteen, not at seven. He had no time for breakfast. He ran to the bus stop, but the bus was gone.",
+  "Sam’s father drove him to school. They arrived at eight twenty. Sam said thank you and ran into the classroom. After this, he set an alarm clock every night."
+ ],
+ "vocab": "miss 错过 · bus stop 公交站 · gone 离开了 · arrive 到达 · alarm clock 闹钟",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u9-4-A1",
+     "type": "choice",
+     "stem": "What did Sam miss?",
+     "options": [
+      "The bus.",
+      "The class.",
+      "The lunch.",
+      "The film."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“missed the bus.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-4-A2",
+     "type": "choice",
+     "stem": "When did Sam get up?",
+     "options": [
+      "At seven fifteen.",
+      "At six fifteen.",
+      "At seven.",
+      "At eight."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“seven fifteen.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-4-A3",
+     "type": "choice",
+     "stem": "Who drove Sam to school?",
+     "options": [
+      "His father.",
+      "His mother.",
+      "His uncle.",
+      "His teacher."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“Sam’s father drove him.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-4-A4",
+     "type": "choice",
+     "stem": "What does Sam do every night now?",
+     "options": [
+      "Sets an alarm clock.",
+      "Reads a long book.",
+      "Watches a film.",
+      "Plays computer games."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“set an alarm clock every night.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u9-4-B1",
+     "type": "tf",
+     "stem": "Sam had breakfast before school.",
+     "answer": "F",
+     "why": "短文中写道“no time for breakfast.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-4-B2",
+     "type": "tf",
+     "stem": "Sam arrived at school at eight twenty.",
+     "answer": "T",
+     "why": "短文中写道“arrived at eight twenty.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-4-B3",
+     "type": "tf",
+     "stem": "Sam walked to school.",
+     "answer": "F",
+     "why": "短文中写道“father drove him.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u9-4-C1",
+     "type": "fill",
+     "stem": "Sam ran to the bus ____.",
+     "answers": [
+      [
+       "stop"
+      ]
+     ],
+     "why": "原文是“bus stop.”，所以空里填 stop。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-4-C2",
+     "type": "fill",
+     "stem": "Sam’s ____ drove him to school.",
+     "answers": [
+      [
+       "father"
+      ]
+     ],
+     "why": "原文是“Sam’s father.”，所以空里填 father。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-4-C3",
+     "type": "fill",
+     "stem": "Sam said ____ you to his father.",
+     "answers": [
+      [
+       "thank"
+      ]
+     ],
+     "why": "原文是“said thank you.”，所以空里填 thank。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

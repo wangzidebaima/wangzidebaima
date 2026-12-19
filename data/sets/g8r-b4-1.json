@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b4-1",
+ "kind": "reading",
+ "title": "How Does a Smartphone Know Where You Are?",
+ "subtitle": "考点：科普 / 原理 / 因果",
+ "unit": "E8B4",
+ "passage": [
+  "When you open a map app on your phone, a blue dot shows where you are. How does the phone know?",
+  "Your phone receives signals from satellites flying high above the Earth. By checking how long the signals take to arrive, the phone can work out its position very exactly.",
+  "This technology is called GPS. It is used not only in phones but also in cars, ships and planes. However, GPS works badly inside tall buildings or under the ground, because the signals are blocked."
+ ],
+ "vocab": "satellite 卫星 · signal 信号 · exactly 精确地 · technology 技术 · block 阻挡",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b4-1-A1",
+     "type": "choice",
+     "stem": "What does the blue dot show?",
+     "options": [
+      "Where you are.",
+      "Where the shop is.",
+      "What time it is.",
+      "How fast you move."
+     ],
+     "answer": "A",
+     "why": "shows where you are.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-1-A2",
+     "type": "choice",
+     "stem": "Where do the signals come from?",
+     "options": [
+      "Satellites.",
+      "Mobile towers only.",
+      "The Moon.",
+      "Other phones."
+     ],
+     "answer": "A",
+     "why": "signals from satellites.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-1-A3",
+     "type": "choice",
+     "stem": "How does the phone find its position?",
+     "options": [
+      "By checking how long signals take.",
+      "By asking the car driver.",
+      "By taking a photo of the road.",
+      "By using an old compass."
+     ],
+     "answer": "A",
+     "why": "how long the signals take to arrive.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-1-A4",
+     "type": "choice",
+     "stem": "When does GPS work badly?",
+     "options": [
+      "Inside tall buildings.",
+      "On the open sea.",
+      "In the daytime only.",
+      "On a moving bus."
+     ],
+     "answer": "A",
+     "why": "inside tall buildings or under the ground.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b4-1-B1",
+     "type": "tf",
+     "stem": "GPS is used only in phones.",
+     "answer": "F",
+     "why": "cars, ships and planes too.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-1-B2",
+     "type": "tf",
+     "stem": "Satellites fly high above the Earth.",
+     "answer": "T",
+     "why": "flying high above.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-1-B3",
+     "type": "tf",
+     "stem": "Signals can be blocked.",
+     "answer": "T",
+     "why": "the signals are blocked.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b4-1-C1",
+     "type": "fill",
+     "stem": "The technology is called ____.",
+     "answers": [
+      [
+       "GPS"
+      ]
+     ],
+     "why": "called GPS.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-1-C2",
+     "type": "fill",
+     "stem": "Your phone receives signals from ____.",
+     "answers": [
+      [
+       "satellites"
+      ]
+     ],
+     "why": "from satellites.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-1-C3",
+     "type": "fill",
+     "stem": "It is used in cars, ships and ____.",
+     "answers": [
+      [
+       "planes"
+      ]
+     ],
+     "why": "planes.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

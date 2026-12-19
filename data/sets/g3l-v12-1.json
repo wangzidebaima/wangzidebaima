@@ -1,0 +1,112 @@
+{
+ "id": "g3l-v12-1",
+ "kind": "listening",
+ "title": "How Many Books?",
+ "subtitle": "对话",
+ "unit": "E3U12",
+ "speakers": {
+  "Miss White": "c1",
+  "Amy": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Miss White",
+   "t": "How many books do we have, class?"
+  },
+  {
+   "s": "Amy",
+   "t": "Let me count. One, two, three ... twelve."
+  },
+  {
+   "s": "Miss White",
+   "t": "Yes. We have twelve books."
+  },
+  {
+   "s": "Amy",
+   "t": "How many pencils do we have?"
+  },
+  {
+   "s": "Miss White",
+   "t": "We have fourteen pencils. Put them in the box."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v12-1-A1",
+     "type": "choice",
+     "stem": "How many books do they have?",
+     "options": [
+      "Fourteen.",
+      "Twelve.",
+      "Fifteen."
+     ],
+     "answer": "B",
+     "why": "We have twelve books.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-1-A2",
+     "type": "choice",
+     "stem": "How many pencils do they have?",
+     "options": [
+      "Fourteen.",
+      "Twelve.",
+      "Sixteen."
+     ],
+     "answer": "A",
+     "why": "We have fourteen pencils.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-1-A3",
+     "type": "choice",
+     "stem": "What does the teacher say?",
+     "options": [
+      "Count the books.",
+      "Give me the books.",
+      "Put them in the box."
+     ],
+     "answer": "C",
+     "why": "Put them in the box.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v12-1-B1",
+     "type": "fill",
+     "stem": "They have ____ books.",
+     "answers": [
+      [
+       "twelve"
+      ]
+     ],
+     "why": "We have twelve books.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v12-1-B2",
+     "type": "fill",
+     "stem": "They have fourteen ____.",
+     "answers": [
+      [
+       "pencils"
+      ]
+     ],
+     "why": "We have fourteen pencils.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u9-1",
+ "kind": "reading",
+ "title": "What Time Is It?",
+ "subtitle": "考点：时间 / 日常作息 / 介词 at",
+ "unit": "E4U9",
+ "passage": [
+  "It is seven o’clock in the morning. Sam gets up and washes his face. At seven thirty, he has breakfast with his family. He has milk and bread.",
+  "At eight o’clock, Sam goes to school. Class begins at eight thirty. “It’s time for Chinese,” says Sam’s teacher. Sam takes out his book and listens carefully."
+ ],
+ "vocab": "o’clock …点钟 · breakfast 早餐 · begin 开始 · Chinese 语文 · carefully 认真地",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u9-1-A1",
+     "type": "choice",
+     "stem": "What time does Sam get up?",
+     "options": [
+      "At seven o’clock.",
+      "At six o’clock.",
+      "At eight o’clock.",
+      "At nine o’clock."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“seven o’clock in the morning.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-1-A2",
+     "type": "choice",
+     "stem": "What does Sam have for breakfast?",
+     "options": [
+      "Milk and bread.",
+      "Rice and eggs.",
+      "Noodles and tea.",
+      "Cake and juice."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“milk and bread.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-1-A3",
+     "type": "choice",
+     "stem": "When does class begin?",
+     "options": [
+      "At eight thirty.",
+      "At seven thirty.",
+      "At nine thirty.",
+      "At eight o’clock."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“begins at eight thirty.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u9-1-A4",
+     "type": "choice",
+     "stem": "What class is it?",
+     "options": [
+      "Chinese.",
+      "English.",
+      "Maths.",
+      "Music."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“time for Chinese.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u9-1-B1",
+     "type": "tf",
+     "stem": "Sam has breakfast at seven thirty.",
+     "answer": "T",
+     "why": "短文中写道“At seven thirty.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-1-B2",
+     "type": "tf",
+     "stem": "Sam goes to school at nine o’clock.",
+     "answer": "F",
+     "why": "短文中写道“At eight o’clock.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-1-B3",
+     "type": "tf",
+     "stem": "Sam listens carefully in class.",
+     "answer": "T",
+     "why": "短文中写道“listens carefully.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u9-1-C1",
+     "type": "fill",
+     "stem": "Sam gets up at seven ____.",
+     "answers": [
+      [
+       "o’clock"
+      ]
+     ],
+     "why": "原文是“seven o’clock.”，所以空里填 o’clock。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-1-C2",
+     "type": "fill",
+     "stem": "He has breakfast with his ____.",
+     "answers": [
+      [
+       "family"
+      ]
+     ],
+     "why": "原文是“with his family.”，所以空里填 family。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u9-1-C3",
+     "type": "fill",
+     "stem": "It’s time for ____, says the teacher.",
+     "answers": [
+      [
+       "Chinese"
+      ]
+     ],
+     "why": "原文是“time for Chinese.”，所以空里填 Chinese。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q1-read-b",
+ "kind": "cn",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-read-b-A1",
+     "type": "choice",
+     "stem": "“合”怎么读？",
+     "options": [
+      "hé",
+      "hū",
+      "hǎn",
+      "huái"
+     ],
+     "answer": "A",
+     "why": "“合”读 hé（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A2",
+     "type": "choice",
+     "stem": "“情”怎么读？",
+     "options": [
+      "yáng",
+      "qíng",
+      "qí",
+      "dǐng"
+     ],
+     "answer": "B",
+     "why": "“情”读 qíng（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A3",
+     "type": "choice",
+     "stem": "“喜”怎么读？",
+     "options": [
+      "xiǎng",
+      "xǐ",
+      "xiāng",
+      "xiāo"
+     ],
+     "answer": "B",
+     "why": "“喜”读 xǐ（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A4",
+     "type": "choice",
+     "stem": "“胡”怎么读？",
+     "options": [
+      "hái",
+      "hán",
+      "hú",
+      "huǒ"
+     ],
+     "answer": "C",
+     "why": "“胡”读 hú（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A5",
+     "type": "choice",
+     "stem": "“言”怎么读？",
+     "options": [
+      "yán",
+      "lián",
+      "yùn",
+      "yóu"
+     ],
+     "answer": "A",
+     "why": "“言”读 yán（姓氏歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A6",
+     "type": "choice",
+     "stem": "“万”怎么读？",
+     "options": [
+      "wǎng",
+      "wàn",
+      "wú",
+      "miàn"
+     ],
+     "answer": "B",
+     "why": "“万”读 wàn（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A7",
+     "type": "choice",
+     "stem": "“团”怎么读？",
+     "options": [
+      "hán",
+      "tú",
+      "tā",
+      "tuán"
+     ],
+     "answer": "D",
+     "why": "“团”读 tuán（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A8",
+     "type": "choice",
+     "stem": "“吹”怎么读？",
+     "options": [
+      "chuī",
+      "cūn",
+      "chǎo",
+      "cè"
+     ],
+     "answer": "A",
+     "why": "“吹”读 chuī（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A9",
+     "type": "choice",
+     "stem": "“动”怎么读？",
+     "options": [
+      "lìng",
+      "xiāng",
+      "dòng",
+      "wǎng"
+     ],
+     "answer": "C",
+     "why": "“动”读 dòng（猜字谜）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q1-read-b-A10",
+     "type": "choice",
+     "stem": "“眼”怎么读？",
+     "options": [
+      "hǎn",
+      "yǔ",
+      "yǎn",
+      "yǒng"
+     ],
+     "answer": "C",
+     "why": "“眼”读 yǎn（小青蛙）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

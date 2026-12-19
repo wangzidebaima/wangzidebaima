@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q5-read-a",
+ "kind": "cn",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "unit": "Q5",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q5-read-a-A1",
+     "type": "choice",
+     "stem": "“暑”怎么读？",
+     "options": [
+      "zhǔ",
+      "shì",
+      "shén",
+      "shǔ"
+     ],
+     "answer": "D",
+     "why": "“暑”读 shǔ（古对今）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A2",
+     "type": "choice",
+     "stem": "“运”怎么读？",
+     "options": [
+      "yàng",
+      "yùn",
+      "yè",
+      "yòu"
+     ],
+     "answer": "B",
+     "why": "“运”读 yùn（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A3",
+     "type": "choice",
+     "stem": "“迷”怎么读？",
+     "options": [
+      "mí",
+      "máo",
+      "miàn",
+      "mài"
+     ],
+     "answer": "A",
+     "why": "“迷”读 mí（动物儿歌）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A4",
+     "type": "choice",
+     "stem": "“酷”怎么读？",
+     "options": [
+      "kū",
+      "káng",
+      "kuài",
+      "kù"
+     ],
+     "answer": "D",
+     "why": "“酷”读 kù（古对今）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A5",
+     "type": "choice",
+     "stem": "“寒”怎么读？",
+     "options": [
+      "hán",
+      "hǔ",
+      "hài",
+      "lán"
+     ],
+     "answer": "A",
+     "why": "“寒”读 hán（古对今）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A6",
+     "type": "choice",
+     "stem": "“沙”怎么读？",
+     "options": [
+      "shū",
+      "shǒu",
+      "sī",
+      "shā"
+     ],
+     "answer": "D",
+     "why": "“沙”读 shā（操场上）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A7",
+     "type": "choice",
+     "stem": "“玉”怎么读？",
+     "options": [
+      "yù",
+      "yùn",
+      "yī",
+      "yuǎn"
+     ],
+     "answer": "A",
+     "why": "“玉”读 yù（人之初）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A8",
+     "type": "choice",
+     "stem": "“踢”怎么读？",
+     "options": [
+      "tōu",
+      "tī",
+      "táo",
+      "tā"
+     ],
+     "answer": "B",
+     "why": "“踢”读 tī（操场上）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A9",
+     "type": "choice",
+     "stem": "“袍”怎么读？",
+     "options": [
+      "pén",
+      "piāo",
+      "páo",
+      "pàng"
+     ],
+     "answer": "C",
+     "why": "“袍”读 páo（语文园地五）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q5-read-a-A10",
+     "type": "choice",
+     "stem": "“丢”怎么读？",
+     "options": [
+      "dīng",
+      "dǎng",
+      "diū",
+      "diào"
+     ],
+     "answer": "C",
+     "why": "“丢”读 diū（操场上）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

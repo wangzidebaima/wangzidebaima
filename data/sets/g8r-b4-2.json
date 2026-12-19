@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b4-2",
+ "kind": "reading",
+ "title": "The Story of the Light Bulb",
+ "subtitle": "考点：发明故事 / 数字 / 品质",
+ "unit": "E8B4",
+ "passage": [
+  "Before the light bulb, people used candles and oil lamps. They were not bright and could easily start a fire.",
+  "In the 1870s, Thomas Edison and his team tried to make a better light. They tested more than one thousand materials before they found one that could glow for a long time.",
+  "In 1879, Edison’s bulb lit up for over thirteen hours. Later, it could work for more than one thousand hours. Edison once said, “I have not failed. I have just found ten thousand ways that will not work.”"
+ ],
+ "vocab": "candle 蜡烛 · bright 明亮的 · material 材料 · glow 发光 · fail 失败",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b4-2-A1",
+     "type": "choice",
+     "stem": "What did people use before the light bulb?",
+     "options": [
+      "Candles and oil lamps.",
+      "Only torches made of big wood.",
+      "Computers and electric fans.",
+      "Just the sunlight in the sky."
+     ],
+     "answer": "A",
+     "why": "candles and oil lamps.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-2-A2",
+     "type": "choice",
+     "stem": "What problem did old lamps have?",
+     "options": [
+      "They could start a fire.",
+      "They were too bright.",
+      "They were too cheap.",
+      "They were too big."
+     ],
+     "answer": "A",
+     "why": "easily start a fire.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-2-A3",
+     "type": "choice",
+     "stem": "How many materials did Edison test?",
+     "options": [
+      "More than one thousand.",
+      "Only ten or twelve of them.",
+      "About fifty kinds or so.",
+      "Exactly two kinds of them."
+     ],
+     "answer": "A",
+     "why": "more than one thousand materials.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b4-2-A4",
+     "type": "choice",
+     "stem": "What did Edison think of failure?",
+     "options": [
+      "It showed ways that do not work.",
+      "It was a waste of time.",
+      "It meant he should stop.",
+      "It was someone else’s fault."
+     ],
+     "answer": "A",
+     "why": "found ten thousand ways that will not work.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b4-2-B1",
+     "type": "tf",
+     "stem": "Edison’s bulb in 1879 lit up for thirteen hours.",
+     "answer": "T",
+     "why": "over thirteen hours.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-2-B2",
+     "type": "tf",
+     "stem": "Edison worked alone.",
+     "answer": "F",
+     "why": "Edison and his team.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-2-B3",
+     "type": "tf",
+     "stem": "Candles were very bright.",
+     "answer": "F",
+     "why": "not bright.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b4-2-C1",
+     "type": "fill",
+     "stem": "Edison’s team tried to make a ____ light.",
+     "answers": [
+      [
+       "better"
+      ]
+     ],
+     "why": "a better light.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-2-C2",
+     "type": "fill",
+     "stem": "The bulb lit up in ____.",
+     "answers": [
+      [
+       "1879"
+      ]
+     ],
+     "why": "In 1879.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b4-2-C3",
+     "type": "fill",
+     "stem": "Later, the bulb could work for more than one ____ hours.",
+     "answers": [
+      [
+       "thousand"
+      ]
+     ],
+     "why": "one thousand hours.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

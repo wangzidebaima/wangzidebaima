@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K8b",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K8",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K8b-A1",
+     "type": "choice",
+     "stem": "“断”怎么读？",
+     "options": [
+      "duàn",
+      "dàn",
+      "dù",
+      "diàn"
+     ],
+     "answer": "A",
+     "why": "“断”读 duàn（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A2",
+     "type": "choice",
+     "stem": "“柿”怎么读？",
+     "options": [
+      "shì",
+      "shǎng",
+      "sù",
+      "suān"
+     ],
+     "answer": "A",
+     "why": "“柿”读 shì（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A3",
+     "type": "choice",
+     "stem": "“互”怎么读？",
+     "options": [
+      "huàn",
+      "háng",
+      "hù",
+      "shù"
+     ],
+     "answer": "C",
+     "why": "“互”读 hù（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A4",
+     "type": "choice",
+     "stem": "“翻”怎么读？",
+     "options": [
+      "suān",
+      "fān",
+      "fāng",
+      "fǔ"
+     ],
+     "answer": "B",
+     "why": "“翻”读 fān（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A5",
+     "type": "choice",
+     "stem": "“继”怎么读？",
+     "options": [
+      "jǐn",
+      "jù",
+      "jì",
+      "jiàn"
+     ],
+     "answer": "C",
+     "why": "“继”读 jì（大禹治水）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A6",
+     "type": "choice",
+     "stem": "“替”怎么读？",
+     "options": [
+      "tū",
+      "tǒng",
+      "tì",
+      "tán"
+     ],
+     "answer": "C",
+     "why": "“替”读 tì（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A7",
+     "type": "choice",
+     "stem": "“值”怎么读？",
+     "options": [
+      "zhē",
+      "zhào",
+      "zhí",
+      "zhōu"
+     ],
+     "answer": "C",
+     "why": "“值”读 zhí（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A8",
+     "type": "choice",
+     "stem": "“段”怎么读？",
+     "options": [
+      "bàn",
+      "pàn",
+      "dù",
+      "duàn"
+     ],
+     "answer": "D",
+     "why": "“段”读 duàn（黄帝的传说）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A9",
+     "type": "choice",
+     "stem": "“类”怎么读？",
+     "options": [
+      "lèi",
+      "fèi",
+      "làn",
+      "lóng"
+     ],
+     "answer": "A",
+     "why": "“类”读 lèi（羿射九日）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K8b-A10",
+     "type": "choice",
+     "stem": "“源”怎么读？",
+     "options": [
+      "fán",
+      "yíng",
+      "yì",
+      "yuán"
+     ],
+     "answer": "D",
+     "why": "“源”读 yuán（语文园地八）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

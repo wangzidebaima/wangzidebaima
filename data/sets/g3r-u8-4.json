@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u8-4",
+ "kind": "reading",
+ "title": "A Gift for Grandma",
+ "subtitle": "考点：礼物 / 祝福 / What a nice ...!",
+ "unit": "E3U8",
+ "dialogue": [
+  {
+   "s": "Lily",
+   "t": "Tomorrow is Grandma's birthday."
+  },
+  {
+   "s": "Ben",
+   "t": "What gift do you have for her?"
+  },
+  {
+   "s": "Lily",
+   "t": "I have a scarf. It is red and warm."
+  },
+  {
+   "s": "Ben",
+   "t": "What a nice gift! I draw a picture of her."
+  },
+  {
+   "s": "Lily",
+   "t": "She will love it."
+  },
+  {
+   "s": "Ben",
+   "t": "I hope so. Happy birthday, Grandma!"
+  }
+ ],
+ "vocab": "tomorrow 明天 · birthday 生日 · gift 礼物 · scarf 围巾 · warm 暖和的 · picture 图画 · draw 画",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u8-4-A1",
+     "type": "choice",
+     "stem": "Whose birthday is tomorrow?",
+     "options": [
+      "Mum's.",
+      "Ben's.",
+      "Grandma's."
+     ],
+     "answer": "C",
+     "why": "Tomorrow is Grandma's birthday.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u8-4-A2",
+     "type": "choice",
+     "stem": "What is Lily's gift?",
+     "options": [
+      "A scarf.",
+      "A hat.",
+      "A book."
+     ],
+     "answer": "A",
+     "why": "I have a scarf.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u8-4-A3",
+     "type": "choice",
+     "stem": "What does Ben draw?",
+     "options": [
+      "A picture of a dog.",
+      "A picture of Grandma.",
+      "A picture of a house."
+     ],
+     "answer": "B",
+     "why": "I draw a picture of her.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u8-4-B1",
+     "type": "tf",
+     "stem": "Lily's scarf is red.",
+     "answer": "T",
+     "why": "It is red and warm.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-4-B2",
+     "type": "tf",
+     "stem": "Ben buys a scarf for Grandma.",
+     "answer": "F",
+     "why": "Ben draws a picture.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-4-B3",
+     "type": "tf",
+     "stem": "Today is Grandma's birthday.",
+     "answer": "F",
+     "why": "Tomorrow is Grandma's birthday.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u8-4-C1",
+     "type": "fill",
+     "stem": "The scarf is red and ____.",
+     "answers": [
+      [
+       "warm"
+      ]
+     ],
+     "why": "It is red and warm.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-4-C2",
+     "type": "fill",
+     "stem": "What a nice ____!",
+     "answers": [
+      [
+       "gift"
+      ]
+     ],
+     "why": "What a nice gift!",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u8-4-C3",
+     "type": "fill",
+     "stem": "Ben draws a ____.",
+     "answers": [
+      [
+       "picture"
+      ]
+     ],
+     "why": "I draw a picture of her.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

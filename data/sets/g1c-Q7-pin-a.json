@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q7-pin-a",
+ "kind": "cn",
+ "title": "看拼音选字（一）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q7",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q7-pin-a-A1",
+     "type": "choice",
+     "stem": "看拼音「píng」，是哪个字？",
+     "options": [
+      "平",
+      "块",
+      "猴",
+      "啊"
+     ],
+     "answer": "A",
+     "why": "píng 就是“平”（文具的家）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A2",
+     "type": "choice",
+     "stem": "看拼音「xǐ」，是哪个字？",
+     "options": [
+      "洗",
+      "等",
+      "经",
+      "定"
+     ],
+     "answer": "A",
+     "why": "xǐ 就是“洗”（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A3",
+     "type": "choice",
+     "stem": "看拼音「liǎn」，是哪个字？",
+     "options": [
+      "脸",
+      "表",
+      "因",
+      "决"
+     ],
+     "answer": "A",
+     "why": "liǎn 就是“脸”（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A4",
+     "type": "choice",
+     "stem": "看拼音「xìng」，是哪个字？",
+     "options": [
+      "意",
+      "钟",
+      "兴",
+      "盒"
+     ],
+     "answer": "C",
+     "why": "xìng 就是“兴”（小猴子下山）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A5",
+     "type": "choice",
+     "stem": "看拼音「rēng」，是哪个字？",
+     "options": [
+      "块",
+      "意",
+      "已",
+      "扔"
+     ],
+     "answer": "D",
+     "why": "rēng 就是“扔”（小猴子下山）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A6",
+     "type": "choice",
+     "stem": "看拼音「zào」，是哪个字？",
+     "options": [
+      "此",
+      "虎",
+      "等",
+      "皂"
+     ],
+     "answer": "D",
+     "why": "zào 就是“皂”（语文园地七）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A7",
+     "type": "choice",
+     "stem": "看拼音「wèi」，是哪个字？",
+     "options": [
+      "所",
+      "位",
+      "洗",
+      "澡"
+     ],
+     "answer": "B",
+     "why": "wèi 就是“位”（一分钟）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A8",
+     "type": "choice",
+     "stem": "看拼音「jiǎn」，是哪个字？",
+     "options": [
+      "检",
+      "等",
+      "通",
+      "虎"
+     ],
+     "answer": "A",
+     "why": "jiǎn 就是“检”（文具的家）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A9",
+     "type": "choice",
+     "stem": "看拼音「zhāi」，是哪个字？",
+     "options": [
+      "洗",
+      "摘",
+      "因",
+      "满"
+     ],
+     "answer": "B",
+     "why": "zhāi 就是“摘”（小猴子下山）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q7-pin-a-A10",
+     "type": "choice",
+     "stem": "看拼音「xiē」，是哪个字？",
+     "options": [
+      "已",
+      "些",
+      "灯",
+      "检"
+     ],
+     "answer": "B",
+     "why": "xiē 就是“些”（文具的家）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u12-3",
+ "kind": "reading",
+ "title": "My Piggy Bank",
+ "subtitle": "考点：存钱 / save money / 数字",
+ "unit": "E3U12",
+ "dialogue": [
+  {
+   "s": "Ben",
+   "t": "Look at my piggy bank, Lily."
+  },
+  {
+   "s": "Lily",
+   "t": "How much money is in it?"
+  },
+  {
+   "s": "Ben",
+   "t": "There are twenty yuan now."
+  },
+  {
+   "s": "Lily",
+   "t": "What do you want to buy?"
+  },
+  {
+   "s": "Ben",
+   "t": "A new football. It is eighteen yuan."
+  },
+  {
+   "s": "Lily",
+   "t": "Save two more weeks. You can buy it!"
+  }
+ ],
+ "vocab": "piggy bank 存钱罐 · money 钱 · twenty 二十 · eighteen 十八 · football 足球 · save 存 · buy 买",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u12-3-A1",
+     "type": "choice",
+     "stem": "How much money is in the piggy bank?",
+     "options": [
+      "Twenty yuan.",
+      "Eighteen yuan.",
+      "Twelve yuan."
+     ],
+     "answer": "A",
+     "why": "There are twenty yuan now.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u12-3-A2",
+     "type": "choice",
+     "stem": "What does Ben want to buy?",
+     "options": [
+      "A kite.",
+      "A football.",
+      "A bike."
+     ],
+     "answer": "B",
+     "why": "A new football.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u12-3-A3",
+     "type": "choice",
+     "stem": "How much is the football?",
+     "options": [
+      "Twenty yuan.",
+      "Eleven yuan.",
+      "Eighteen yuan."
+     ],
+     "answer": "C",
+     "why": "It is eighteen yuan.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u12-3-B1",
+     "type": "tf",
+     "stem": "Ben has a piggy bank.",
+     "answer": "T",
+     "why": "Look at my piggy bank.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-3-B2",
+     "type": "tf",
+     "stem": "The football is twenty yuan.",
+     "answer": "F",
+     "why": "It is eighteen yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-3-B3",
+     "type": "tf",
+     "stem": "Lily asks about the money.",
+     "answer": "T",
+     "why": "How much money is in it?",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u12-3-C1",
+     "type": "fill",
+     "stem": "Look at my ____ bank.",
+     "answers": [
+      [
+       "piggy"
+      ]
+     ],
+     "why": "my piggy bank",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-3-C2",
+     "type": "fill",
+     "stem": "I want a new ____.",
+     "answers": [
+      [
+       "football"
+      ]
+     ],
+     "why": "A new football.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u12-3-C3",
+     "type": "fill",
+     "stem": "Save two more ____.",
+     "answers": [
+      [
+       "weeks"
+      ]
+     ],
+     "why": "Save two more weeks.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

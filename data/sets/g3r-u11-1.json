@@ -1,0 +1,156 @@
+{
+ "id": "g3r-u11-1",
+ "kind": "reading",
+ "title": "Do You Have Old Things?",
+ "subtitle": "考点：旧物 / Do you have ...? / Yes, I do.",
+ "unit": "E3U11",
+ "dialogue": [
+  {
+   "s": "Ben",
+   "t": "Do you have any old things at home, Amy?"
+  },
+  {
+   "s": "Amy",
+   "t": "Yes, I do. I have an old watch."
+  },
+  {
+   "s": "Ben",
+   "t": "Whose is it?"
+  },
+  {
+   "s": "Amy",
+   "t": "It is my grandpa's. It is very old."
+  },
+  {
+   "s": "Ben",
+   "t": "Does it still work?"
+  },
+  {
+   "s": "Amy",
+   "t": "Yes, it does. Grandpa keeps it with care."
+  }
+ ],
+ "vocab": "old 旧的 · watch 手表 · whose 谁的 · grandpa 爷爷 · work 工作/运转 · keep 保存 · care 爱护",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-u11-1-A1",
+     "type": "choice",
+     "stem": "What old thing does Amy have?",
+     "options": [
+      "A watch.",
+      "A clock.",
+      "A radio."
+     ],
+     "answer": "A",
+     "why": "I have an old watch.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u11-1-A2",
+     "type": "choice",
+     "stem": "Whose watch is it?",
+     "options": [
+      "Dad's.",
+      "Grandpa's.",
+      "Ben's."
+     ],
+     "answer": "B",
+     "why": "It is my grandpa's.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-u11-1-A3",
+     "type": "choice",
+     "stem": "Does the watch still work?",
+     "options": [
+      "No, it doesn't.",
+      "It is broken.",
+      "Yes, it does."
+     ],
+     "answer": "C",
+     "why": "Yes, it does.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-u11-1-B1",
+     "type": "tf",
+     "stem": "Amy has an old watch.",
+     "answer": "T",
+     "why": "I have an old watch.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u11-1-B2",
+     "type": "tf",
+     "stem": "The watch is Amy's dad's.",
+     "answer": "F",
+     "why": "It is my grandpa's.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u11-1-B3",
+     "type": "tf",
+     "stem": "Grandpa keeps the watch with care.",
+     "answer": "T",
+     "why": "Grandpa keeps it with care.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-u11-1-C1",
+     "type": "fill",
+     "stem": "I have an ____ watch.",
+     "answers": [
+      [
+       "old"
+      ]
+     ],
+     "why": "an old watch",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u11-1-C2",
+     "type": "fill",
+     "stem": "It is my ____'s.",
+     "answers": [
+      [
+       "grandpa"
+      ]
+     ],
+     "why": "It is my grandpa's.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-u11-1-C3",
+     "type": "fill",
+     "stem": "Yes, it ____.",
+     "answers": [
+      [
+       "does"
+      ]
+     ],
+     "why": "Yes, it does.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

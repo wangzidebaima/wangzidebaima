@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b2-3",
+ "kind": "reading",
+ "title": "Weekend Plans",
+ "subtitle": "考点：计划 / 天气 / be going to",
+ "unit": "RB2",
+ "passage": [
+  "This weekend, my family is going to have a short trip to Green Lake. The weather report says it will be sunny and warm on Saturday, but it will rain on Sunday. So we are going to go on Saturday.",
+  "We will take the bus at eight in the morning. My mother is going to make some sandwiches, and my father is going to bring his camera. My little sister wants to feed the ducks, so she will take some bread. In the afternoon, we are going to rent a boat and enjoy the lake. We will come back before dinner."
+ ],
+ "vocab": "weekend 周末 · weather report 天气预报 · camera 相机 · feed 喂 · rent 租",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b2-3-A1",
+     "type": "choice",
+     "stem": "Where is the family going?",
+     "options": [
+      "To Green Lake.",
+      "To a big museum.",
+      "To the zoo.",
+      "To the beach."
+     ],
+     "answer": "A",
+     "why": "Green Lake.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-3-A2",
+     "type": "choice",
+     "stem": "Why will they go on Saturday?",
+     "options": [
+      "It will be sunny and warm.",
+      "It will be rainy and cold.",
+      "It will be windy and cool.",
+      "It will be snowy and wet."
+     ],
+     "answer": "A",
+     "why": "sunny and warm on Saturday.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-3-A3",
+     "type": "choice",
+     "stem": "What will the sister bring?",
+     "options": [
+      "Some bread.",
+      "Some fruit.",
+      "Some milk.",
+      "Some books."
+     ],
+     "answer": "A",
+     "why": "take some bread.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-3-A4",
+     "type": "choice",
+     "stem": "What will they do in the afternoon?",
+     "options": [
+      "Rent a boat.",
+      "Climb a hill.",
+      "Go swimming.",
+      "Play football."
+     ],
+     "answer": "A",
+     "why": "rent a boat.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b2-3-B1",
+     "type": "tf",
+     "stem": "They will go by bus.",
+     "answer": "T",
+     "why": "take the bus.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-3-B2",
+     "type": "tf",
+     "stem": "Father will make the sandwiches.",
+     "answer": "F",
+     "why": "My mother.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-3-B3",
+     "type": "tf",
+     "stem": "They will come back before dinner.",
+     "answer": "T",
+     "why": "before dinner.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b2-3-C1",
+     "type": "fill",
+     "stem": "It will rain on ____.",
+     "answers": [
+      [
+       "Sunday"
+      ]
+     ],
+     "why": "rain on Sunday.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-3-C2",
+     "type": "fill",
+     "stem": "Father will bring his ____.",
+     "answers": [
+      [
+       "camera"
+      ]
+     ],
+     "why": "his camera.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-3-C3",
+     "type": "fill",
+     "stem": "The sister wants to feed the ____.",
+     "answers": [
+      [
+       "ducks"
+      ]
+     ],
+     "why": "feed the ducks.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

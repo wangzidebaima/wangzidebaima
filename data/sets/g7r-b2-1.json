@@ -1,0 +1,151 @@
+{
+ "id": "g7r-b2-1",
+ "kind": "reading",
+ "title": "A Day in Jim’s Life",
+ "subtitle": "考点：日常作息 / 时间 / 顺序",
+ "unit": "RB2",
+ "passage": [
+  "Jim is a middle school student. He gets up at 6:30 every morning. He brushes his teeth, washes his face and has breakfast with his parents. He usually eats an egg and drinks a glass of milk.",
+  "He goes to school by bike. School starts at 7:50. In the afternoon, he has two classes and then plays football for an hour. He gets home at 5:30 and helps his mother cook dinner. After dinner, he does his homework and reads for half an hour. He goes to bed at 9:30."
+ ],
+ "vocab": "brush 刷 · usually 通常 · by bike 骑自行车 · cook 烹饪 · half an hour 半小时",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-b2-1-A1",
+     "type": "choice",
+     "stem": "What time does Jim get up?",
+     "options": [
+      "At 6:30.",
+      "At 7:30.",
+      "At 5:30.",
+      "At 7:00."
+     ],
+     "answer": "A",
+     "why": "He gets up at 6:30 every morning.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-1-A2",
+     "type": "choice",
+     "stem": "How does Jim go to school?",
+     "options": [
+      "By bike.",
+      "By bus.",
+      "On foot.",
+      "By car."
+     ],
+     "answer": "A",
+     "why": "by bike.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-1-A3",
+     "type": "choice",
+     "stem": "What does Jim do after afternoon classes?",
+     "options": [
+      "He plays football.",
+      "He plays basketball.",
+      "He goes shopping.",
+      "He watches TV."
+     ],
+     "answer": "A",
+     "why": "plays football for an hour.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-b2-1-A4",
+     "type": "choice",
+     "stem": "When does Jim go to bed?",
+     "options": [
+      "At 9:30.",
+      "At 8:30.",
+      "At 10:30.",
+      "At 9:00."
+     ],
+     "answer": "A",
+     "why": "He goes to bed at 9:30.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-b2-1-B1",
+     "type": "tf",
+     "stem": "Jim usually eats an egg for breakfast.",
+     "answer": "T",
+     "why": "an egg.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-1-B2",
+     "type": "tf",
+     "stem": "Jim gets home at 7:30.",
+     "answer": "F",
+     "why": "5:30.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-1-B3",
+     "type": "tf",
+     "stem": "Jim helps his mother cook dinner.",
+     "answer": "T",
+     "why": "helps his mother cook.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g7r-b2-1-C1",
+     "type": "fill",
+     "stem": "School starts at ____.",
+     "answers": [
+      [
+       "7:50"
+      ]
+     ],
+     "why": "7:50.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-1-C2",
+     "type": "fill",
+     "stem": "He drinks a glass of ____.",
+     "answers": [
+      [
+       "milk"
+      ]
+     ],
+     "why": "a glass of milk.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-b2-1-C3",
+     "type": "fill",
+     "stem": "He reads for half an ____.",
+     "answers": [
+      [
+       "hour"
+      ]
+     ],
+     "why": "half an hour.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

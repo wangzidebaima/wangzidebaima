@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v7-4",
+ "kind": "listening",
+ "title": "My Teachers",
+ "subtitle": "对话",
+ "unit": "E3U7",
+ "speakers": {
+  "Lily": "c1",
+  "Sam": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Lily",
+   "t": "Who's that woman, Sam?"
+  },
+  {
+   "s": "Sam",
+   "t": "That's Miss White. She's our English teacher."
+  },
+  {
+   "s": "Lily",
+   "t": "She's very nice. And who's that man?"
+  },
+  {
+   "s": "Sam",
+   "t": "He's Mr Green. He's a teacher, too."
+  },
+  {
+   "s": "Lily",
+   "t": "Today I have English class. Great!"
+  },
+  {
+   "s": "Sam",
+   "t": "Me, too. Let's go to class."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v7-4-A1",
+     "type": "choice",
+     "stem": "Who is the English teacher?",
+     "options": [
+      "Miss White.",
+      "Mr Green.",
+      "Miss Green."
+     ],
+     "answer": "A",
+     "why": "That's Miss White. She's our English teacher.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-4-A2",
+     "type": "choice",
+     "stem": "What does Mr Green do?",
+     "options": [
+      "A student.",
+      "A classmate.",
+      "A teacher."
+     ],
+     "answer": "C",
+     "why": "He's Mr Green. He's a teacher, too.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-4-A3",
+     "type": "choice",
+     "stem": "What does Sam say?",
+     "options": [
+      "Let me help.",
+      "Let's go to class.",
+      "After you."
+     ],
+     "answer": "B",
+     "why": "Me, too. Let's go to class.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v7-4-B1",
+     "type": "fill",
+     "stem": "Miss White is our ____ teacher.",
+     "answers": [
+      [
+       "english"
+      ]
+     ],
+     "why": "She's our English teacher.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-4-B2",
+     "type": "fill",
+     "stem": "Lily says Miss White is very ____.",
+     "answers": [
+      [
+       "nice"
+      ]
+     ],
+     "why": "She's very nice.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

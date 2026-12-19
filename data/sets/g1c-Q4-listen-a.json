@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q4-listen-a",
+ "kind": "cn",
+ "title": "听音选字（一）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q4",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q4-listen-a-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "鲜",
+      "窗",
+      "衣",
+      "讲"
+     ],
+     "answer": "C",
+     "why": "这个字是“衣”，读 yī（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "衣。衣。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "敢",
+      "肉",
+      "部",
+      "乱"
+     ],
+     "answer": "B",
+     "why": "这个字是“肉”，读 ròu（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "肉。肉。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "视",
+      "粽",
+      "勇",
+      "望"
+     ],
+     "answer": "B",
+     "why": "这个字是“粽”，读 zòng（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "粽。粽。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "胆",
+      "节",
+      "米",
+      "端"
+     ],
+     "answer": "A",
+     "why": "这个字是“胆”，读 dǎn（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "胆。胆。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "疑",
+      "故",
+      "煮",
+      "册"
+     ],
+     "answer": "A",
+     "why": "这个字是“疑”，读 yí（静夜思）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "疑。疑。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "机",
+      "总",
+      "胆",
+      "部"
+     ],
+     "answer": "D",
+     "why": "这个字是“部”，读 bù（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "部。部。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "勇",
+      "拉",
+      "机",
+      "低"
+     ],
+     "answer": "C",
+     "why": "这个字是“机”，读 jī（语文园地四）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "机。机。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "米",
+      "敢",
+      "笑",
+      "窗"
+     ],
+     "answer": "B",
+     "why": "这个字是“敢”，读 gǎn（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "敢。敢。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "鲜",
+      "盼",
+      "勇",
+      "故"
+     ],
+     "answer": "A",
+     "why": "这个字是“鲜”，读 xiān（端午粽）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "鲜。鲜。"
+    },
+    {
+     "id": "g1c-Q4-listen-a-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "粽",
+      "静",
+      "部",
+      "再"
+     ],
+     "answer": "D",
+     "why": "这个字是“再”，读 zài（夜色）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "再。再。"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,158 @@
+{
+ "id": "g3r-a1",
+ "kind": "reading",
+ "title": "My Pet Dog",
+ "subtitle": "考点：宠物 / 颜色 / 喜好 / can",
+ "unit": "E3RA",
+ "passage": [
+  "I have a pet dog. His name is Lucky. He is small and brown. He has two big black eyes and a short tail.",
+  "Lucky likes bones and balls. He can run and jump. He cannot swim. Every day I play with him in the park. I love Lucky very much."
+ ],
+ "vocab": "pet 宠物 · small 小的 · brown 棕色的 · tail 尾巴 · bone 骨头 · ball 球 · swim 游泳",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-a1-A1",
+     "type": "choice",
+     "stem": "What colour is Lucky?",
+     "options": [
+      "Brown.",
+      "Black.",
+      "White."
+     ],
+     "answer": "A",
+     "why": "原文：He is small and brown.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-a1-A2",
+     "type": "choice",
+     "stem": "What does Lucky like?",
+     "options": [
+      "Cakes and milk.",
+      "Fish and rice.",
+      "Bones and balls."
+     ],
+     "answer": "C",
+     "why": "原文：Lucky likes bones and balls.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-a1-A3",
+     "type": "choice",
+     "stem": "Where does the writer play with Lucky?",
+     "options": [
+      "In the park.",
+      "At school.",
+      "In the zoo."
+     ],
+     "answer": "A",
+     "why": "原文：Every day I play with him in the park.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-a1-B1",
+     "type": "tf",
+     "stem": "Lucky is a big dog.",
+     "answer": "F",
+     "why": "原文说他 small（小的）。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a1-B2",
+     "type": "tf",
+     "stem": "Lucky can jump.",
+     "answer": "T",
+     "why": "原文：He can run and jump.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a1-B3",
+     "type": "tf",
+     "stem": "Lucky can swim.",
+     "answer": "F",
+     "why": "原文：He cannot swim。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "brown",
+    "bones",
+    "run",
+    "park"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g3r-a1-C1",
+     "type": "fill",
+     "stem": "Lucky is small and ____.",
+     "answers": [
+      [
+       "brown"
+      ]
+     ],
+     "why": "原文：small and brown。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a1-C2",
+     "type": "fill",
+     "stem": "Lucky likes ____ and balls.",
+     "answers": [
+      [
+       "bones"
+      ]
+     ],
+     "why": "原文：likes bones and balls。",
+     "pts": 1
+    },
+    {
+     "id": "g3r-a1-C3",
+     "type": "fill",
+     "stem": "Lucky can ____ and jump.",
+     "answers": [
+      [
+       "run"
+      ]
+     ],
+     "why": "原文：can run and jump。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g3r-a1-D1",
+     "type": "self",
+     "stem": "Do you have a pet? （用英语写 1 句）",
+     "ref": "I have a cat. / I do not have a pet.",
+     "points": [
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

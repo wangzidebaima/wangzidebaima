@@ -1,0 +1,178 @@
+{
+ "id": "g5r-a1",
+ "kind": "reading",
+ "title": "Tom's Busy Saturday",
+ "subtitle": "考点：日常作息 / 时间表达 / 一般现在时",
+ "unit": "E5RA",
+ "passage": [
+  "Tom is a boy in Grade 5. He likes Saturdays because he can do many things. He gets up at seven o’clock. He has breakfast at half past seven. After breakfast, he does his homework for an hour.",
+  "At ten o’clock, Tom goes to the park with his dad. They play basketball there. At twelve, they go home and have lunch. In the afternoon, Tom has a piano class. It starts at two and ends at three.",
+  "In the evening, Tom watches TV with his mother. He goes to bed at nine o’clock. Tom says, “Saturday is busy but happy!”"
+ ],
+ "vocab": "get up 起床 · homework 作业 · piano 钢琴 · class 课 · start 开始 · end 结束",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g5r-a1-A1",
+     "type": "choice",
+     "stem": "When does Tom get up on Saturday?",
+     "options": [
+      "At six o’clock.",
+      "At seven o’clock.",
+      "At eight o’clock.",
+      "At half past eight."
+     ],
+     "answer": "B",
+     "why": "原文：He gets up at seven o’clock.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a1-A2",
+     "type": "choice",
+     "stem": "What does Tom do after breakfast?",
+     "options": [
+      "He plays basketball.",
+      "He goes to bed.",
+      "He does his homework.",
+      "He has a piano class."
+     ],
+     "answer": "C",
+     "why": "原文：After breakfast, he does his homework for an hour.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a1-A3",
+     "type": "choice",
+     "stem": "Where does Tom play basketball?",
+     "options": [
+      "At school.",
+      "At home.",
+      "In the park.",
+      "In the gym."
+     ],
+     "answer": "C",
+     "why": "原文：Tom goes to the park with his dad. They play basketball there.",
+     "pts": 2
+    },
+    {
+     "id": "g5r-a1-A4",
+     "type": "choice",
+     "stem": "When does Tom’s piano class end?",
+     "options": [
+      "At three o’clock.",
+      "At two o’clock.",
+      "At four o’clock.",
+      "At twelve."
+     ],
+     "answer": "A",
+     "why": "原文：It starts at two and ends at three.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g5r-a1-B1",
+     "type": "tf",
+     "stem": "Tom plays basketball with his mother.",
+     "answer": "F",
+     "why": "原文：He goes to the park with his dad.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a1-B2",
+     "type": "tf",
+     "stem": "Tom has lunch at home.",
+     "answer": "T",
+     "why": "原文：At twelve, they go home and have lunch.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a1-B3",
+     "type": "tf",
+     "stem": "Tom goes to bed at ten o’clock.",
+     "answer": "F",
+     "why": "原文：He goes to bed at nine o’clock.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "basketball",
+    "homework",
+    "piano",
+    "park",
+    "bed"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g5r-a1-C1",
+     "type": "fill",
+     "stem": "Tom does his ____ after breakfast.",
+     "answers": [
+      [
+       "homework"
+      ]
+     ],
+     "why": "原文：he does his homework.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a1-C2",
+     "type": "fill",
+     "stem": "Tom plays ____ with his dad in the park.",
+     "answers": [
+      [
+       "basketball"
+      ]
+     ],
+     "why": "原文：They play basketball there.",
+     "pts": 1
+    },
+    {
+     "id": "g5r-a1-C3",
+     "type": "fill",
+     "stem": "Tom has a ____ class in the afternoon.",
+     "answers": [
+      [
+       "piano"
+      ]
+     ],
+     "why": "原文：Tom has a piano class.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g5r-a1-D1",
+     "type": "self",
+     "stem": "What do you usually do on Saturday? （用英语写 1~2 句）",
+     "ref": "I usually do my homework in the morning and play with my friends in the afternoon.",
+     "points": [
+      "说出做的事",
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

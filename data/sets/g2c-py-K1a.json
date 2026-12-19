@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K1a",
+ "title": "看字选拼音（一）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K1a-A1",
+     "type": "choice",
+     "stem": "“袄”怎么读？",
+     "options": [
+      "ǎo",
+      "àn",
+      "dǎo",
+      "qiǎo"
+     ],
+     "answer": "A",
+     "why": "“袄”读 ǎo（找春天）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A2",
+     "type": "choice",
+     "stem": "“妆”怎么读？",
+     "options": [
+      "gōng",
+      "róng",
+      "jìng",
+      "zhuāng"
+     ],
+     "answer": "D",
+     "why": "“妆”读 zhuāng（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A3",
+     "type": "choice",
+     "stem": "“厅”怎么读？",
+     "options": [
+      "sǒng",
+      "lèng",
+      "tīng",
+      "tán"
+     ],
+     "answer": "C",
+     "why": "“厅”读 tīng（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A4",
+     "type": "choice",
+     "stem": "“亭”怎么读？",
+     "options": [
+      "tíng",
+      "tòng",
+      "zhōng",
+      "dīng"
+     ],
+     "answer": "A",
+     "why": "“亭”读 tíng（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A5",
+     "type": "choice",
+     "stem": "“醉”怎么读？",
+     "options": [
+      "zuì",
+      "zī",
+      "zhí",
+      "guì"
+     ],
+     "answer": "A",
+     "why": "“醉”读 zuì（古诗二首）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A6",
+     "type": "choice",
+     "stem": "“勃”怎么读？",
+     "options": [
+      "bài",
+      "bō",
+      "bó",
+      "bēi"
+     ],
+     "answer": "C",
+     "why": "“勃”读 bó（邓小平爷爷植树）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A7",
+     "type": "choice",
+     "stem": "“挥”怎么读？",
+     "options": [
+      "guī",
+      "huàn",
+      "huì",
+      "huī"
+     ],
+     "answer": "D",
+     "why": "“挥”读 huī（邓小平爷爷植树）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A8",
+     "type": "choice",
+     "stem": "“符”怎么读？",
+     "options": [
+      "fěn",
+      "fǔ",
+      "fú",
+      "fèi"
+     ],
+     "answer": "C",
+     "why": "“符”读 fú（找春天）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A9",
+     "type": "choice",
+     "stem": "“询”怎么读？",
+     "options": [
+      "xiǎng",
+      "xiū",
+      "xíng",
+      "xún"
+     ],
+     "answer": "D",
+     "why": "“询”读 xún（语文园地一）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K1a-A10",
+     "type": "choice",
+     "stem": "“籽”怎么读？",
+     "options": [
+      "zhí",
+      "zhào",
+      "zuì",
+      "zǐ"
+     ],
+     "answer": "D",
+     "why": "“籽”读 zǐ（开满鲜花的小路）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

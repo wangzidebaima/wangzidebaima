@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b6-1",
+ "kind": "reading",
+ "title": "The Dragon Boat Festival",
+ "subtitle": "考点：端午节 / 习俗 / 一般现在时",
+ "unit": "E4B6",
+ "passage": [
+  "The Dragon Boat Festival is in May or June. People remember a poet named Qu Yuan on this day. They eat zongzi and watch dragon boat races.",
+  "Zongzi is made of sticky rice. Some zongzi have meat inside, and some are sweet. My family makes zongzi together every year. It is a lot of fun."
+ ],
+ "vocab": "festival 节日 · poet 诗人 · zongzi 粽子 · sticky rice 糯米 · race 比赛",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b6-1-A1",
+     "type": "choice",
+     "stem": "Whom do people remember on this day?",
+     "options": [
+      "A poet named Qu Yuan.",
+      "A king named Li Bai.",
+      "A doctor named Hua.",
+      "A farmer named Wang."
+     ],
+     "answer": "A",
+     "why": "a poet named Qu Yuan.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b6-1-A2",
+     "type": "choice",
+     "stem": "What do people eat on this day?",
+     "options": [
+      "Zongzi.",
+      "Mooncakes.",
+      "Dumplings.",
+      "Noodles."
+     ],
+     "answer": "A",
+     "why": "They eat zongzi.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b6-1-A3",
+     "type": "choice",
+     "stem": "What is zongzi made of?",
+     "options": [
+      "Sticky rice.",
+      "White bread.",
+      "Yellow corn.",
+      "Brown beans."
+     ],
+     "answer": "A",
+     "why": "made of sticky rice.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b6-1-A4",
+     "type": "choice",
+     "stem": "Who makes zongzi with the writer?",
+     "options": [
+      "The writer’s family.",
+      "The writer’s teacher.",
+      "The writer’s friend.",
+      "The writer’s doctor."
+     ],
+     "answer": "A",
+     "why": "My family makes zongzi together.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b6-1-B1",
+     "type": "tf",
+     "stem": "The festival is in October.",
+     "answer": "F",
+     "why": "May or June.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b6-1-B2",
+     "type": "tf",
+     "stem": "People watch dragon boat races.",
+     "answer": "T",
+     "why": "watch dragon boat races.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b6-1-B3",
+     "type": "tf",
+     "stem": "All zongzi are sweet.",
+     "answer": "F",
+     "why": "Some zongzi have meat inside.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b6-1-C1",
+     "type": "fill",
+     "stem": "People remember a ____ on this day.",
+     "answers": [
+      [
+       "poet"
+      ]
+     ],
+     "why": "a poet named Qu Yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b6-1-C2",
+     "type": "fill",
+     "stem": "Zongzi is made of ____ rice.",
+     "answers": [
+      [
+       "sticky"
+      ]
+     ],
+     "why": "sticky rice.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b6-1-C3",
+     "type": "fill",
+     "stem": "My family makes zongzi ____ every year.",
+     "answers": [
+      [
+       "together"
+      ]
+     ],
+     "why": "makes zongzi together.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "id": "g3l-v9-4",
+ "kind": "listening",
+ "title": "We Learn in Class",
+ "subtitle": "对话",
+ "unit": "E3U9",
+ "speakers": {
+  "Mike": "c1",
+  "Tom": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Mike",
+   "t": "What do you have in class, Tom?"
+  },
+  {
+   "s": "Tom",
+   "t": "I have a book, a pen and some paper."
+  },
+  {
+   "s": "Mike",
+   "t": "Do you use a computer?"
+  },
+  {
+   "s": "Tom",
+   "t": "Yes, I do. We learn with it."
+  },
+  {
+   "s": "Mike",
+   "t": "I can see, hear, smell and taste. I learn in many ways!"
+  },
+  {
+   "s": "Tom",
+   "t": "Me, too."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v9-4-A1",
+     "type": "choice",
+     "stem": "What does Tom have in class?",
+     "options": [
+      "A ruler and a bag.",
+      "A book, a pen and some paper.",
+      "A computer."
+     ],
+     "answer": "B",
+     "why": "I have a book, a pen and some paper.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-4-A2",
+     "type": "choice",
+     "stem": "Do they use a computer?",
+     "options": [
+      "No, they don't.",
+      "Tom has two.",
+      "Yes, they do."
+     ],
+     "answer": "C",
+     "why": "Yes, I do. We learn with it.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-4-A3",
+     "type": "choice",
+     "stem": "What can Mike do?",
+     "options": [
+      "See, hear, smell and taste.",
+      "Sing and dance.",
+      "Draw and sing."
+     ],
+     "answer": "A",
+     "why": "I can see, hear, smell and taste.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v9-4-B1",
+     "type": "fill",
+     "stem": "Tom has a book, a pen and some ____.",
+     "answers": [
+      [
+       "paper"
+      ]
+     ],
+     "why": "I have a book, a pen and some paper.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v9-4-B2",
+     "type": "fill",
+     "stem": "They learn with a ____.",
+     "answers": [
+      [
+       "computer"
+      ]
+     ],
+     "why": "Yes, I do. We learn with it.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

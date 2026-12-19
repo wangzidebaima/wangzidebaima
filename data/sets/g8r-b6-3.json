@@ -1,0 +1,152 @@
+{
+ "id": "g8r-b6-3",
+ "kind": "reading",
+ "title": "Traveling by Train",
+ "subtitle": "考点：出行 / 优缺点 / 观点",
+ "unit": "E8B6",
+ "passage": [
+  "Last month, Mia traveled from Xi’an to Chengdu by high-speed train. The trip took about three hours, and the train was quiet and comfortable. She had a window seat, so she could enjoy the mountains and rivers along the way.",
+  "Her uncle, who prefers flying, asked, “Isn’t it easier to take a plane?” Mia smiled. “Planes are faster in the air, but you have to arrive at the airport early and wait for your bags. The station is in the city, so I saved time.”",
+  "Mia also likes that trains are better for the environment because they produce less pollution than planes. “Next time,” she says, “I want to try the sleeper train in Tibet.”"
+ ],
+ "vocab": "high-speed 高速的 · comfortable 舒适的 · prefer 更喜欢 · pollution 污染 · sleeper train 卧铺列车",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g8r-b6-3-A1",
+     "type": "choice",
+     "stem": "How long was Mia’s train trip?",
+     "options": [
+      "About three hours.",
+      "About eight hours.",
+      "About thirty minutes.",
+      "About two days."
+     ],
+     "answer": "A",
+     "why": "about three hours.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-3-A2",
+     "type": "choice",
+     "stem": "Why did Mia choose a window seat?",
+     "options": [
+      "To enjoy the view.",
+      "To avoid the sun.",
+      "To sit near friends.",
+      "To read in the dark."
+     ],
+     "answer": "A",
+     "why": "enjoy the mountains and rivers.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-3-A3",
+     "type": "choice",
+     "stem": "Why does she think trains save time?",
+     "options": [
+      "The station is in the city.",
+      "Trains never stop anywhere.",
+      "Planes fly too slowly.",
+      "Tickets are very cheap."
+     ],
+     "answer": "A",
+     "why": "The station is in the city.",
+     "pts": 2
+    },
+    {
+     "id": "g8r-b6-3-A4",
+     "type": "choice",
+     "stem": "What does she want to try next?",
+     "options": [
+      "The sleeper train in Tibet.",
+      "A boat down the river.",
+      "A plane to Beijing.",
+      "A bus across the desert."
+     ],
+     "answer": "A",
+     "why": "sleeper train in Tibet.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g8r-b6-3-B1",
+     "type": "tf",
+     "stem": "Mia’s uncle prefers flying.",
+     "answer": "T",
+     "why": "who prefers flying.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-3-B2",
+     "type": "tf",
+     "stem": "Trains cause more pollution than planes.",
+     "answer": "F",
+     "why": "less pollution than planes.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-3-B3",
+     "type": "tf",
+     "stem": "The train trip was noisy.",
+     "answer": "F",
+     "why": "quiet and comfortable.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g8r-b6-3-C1",
+     "type": "fill",
+     "stem": "Mia traveled from Xi’an to ____.",
+     "answers": [
+      [
+       "Chengdu"
+      ]
+     ],
+     "why": "to Chengdu.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-3-C2",
+     "type": "fill",
+     "stem": "Trains are better for the ____.",
+     "answers": [
+      [
+       "environment"
+      ]
+     ],
+     "why": "for the environment.",
+     "pts": 1
+    },
+    {
+     "id": "g8r-b6-3-C3",
+     "type": "fill",
+     "stem": "With a plane you must wait for your ____.",
+     "answers": [
+      [
+       "bags"
+      ]
+     ],
+     "why": "wait for your bags.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

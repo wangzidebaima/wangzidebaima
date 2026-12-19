@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q1-listen-b",
+ "kind": "cn",
+ "title": "听音选字（二）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-listen-b-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "凉",
+      "降",
+      "李",
+      "古"
+     ],
+     "answer": "D",
+     "why": "这个字是“古”，读 gǔ（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "古。古。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "请",
+      "猜",
+      "晴",
+      "计"
+     ],
+     "answer": "C",
+     "why": "这个字是“晴”，读 qíng（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "晴。晴。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "胡",
+      "古",
+      "边",
+      "游"
+     ],
+     "answer": "D",
+     "why": "这个字是“游”，读 yóu（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "游。游。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "欢",
+      "组",
+      "霜",
+      "团"
+     ],
+     "answer": "D",
+     "why": "这个字是“团”，读 tuán（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "团。团。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "入",
+      "眼",
+      "事",
+      "喜"
+     ],
+     "answer": "A",
+     "why": "这个字是“入”，读 rù（春夏秋冬）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "入。入。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "感",
+      "护",
+      "落",
+      "河"
+     ],
+     "answer": "B",
+     "why": "这个字是“护”，读 hù（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "护。护。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "吴",
+      "形",
+      "落",
+      "边"
+     ],
+     "answer": "A",
+     "why": "这个字是“吴”，读 wú（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "吴。吴。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "胡",
+      "万",
+      "减",
+      "池"
+     ],
+     "answer": "A",
+     "why": "这个字是“胡”，读 hú（姓氏歌）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "胡。胡。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "万",
+      "张",
+      "组",
+      "吹"
+     ],
+     "answer": "A",
+     "why": "这个字是“万”，读 wàn（猜字谜）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "万。万。"
+    },
+    {
+     "id": "g1c-Q1-listen-b-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "吹",
+      "欢",
+      "眼",
+      "时"
+     ],
+     "answer": "C",
+     "why": "这个字是“眼”，读 yǎn（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "眼。眼。"
+    }
+   ]
+  }
+ ]
+}

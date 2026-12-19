@@ -1,0 +1,157 @@
+{
+ "id": "g4r-b4-2",
+ "kind": "reading",
+ "title": "At the Fruit Shop",
+ "subtitle": "考点：购物 / 价格 / 对话",
+ "unit": "E4B4",
+ "passage": [
+  "Shop keeper: Good morning! What would you like?",
+  "Amy: Good morning! I’d like some apples, please. How much are they?",
+  "Shop keeper: They are six yuan a kilo.",
+  "Amy: OK. I’ll take two kilos. And I want some bananas, too.",
+  "Shop keeper: Bananas are four yuan a kilo. Here you are. That’s sixteen yuan in all.",
+  "Amy: Here is twenty yuan.",
+  "Shop keeper: Here is your change, four yuan. Thank you!",
+  "Amy: Thank you! Bye!"
+ ],
+ "vocab": "shop keeper 店主 · kilo 公斤 · banana 香蕉 · change 找零 · in all 总共",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b4-2-A1",
+     "type": "choice",
+     "stem": "What does Amy want first?",
+     "options": [
+      "Some apples.",
+      "Some pears.",
+      "Some grapes.",
+      "Some oranges."
+     ],
+     "answer": "A",
+     "why": "some apples.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-2-A2",
+     "type": "choice",
+     "stem": "How much are the apples?",
+     "options": [
+      "Six yuan a kilo.",
+      "Four yuan a kilo.",
+      "Eight yuan a kilo.",
+      "Ten yuan a kilo."
+     ],
+     "answer": "A",
+     "why": "six yuan a kilo.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-2-A3",
+     "type": "choice",
+     "stem": "How much is the total?",
+     "options": [
+      "Sixteen yuan.",
+      "Twenty yuan.",
+      "Twelve yuan.",
+      "Four yuan."
+     ],
+     "answer": "A",
+     "why": "sixteen yuan in all.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b4-2-A4",
+     "type": "choice",
+     "stem": "How much change does Amy get?",
+     "options": [
+      "Four yuan.",
+      "Six yuan.",
+      "Ten yuan.",
+      "Two yuan."
+     ],
+     "answer": "A",
+     "why": "change, four yuan.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b4-2-B1",
+     "type": "tf",
+     "stem": "Amy buys two kilos of apples.",
+     "answer": "T",
+     "why": "two kilos.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-2-B2",
+     "type": "tf",
+     "stem": "Bananas are six yuan a kilo.",
+     "answer": "F",
+     "why": "four yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-2-B3",
+     "type": "tf",
+     "stem": "Amy gives twenty yuan.",
+     "answer": "T",
+     "why": "twenty yuan.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b4-2-C1",
+     "type": "fill",
+     "stem": "Amy would like some ____.",
+     "answers": [
+      [
+       "apples"
+      ]
+     ],
+     "why": "some apples.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-2-C2",
+     "type": "fill",
+     "stem": "Bananas are four ____ a kilo.",
+     "answers": [
+      [
+       "yuan"
+      ]
+     ],
+     "why": "four yuan.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b4-2-C3",
+     "type": "fill",
+     "stem": "The shop keeper gives her ____.",
+     "answers": [
+      [
+       "change"
+      ]
+     ],
+     "why": "your change.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

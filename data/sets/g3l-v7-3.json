@@ -1,0 +1,112 @@
+{
+ "id": "g3l-v7-3",
+ "kind": "listening",
+ "title": "After You!",
+ "subtitle": "对话",
+ "unit": "E3U7",
+ "speakers": {
+  "Mum": "c1",
+  "Ben": "c2"
+ },
+ "transcript": [
+  {
+   "s": "Mum",
+   "t": "Here are your books, Ben."
+  },
+  {
+   "s": "Ben",
+   "t": "Thank you, Mum."
+  },
+  {
+   "s": "Mum",
+   "t": "You're welcome. Let me help you."
+  },
+  {
+   "s": "Ben",
+   "t": "Thank you! After you, Mum."
+  },
+  {
+   "s": "Mum",
+   "t": "Thank you. You're a good boy."
+  }
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、听材料，选择正确答案",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3l-v7-3-A1",
+     "type": "choice",
+     "stem": "Who has the books?",
+     "options": [
+      "His mum.",
+      "His dad.",
+      "His sister."
+     ],
+     "answer": "A",
+     "why": "Here are your books, Ben.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-3-A2",
+     "type": "choice",
+     "stem": "What does Ben say to his mum?",
+     "options": [
+      "Let me help.",
+      "After you.",
+      "You're welcome."
+     ],
+     "answer": "B",
+     "why": "After you, Mum.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-3-A3",
+     "type": "choice",
+     "stem": "What does Mum say?",
+     "options": [
+      "You're welcome.",
+      "Let me help.",
+      "You're a good boy."
+     ],
+     "answer": "C",
+     "why": "You're a good boy.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、听材料，填写所缺的词或数字",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3l-v7-3-B1",
+     "type": "fill",
+     "stem": "Mum says, \"Let me ____ you.\"",
+     "answers": [
+      [
+       "help"
+      ]
+     ],
+     "why": "Let me help you.",
+     "pts": 1
+    },
+    {
+     "id": "g3l-v7-3-B2",
+     "type": "fill",
+     "stem": "Ben says, \"____ you, Mum.\"",
+     "answers": [
+      [
+       "after"
+      ]
+     ],
+     "why": "After you, Mum.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

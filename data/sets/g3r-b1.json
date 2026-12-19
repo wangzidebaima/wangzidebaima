@@ -1,0 +1,151 @@
+{
+ "id": "g3r-b1",
+ "kind": "reading",
+ "title": "Our Class Party",
+ "subtitle": "考点：班级聚会 / 才艺 / 礼貌用语",
+ "unit": "E3RB",
+ "passage": [
+  "Last Friday, our class had a party. Miss Li said, \"Everyone can show us something.\" Amy sang a song. Ben danced, and Lily played the piano. Tom was shy. He said, \"I can't sing or dance.\"",
+  "Then Tom told a funny story about a dog in a red cap. Everybody laughed. At the end, Miss Li said, \"Thank you, children. You were great!\" We all felt happy and proud."
+ ],
+ "vocab": "party 聚会 · show 展示 · shy 害羞的 · funny 好笑的 · laugh 笑 · proud 自豪的 · great 很棒",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g3r-b1-A1",
+     "type": "choice",
+     "stem": "When was the class party?",
+     "options": [
+      "Last Friday.",
+      "Last Monday.",
+      "Last Sunday."
+     ],
+     "answer": "A",
+     "why": "Last Friday, our class had a party.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-b1-A2",
+     "type": "choice",
+     "stem": "What did Lily do?",
+     "options": [
+      "She sang a song.",
+      "She played the piano.",
+      "She told a story."
+     ],
+     "answer": "B",
+     "why": "Lily played the piano.",
+     "pts": 2
+    },
+    {
+     "id": "g3r-b1-A3",
+     "type": "choice",
+     "stem": "How did everyone feel at the end?",
+     "options": [
+      "Sad and tired.",
+      "Angry and shy.",
+      "Happy and proud."
+     ],
+     "answer": "C",
+     "why": "We all felt happy and proud.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g3r-b1-B1",
+     "type": "tf",
+     "stem": "Amy sang a song.",
+     "answer": "T",
+     "why": "Amy sang a song.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-b1-B2",
+     "type": "tf",
+     "stem": "Ben played the piano.",
+     "answer": "F",
+     "why": "Ben danced; Lily played the piano.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-b1-B3",
+     "type": "tf",
+     "stem": "Tom told a story about a cat.",
+     "answer": "F",
+     "why": "a story about a dog in a red cap",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g3r-b1-C1",
+     "type": "fill",
+     "stem": "Tom was ____.",
+     "answers": [
+      [
+       "shy"
+      ]
+     ],
+     "why": "Tom was shy.",
+     "pts": 1
+    },
+    {
+     "id": "g3r-b1-C2",
+     "type": "fill",
+     "stem": "Tom told a ____ story.",
+     "answers": [
+      [
+       "funny"
+      ]
+     ],
+     "why": "a funny story",
+     "pts": 1
+    },
+    {
+     "id": "g3r-b1-C3",
+     "type": "fill",
+     "stem": "Everybody ____.",
+     "answers": [
+      [
+       "laughed"
+      ]
+     ],
+     "why": "Everybody laughed.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g3r-b1-D1",
+     "type": "self",
+     "stem": "What can you do at a party? （用英语写 1 句）",
+     "ref": "I can sing a song.",
+     "points": [
+      "句子通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

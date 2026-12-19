@@ -1,0 +1,77 @@
+{
+ "id": "g1c-r5",
+ "kind": "reading",
+ "title": "秋天的树叶",
+ "subtitle": "阅读·小故事",
+ "unit": "R1",
+ "mk": "cnread",
+ "passage": [
+  "秋天到了，树叶黄了。",
+  "一阵风吹来，树叶飘呀飘。",
+  "小蚂蚁坐在树叶上，说：“这是我的小船！”",
+  "小鱼游过来，也想坐一坐。"
+ ],
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-r5-A1",
+     "type": "choice",
+     "stem": "秋天树叶是什么颜色的？",
+     "options": [
+      "绿色",
+      "黄色",
+      "红色"
+     ],
+     "answer": "B",
+     "why": "第一句：树叶黄了。",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r5-A2",
+     "type": "choice",
+     "stem": "小蚂蚁把树叶当成了什么？",
+     "options": [
+      "小伞",
+      "小床",
+      "小船"
+     ],
+     "answer": "C",
+     "why": "小蚂蚁说：“这是我的小船！”",
+     "pts": 2
+    },
+    {
+     "id": "g1c-r5-A3",
+     "type": "choice",
+     "stem": "谁游过来了？",
+     "options": [
+      "小鱼",
+      "小鸟",
+      "小猫"
+     ],
+     "answer": "A",
+     "why": "第四句：小鱼游过来。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g1c-r5-B1",
+     "type": "tf",
+     "stem": "春天到了，树叶黄了。",
+     "answer": "F",
+     "why": "文中写的是秋天到了。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

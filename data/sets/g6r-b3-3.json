@@ -1,0 +1,151 @@
+{
+ "id": "g6r-b3-3",
+ "kind": "reading",
+ "title": "A Day Without Electricity",
+ "subtitle": "考点：事件叙述 / 感受变化 / 反思",
+ "unit": "E6B3",
+ "passage": [
+  "Last Saturday, there was no electricity in our town for six hours because of a storm. At first, I was upset because I couldn’t watch TV or play computer games. My little brother was afraid of the dark and held my hand.",
+  "Then Dad lit some candles and told us funny stories. Mum made a simple dinner on the gas stove. We ate together by candlelight and talked for a long time. It was the most relaxing evening of the month. I realised that we use too much electricity every day."
+ ],
+ "vocab": "electricity 电 · storm 暴风雨 · upset 沮丧的 · candle 蜡烛 · relaxing 放松的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g6r-b3-3-A1",
+     "type": "choice",
+     "stem": "How long was there no electricity?",
+     "options": [
+      "Six hours.",
+      "Two hours.",
+      "One whole day.",
+      "Twelve hours."
+     ],
+     "answer": "A",
+     "why": "no electricity in our town for six hours.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-3-A2",
+     "type": "choice",
+     "stem": "Why was there no electricity?",
+     "options": [
+      "Because of a storm.",
+      "Because of a fire.",
+      "Because of a test.",
+      "Because of an accident."
+     ],
+     "answer": "A",
+     "why": "because of a storm.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-3-A3",
+     "type": "choice",
+     "stem": "What did Dad do?",
+     "options": [
+      "He told funny stories.",
+      "He played the piano.",
+      "He fixed the wires.",
+      "He cooked the dinner."
+     ],
+     "answer": "A",
+     "why": "told us funny stories.",
+     "pts": 2
+    },
+    {
+     "id": "g6r-b3-3-A4",
+     "type": "choice",
+     "stem": "How was the evening?",
+     "options": [
+      "The most relaxing one.",
+      "The saddest of all.",
+      "The busiest of all.",
+      "The coldest of all."
+     ],
+     "answer": "A",
+     "why": "the most relaxing evening of the month.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g6r-b3-3-B1",
+     "type": "tf",
+     "stem": "The writer’s brother was afraid of the dark.",
+     "answer": "T",
+     "why": "afraid of the dark.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-3-B2",
+     "type": "tf",
+     "stem": "Mum cooked dinner in a microwave.",
+     "answer": "F",
+     "why": "on the gas stove.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-3-B3",
+     "type": "tf",
+     "stem": "The writer thinks we use too much electricity.",
+     "answer": "T",
+     "why": "we use too much electricity every day.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g6r-b3-3-C1",
+     "type": "fill",
+     "stem": "I couldn’t watch ____ or play computer games.",
+     "answers": [
+      [
+       "TV"
+      ]
+     ],
+     "why": "watch TV.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-3-C2",
+     "type": "fill",
+     "stem": "Dad lit some ____.",
+     "answers": [
+      [
+       "candles"
+      ]
+     ],
+     "why": "lit some candles.",
+     "pts": 1
+    },
+    {
+     "id": "g6r-b3-3-C3",
+     "type": "fill",
+     "stem": "We ate together by ____.",
+     "answers": [
+      [
+       "candlelight"
+      ]
+     ],
+     "why": "by candlelight.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "g1c-Q2-pin-b",
+ "kind": "cn",
+ "title": "看拼音选字（二）",
+ "subtitle": "看拼音，选出对应的字",
+ "unit": "Q2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q2-pin-b-A1",
+     "type": "choice",
+     "stem": "看拼音「tú」，是哪个字？",
+     "options": [
+      "幸",
+      "涂",
+      "填",
+      "太"
+     ],
+     "answer": "B",
+     "why": "tú 就是“涂”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A2",
+     "type": "choice",
+     "stem": "看拼音「rèn」，是哪个字？",
+     "options": [
+      "怀",
+      "产",
+      "幸",
+      "认"
+     ],
+     "answer": "D",
+     "why": "rèn 就是“认”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A3",
+     "type": "choice",
+     "stem": "看拼音「xuǎn」，是哪个字？",
+     "options": [
+      "想",
+      "选",
+      "士",
+      "走"
+     ],
+     "answer": "B",
+     "why": "xuǎn 就是“选”（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A4",
+     "type": "choice",
+     "stem": "看拼音「guǎng」，是哪个字？",
+     "options": [
+      "念",
+      "广",
+      "福",
+      "亲"
+     ],
+     "answer": "B",
+     "why": "guǎng 就是“广”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A5",
+     "type": "choice",
+     "stem": "看拼音「zhàn」，是哪个字？",
+     "options": [
+      "走",
+      "场",
+      "战",
+      "怀"
+     ],
+     "answer": "C",
+     "why": "zhàn 就是“战”（吃水不忘挖井人）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A6",
+     "type": "choice",
+     "stem": "看拼音「dǎng」，是哪个字？",
+     "options": [
+      "党",
+      "场",
+      "广",
+      "怀"
+     ],
+     "answer": "A",
+     "why": "dǎng 就是“党”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A7",
+     "type": "choice",
+     "stem": "看拼音「jié」，是哪个字？",
+     "options": [
+      "场",
+      "广",
+      "洁",
+      "住"
+     ],
+     "answer": "C",
+     "why": "jié 就是“洁”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A8",
+     "type": "choice",
+     "stem": "看拼音「ān」，是哪个字？",
+     "options": [
+      "念",
+      "共",
+      "席",
+      "安"
+     ],
+     "answer": "D",
+     "why": "ān 就是“安”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A9",
+     "type": "choice",
+     "stem": "看拼音「fú」，是哪个字？",
+     "options": [
+      "圈",
+      "想",
+      "福",
+      "党"
+     ],
+     "answer": "C",
+     "why": "fú 就是“福”（热爱中国共产党）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    },
+    {
+     "id": "g1c-Q2-pin-b-A10",
+     "type": "choice",
+     "stem": "看拼音「kuān」，是哪个字？",
+     "options": [
+      "城",
+      "抱",
+      "场",
+      "宽"
+     ],
+     "answer": "D",
+     "why": "kuān 就是“宽”（我多想去看看）。",
+     "pts": 2,
+     "sayText": "看一看拼音，选出对应的字。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

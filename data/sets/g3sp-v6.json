@@ -1,0 +1,82 @@
+{
+ "id": "g3sp-v6",
+ "kind": "speaking",
+ "unit": "E3U12",
+ "title": "口语练习",
+ "subtitle": "每天 10 分钟 · 共 5 天",
+ "steps": [
+  "点 🔊 听一遍，听清语调",
+  "一句一句跟着读，声音要大，不怕错",
+  "读完点「今天完成了」打卡"
+ ],
+ "sentences": [
+  {
+   "en": "How many books do we have?",
+   "zh": "我们有多少本书？"
+  },
+  {
+   "en": "We have fifteen books.",
+   "zh": "我们有十五本书。"
+  },
+  {
+   "en": "How many boxes do we need?",
+   "zh": "我们需要多少个箱子？"
+  },
+  {
+   "en": "We need three boxes.",
+   "zh": "我们需要三个箱子。"
+  },
+  {
+   "en": "How much is this bag?",
+   "zh": "这个包多少钱？"
+  },
+  {
+   "en": "It's twenty yuan.",
+   "zh": "二十元。"
+  },
+  {
+   "en": "I have twelve yuan in my piggy bank.",
+   "zh": "我的储钱罐里有十二元。"
+  },
+  {
+   "en": "I can pay for the book.",
+   "zh": "我可以付这本书的钱。"
+  },
+  {
+   "en": "Let me count: eleven, twelve, thirteen.",
+   "zh": "让我数一数：十一、十二、十三。"
+  }
+ ],
+ "plan": [
+  {
+   "day": 1,
+   "title": "跟读第 1–3 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 2,
+   "title": "跟读第 4–6 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 3,
+   "title": "跟读第 7–9 句",
+   "task": "先听一遍，再跟读 3 遍",
+   "minutes": 10
+  },
+  {
+   "day": 4,
+   "title": "不看书，说给家长听",
+   "task": "挑 5 句最喜欢的，尽量不看书说出来",
+   "minutes": 10
+  },
+  {
+   "day": 5,
+   "title": "自己说 3 句话",
+   "task": "用 'How many … do we have? How much is this …?' 说 3 句话问数量和价钱",
+   "minutes": 10
+  }
+ ]
+}

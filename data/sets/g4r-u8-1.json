@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u8-1",
+ "kind": "reading",
+ "title": "Rules at Home",
+ "subtitle": "考点：家规 / have to / 先后顺序",
+ "unit": "E4U8",
+ "passage": [
+  "There are lots of rules at Jack’s home. He has to tidy his room every day. He has to clean the dishes after dinner. He can’t watch TV before he does his homework.",
+  "Jack’s mother says, “Rules help you be a good boy.” Jack thinks she is right. Now he does his homework first, then he watches TV."
+ ],
+ "vocab": "tidy 整理 · dish 碗碟 · homework 作业 · before 在……之前 · right 正确的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u8-1-A1",
+     "type": "choice",
+     "stem": "What does Jack have to do every day?",
+     "options": [
+      "Tidy his room.",
+      "Cook dinner.",
+      "Wash the car.",
+      "Feed the dog."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“tidy his room every day.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-1-A2",
+     "type": "choice",
+     "stem": "When does Jack clean the dishes?",
+     "options": [
+      "After dinner.",
+      "Before dinner.",
+      "After breakfast.",
+      "Before school."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“after dinner.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-1-A3",
+     "type": "choice",
+     "stem": "What can’t Jack do before homework?",
+     "options": [
+      "Watch TV.",
+      "Eat dinner.",
+      "Play outside.",
+      "Read books."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“can’t watch TV before.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u8-1-A4",
+     "type": "choice",
+     "stem": "What does his mother say?",
+     "options": [
+      "Rules help you be a good boy.",
+      "Rules make you tired.",
+      "Rules are not important.",
+      "Rules are for adults."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“Rules help you.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u8-1-B1",
+     "type": "tf",
+     "stem": "Jack has no rules at home.",
+     "answer": "F",
+     "why": "短文中写道“lots of rules.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-1-B2",
+     "type": "tf",
+     "stem": "Jack does his homework first now.",
+     "answer": "T",
+     "why": "短文中写道“does his homework first.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-1-B3",
+     "type": "tf",
+     "stem": "Jack thinks his mother is wrong.",
+     "answer": "F",
+     "why": "短文中写道“thinks she is right.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u8-1-C1",
+     "type": "fill",
+     "stem": "Jack has to ____ his room every day.",
+     "answers": [
+      [
+       "tidy"
+      ]
+     ],
+     "why": "原文是“tidy his room.”，所以空里填 tidy。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-1-C2",
+     "type": "fill",
+     "stem": "He has to clean the ____ after dinner.",
+     "answers": [
+      [
+       "dishes"
+      ]
+     ],
+     "why": "原文是“clean the dishes.”，所以空里填 dishes。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u8-1-C3",
+     "type": "fill",
+     "stem": "He does his homework first, then he ____ TV.",
+     "answers": [
+      [
+       "watches"
+      ]
+     ],
+     "why": "原文是“then he watches TV.”，所以空里填 watches。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,177 @@
+{
+ "id": "g2c-py-K2b",
+ "title": "看字选拼音（二）",
+ "subtitle": "认识的字，选出正确的拼音",
+ "kind": "cn",
+ "unit": "K2",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g2c-py-K2b-A1",
+     "type": "choice",
+     "stem": "“顺”怎么读？",
+     "options": [
+      "shěn",
+      "sī",
+      "shùn",
+      "shù"
+     ],
+     "answer": "C",
+     "why": "“顺”读 shùn（雷锋叔叔，你在哪里）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A2",
+     "type": "choice",
+     "stem": "“随”怎么读？",
+     "options": [
+      "shí",
+      "suí",
+      "shì",
+      "sāng"
+     ],
+     "answer": "B",
+     "why": "“随”读 suí（我不是最弱小的）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A3",
+     "type": "choice",
+     "stem": "“拥”怎么读？",
+     "options": [
+      "sāng",
+      "yōng",
+      "péng",
+      "yǎng"
+     ],
+     "answer": "B",
+     "why": "“拥”读 yōng（我不是最弱小的）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A4",
+     "type": "choice",
+     "stem": "“瓣”怎么读？",
+     "options": [
+      "bài",
+      "bàn",
+      "pàn",
+      "bāng"
+     ],
+     "answer": "B",
+     "why": "“瓣”读 bàn（雷锋叔叔，你在哪里）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A5",
+     "type": "choice",
+     "stem": "“尝”怎么读？",
+     "options": [
+      "lóng",
+      "téng",
+      "chuǎng",
+      "cháng"
+     ],
+     "answer": "D",
+     "why": "“尝”读 cháng（千人糕）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A6",
+     "type": "choice",
+     "stem": "“确”怎么读？",
+     "options": [
+      "què",
+      "qí",
+      "qǐ",
+      "qián"
+     ],
+     "answer": "A",
+     "why": "“确”读 què（千人糕）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A7",
+     "type": "choice",
+     "stem": "“判”怎么读？",
+     "options": [
+      "cuàn",
+      "shàn",
+      "pái",
+      "pàn"
+     ],
+     "answer": "D",
+     "why": "“判”读 pàn（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A8",
+     "type": "choice",
+     "stem": "“建”怎么读？",
+     "options": [
+      "jìng",
+      "huàn",
+      "jiàn",
+      "làn"
+     ],
+     "answer": "C",
+     "why": "“建”读 jiàn（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A9",
+     "type": "choice",
+     "stem": "“程”怎么读？",
+     "options": [
+      "bǐng",
+      "yíng",
+      "chéng",
+      "xiǎng"
+     ],
+     "answer": "C",
+     "why": "“程”读 chéng（语文园地二）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    },
+    {
+     "id": "g2c-py-K2b-A10",
+     "type": "choice",
+     "stem": "“亚”怎么读？",
+     "options": [
+      "yà",
+      "yá",
+      "yáo",
+      "yuè"
+     ],
+     "answer": "A",
+     "why": "“亚”读 yà（我不是最弱小的）。",
+     "pts": 2,
+     "sayText": "看一看这个字，选出正确的拼音。",
+     "noOptSay": true
+    }
+   ]
+  }
+ ]
+}

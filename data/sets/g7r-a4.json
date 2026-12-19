@@ -1,0 +1,193 @@
+{
+ "id": "g7r-a4",
+ "kind": "reading",
+ "title": "Mr Li, the Bus Driver",
+ "subtitle": "考点：人物描写 / 推断含义 / 描写品质",
+ "unit": "RA",
+ "passage": [
+  "Mr Li drives the No. 12 bus in our town. He starts work at five o’clock every morning and finishes at two in the afternoon. Many people know him because he always says “Good morning!” to everyone on the bus.",
+  "Mr Li is more than a driver. When Grandma Wang gets on with heavy bags, he helps her carry them. When a child forgets his bus card, Mr Li says, “It’s OK. Pay me next time.” He also keeps a small box on the bus. It has umbrellas, gloves and pens, so people can use them when they need them.",
+  "Last Friday, it rained heavily. A girl named Amy got on the bus with no umbrella. Mr Li gave her one from the box. “Bring it back when you can,” he said. The next day, Amy came back with the umbrella and a small card. It said, “Thank you, Mr Li. You make our town warm.”",
+  "Mr Li laughs, “I just drive a bus. But I love my job, and I love the people on it.”"
+ ],
+ "vocab": "drive 驾驶 · carry 搬运 · heavily 大量地 · glove 手套 · laugh 笑 · warm 温暖的",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g7r-a4-A1",
+     "type": "choice",
+     "stem": "When does Mr Li finish work?",
+     "options": [
+      "At five in the morning.",
+      "At two in the afternoon.",
+      "At two in the morning.",
+      "At five in the afternoon."
+     ],
+     "answer": "B",
+     "why": "原文：He starts work at five o’clock every morning and finishes at two in the afternoon.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a4-A2",
+     "type": "choice",
+     "stem": "Why do many people know Mr Li?",
+     "options": [
+      "He drives the fastest bus in town.",
+      "He sells umbrellas and gloves.",
+      "He is the headmaster of a school.",
+      "He always says “Good morning!” to everyone."
+     ],
+     "answer": "D",
+     "why": "原文：Many people know him because he always says “Good morning!” to everyone on the bus.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a4-A3",
+     "type": "choice",
+     "stem": "What is in Mr Li’s small box?",
+     "options": [
+      "Umbrellas, gloves and pens.",
+      "Bus cards and money.",
+      "Bags and books.",
+      "Cakes and water."
+     ],
+     "answer": "A",
+     "why": "原文：It has umbrellas, gloves and pens.",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a4-A4",
+     "type": "choice",
+     "stem": "What does Amy mean by “You make our town warm”?",
+     "options": [
+      "The weather in the town is hot.",
+      "The bus has a heater inside.",
+      "Mr Li’s kindness makes people feel cared for.",
+      "Mr Li gives people warm drinks."
+     ],
+     "answer": "C",
+     "why": "这里 warm 是比喻：Mr Li 的善意让大家感到温暖。",
+     "pts": 2
+    },
+    {
+     "id": "g7r-a4-A5",
+     "type": "choice",
+     "stem": "Which word describes Mr Li best?",
+     "options": [
+      "Kind and caring",
+      "Shy and quiet",
+      "Strict and serious",
+      "Lazy and careless"
+     ],
+     "answer": "A",
+     "why": "他帮老人搬包、借伞、不收乘车卡忘带的钱，都说明他善良关心别人。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g7r-a4-B1",
+     "type": "tf",
+     "stem": "Mr Li starts work at five o’clock in the afternoon.",
+     "answer": "F",
+     "why": "原文：starts work at five o’clock every morning.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a4-B2",
+     "type": "tf",
+     "stem": "Mr Li helps Grandma Wang carry her heavy bags.",
+     "answer": "T",
+     "why": "原文：he helps her carry them.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a4-B3",
+     "type": "tf",
+     "stem": "Amy never brings the umbrella back.",
+     "answer": "F",
+     "why": "原文：The next day, Amy came back with the umbrella.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、选词填空（每词限用一次）",
+   "type": "fill",
+   "bank": [
+    "heavily",
+    "bags",
+    "job",
+    "card",
+    "umbrella"
+   ],
+   "bankMode": "select",
+   "questions": [
+    {
+     "id": "g7r-a4-C1",
+     "type": "fill",
+     "stem": "It rained ____ last Friday.",
+     "answers": [
+      [
+       "heavily"
+      ]
+     ],
+     "why": "原文：it rained heavily.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a4-C2",
+     "type": "fill",
+     "stem": "Mr Li helps Grandma Wang carry her heavy ____.",
+     "answers": [
+      [
+       "bags"
+      ]
+     ],
+     "why": "原文：Grandma Wang gets on with heavy bags.",
+     "pts": 1
+    },
+    {
+     "id": "g7r-a4-C3",
+     "type": "fill",
+     "stem": "Mr Li loves his ____.",
+     "answers": [
+      [
+       "job"
+      ]
+     ],
+     "why": "原文：I love my job.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "D",
+   "title": "四、说一说（对照参考答案自评）",
+   "type": "self",
+   "questions": [
+    {
+     "id": "g7r-a4-D1",
+     "type": "self",
+     "stem": "Who is a kind person you know? What does he or she do? （用英语写 1~2 句）",
+     "ref": "My neighbour is very kind. She often helps old people carry their bags.",
+     "points": [
+      "说出一个人",
+      "写出他/她做的事，句子基本通顺"
+     ],
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

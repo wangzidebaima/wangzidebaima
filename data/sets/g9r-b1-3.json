@@ -1,0 +1,152 @@
+{
+ "id": "g9r-b1-3",
+ "kind": "reading",
+ "title": "A Day Without the Internet",
+ "subtitle": "考点：生活体验 / 事件顺序 / 感悟",
+ "unit": "E9B1",
+ "passage": [
+  "Last Saturday, a power cut left my whole street without the Internet for a day. At first, I felt lost. I could not text my friends, watch videos or check the weather.",
+  "So I took out an old paper map and went for a walk. I discovered a small bookshop I had never noticed, although it was only two streets from my home. I also played cards with my grandpa, who told me funny stories about his youth.",
+  "By the evening, I felt strangely relaxed. I did not need to check my phone every five minutes. The Internet is wonderful, but that day reminded me that real life is often right in front of us."
+ ],
+ "vocab": "power cut 停电 · discover 发现 · notice 注意到 · youth 青年时期 · strangely 奇怪地 · remind 提醒",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g9r-b1-3-A1",
+     "type": "choice",
+     "stem": "What caused the problem last Saturday?",
+     "options": [
+      "A power cut on the street.",
+      "A broken phone at school.",
+      "A storm over the whole city.",
+      "A new rule from the teacher."
+     ],
+     "answer": "A",
+     "why": "a power cut.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b1-3-A2",
+     "type": "choice",
+     "stem": "What did the writer find during the walk?",
+     "options": [
+      "A small bookshop nearby.",
+      "A big shopping mall nearby.",
+      "A quiet cinema on the corner.",
+      "A new school in the park."
+     ],
+     "answer": "A",
+     "why": "a small bookshop.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b1-3-A3",
+     "type": "choice",
+     "stem": "What did the writer do with his grandpa?",
+     "options": [
+      "Played cards and listened to stories.",
+      "Watched a funny film together.",
+      "Cooked dinner for the neighbours.",
+      "Cleaned the garden after lunch."
+     ],
+     "answer": "A",
+     "why": "played cards ... told me funny stories.",
+     "pts": 2
+    },
+    {
+     "id": "g9r-b1-3-A4",
+     "type": "choice",
+     "stem": "How did he feel in the evening?",
+     "options": [
+      "Strangely relaxed.",
+      "Terribly bored and angry.",
+      "Quite worried about school.",
+      "Sad about the lost phone."
+     ],
+     "answer": "A",
+     "why": "strangely relaxed.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g9r-b1-3-B1",
+     "type": "tf",
+     "stem": "The writer used a paper map for his walk.",
+     "answer": "T",
+     "why": "took out an old paper map.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b1-3-B2",
+     "type": "tf",
+     "stem": "The bookshop was far from his home.",
+     "answer": "F",
+     "why": "only two streets from my home.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b1-3-B3",
+     "type": "tf",
+     "stem": "He checked his phone every five minutes that evening.",
+     "answer": "F",
+     "why": "did not need to check.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g9r-b1-3-C1",
+     "type": "fill",
+     "stem": "The power cut lasted for a ____.",
+     "answers": [
+      [
+       "day"
+      ]
+     ],
+     "why": "for a day.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b1-3-C2",
+     "type": "fill",
+     "stem": "He played ____ with his grandpa.",
+     "answers": [
+      [
+       "cards"
+      ]
+     ],
+     "why": "played cards.",
+     "pts": 1
+    },
+    {
+     "id": "g9r-b1-3-C3",
+     "type": "fill",
+     "stem": "Real life is often right in ____ of us.",
+     "answers": [
+      [
+       "front"
+      ]
+     ],
+     "why": "right in front of us.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,187 @@
+{
+ "id": "g1c-Q1-listen-a",
+ "kind": "cn",
+ "title": "听音选字（一）",
+ "subtitle": "听手机读一个字，选出来",
+ "unit": "Q1",
+ "mk": "cnknow",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g1c-Q1-listen-a-A1",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "胡",
+      "怕",
+      "动",
+      "苗"
+     ],
+     "answer": "B",
+     "why": "这个字是“怕”，读 pà（猜字谜）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "怕。怕。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A2",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "猜",
+      "吴",
+      "张",
+      "让"
+     ],
+     "answer": "A",
+     "why": "这个字是“猜”，读 cāi（猜字谜）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "猜。猜。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A3",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "睛",
+      "组",
+      "时",
+      "氏"
+     ],
+     "answer": "B",
+     "why": "这个字是“组”，读 zǔ（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "组。组。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A4",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "无",
+      "吴",
+      "唱",
+      "请"
+     ],
+     "answer": "D",
+     "why": "这个字是“请”，读 qǐng（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "请。请。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A5",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "弓",
+      "河",
+      "事",
+      "式"
+     ],
+     "answer": "B",
+     "why": "这个字是“河”，读 hé（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "河。河。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A6",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "古",
+      "吹",
+      "算",
+      "李"
+     ],
+     "answer": "C",
+     "why": "这个字是“算”，读 suàn（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "算。算。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A7",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "边",
+      "卡",
+      "言",
+      "识"
+     ],
+     "answer": "A",
+     "why": "这个字是“边”，读 biān（猜字谜）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "边。边。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A8",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "让",
+      "减",
+      "合",
+      "李"
+     ],
+     "answer": "B",
+     "why": "这个字是“减”，读 jiǎn（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "减。减。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A9",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "保",
+      "吃",
+      "睛",
+      "攻"
+     ],
+     "answer": "B",
+     "why": "这个字是“吃”，读 chī（小青蛙）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "吃。吃。"
+    },
+    {
+     "id": "g1c-Q1-listen-a-A10",
+     "type": "choice",
+     "stem": "听一听，说的是哪个字？",
+     "options": [
+      "合",
+      "无",
+      "边",
+      "事"
+     ],
+     "answer": "A",
+     "why": "这个字是“合”，读 hé（语文园地一）。",
+     "pts": 2,
+     "sayText": "点听一听，选出你听到的字。",
+     "noOptSay": true,
+     "sayzh": "合。合。"
+    }
+   ]
+  }
+ ]
+}

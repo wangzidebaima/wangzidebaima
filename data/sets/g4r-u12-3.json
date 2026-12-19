@@ -1,0 +1,151 @@
+{
+ "id": "g4r-u12-3",
+ "kind": "reading",
+ "title": "Don’t Waste Food",
+ "subtitle": "考点：节约粮食 / please / 祈使句",
+ "unit": "E4U12",
+ "passage": [
+  "At lunch, Tim only eats half of his rice. He puts the rest in the bin. His teacher sees this. “Tim, please don’t waste food,” she says. “Farmers work hard to grow rice.”",
+  "Tim feels sorry. The next day, he takes less rice and eats it all. Now Tim tells his friends, “Take only what you need. Don’t waste food, please.” His class has a clean plate rule now."
+ ],
+ "vocab": "waste 浪费 · bin 垃圾桶 · rest 剩余部分 · sorry 难过的 · plate 盘子",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-u12-3-A1",
+     "type": "choice",
+     "stem": "How much rice does Tim eat?",
+     "options": [
+      "Half of it.",
+      "All of it.",
+      "None of it.",
+      "A little more."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“half of his rice.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u12-3-A2",
+     "type": "choice",
+     "stem": "Where does Tim put the rest?",
+     "options": [
+      "In the bin.",
+      "In a bag.",
+      "On the desk.",
+      "In his pocket."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“in the bin.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u12-3-A3",
+     "type": "choice",
+     "stem": "What does the teacher say?",
+     "options": [
+      "Please don’t waste food.",
+      "Please sit down.",
+      "Please eat faster.",
+      "Please be quiet."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“don’t waste food.”，据此可以得出答案。",
+     "pts": 2
+    },
+    {
+     "id": "g4r-u12-3-A4",
+     "type": "choice",
+     "stem": "What does Tim do the next day?",
+     "options": [
+      "Takes less rice and eats it all.",
+      "Eats nothing.",
+      "Takes more rice.",
+      "Goes home early."
+     ],
+     "answer": "A",
+     "why": "短文中有这样一句：“takes less rice and eats it all.”，据此可以得出答案。",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-u12-3-B1",
+     "type": "tf",
+     "stem": "Tim feels sorry.",
+     "answer": "T",
+     "why": "短文中写道“Tim feels sorry.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u12-3-B2",
+     "type": "tf",
+     "stem": "Farmers work hard to grow rice.",
+     "answer": "T",
+     "why": "短文中写道“Farmers work hard.”，对照题干可知答案为T（对）。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u12-3-B3",
+     "type": "tf",
+     "stem": "Tim does not tell his friends.",
+     "answer": "F",
+     "why": "短文中写道“Tim tells his friends.”，对照题干可知答案为F（错）。",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-u12-3-C1",
+     "type": "fill",
+     "stem": "Tim puts the rest in the ____.",
+     "answers": [
+      [
+       "bin"
+      ]
+     ],
+     "why": "原文是“in the bin.”，所以空里填 bin。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u12-3-C2",
+     "type": "fill",
+     "stem": "“Please don’t ____ food,” says the teacher.",
+     "answers": [
+      [
+       "waste"
+      ]
+     ],
+     "why": "原文是“don’t waste food.”，所以空里填 waste。",
+     "pts": 1
+    },
+    {
+     "id": "g4r-u12-3-C3",
+     "type": "fill",
+     "stem": "His class has a clean ____ rule.",
+     "answers": [
+      [
+       "plate"
+      ]
+     ],
+     "why": "原文是“clean plate rule.”，所以空里填 plate。",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}

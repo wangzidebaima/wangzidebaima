@@ -1,0 +1,151 @@
+{
+ "id": "g4r-b3-3",
+ "kind": "reading",
+ "title": "Four Seasons",
+ "subtitle": "考点：季节 / 活动 / 对比",
+ "unit": "E4B3",
+ "passage": [
+  "There are four seasons in a year. Spring is warm and green. We plant trees and fly kites. Summer is hot. We swim in the pool and eat ice cream.",
+  "Autumn is cool. The leaves turn yellow, and we pick apples. Winter is cold. It snows, and we make snowmen. My favourite season is spring because I love flowers."
+ ],
+ "vocab": "season 季节 · plant 种植 · pool 游泳池 · leaves 树叶 · snowman 雪人",
+ "sections": [
+  {
+   "id": "A",
+   "title": "一、选择题",
+   "type": "choice",
+   "questions": [
+    {
+     "id": "g4r-b3-3-A1",
+     "type": "choice",
+     "stem": "How is spring?",
+     "options": [
+      "Warm and green.",
+      "Hot and dry.",
+      "Cool and windy.",
+      "Cold and white."
+     ],
+     "answer": "A",
+     "why": "warm and green.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-3-A2",
+     "type": "choice",
+     "stem": "What do we do in summer?",
+     "options": [
+      "Swim in the pool.",
+      "Make snowmen.",
+      "Pick apples.",
+      "Plant trees."
+     ],
+     "answer": "A",
+     "why": "swim in the pool.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-3-A3",
+     "type": "choice",
+     "stem": "What happens to leaves in autumn?",
+     "options": [
+      "They turn yellow.",
+      "They turn blue.",
+      "They turn white.",
+      "They fall at once."
+     ],
+     "answer": "A",
+     "why": "turn yellow.",
+     "pts": 2
+    },
+    {
+     "id": "g4r-b3-3-A4",
+     "type": "choice",
+     "stem": "Why does the writer love spring?",
+     "options": [
+      "He loves flowers.",
+      "He loves snow.",
+      "He loves swimming.",
+      "He loves apples."
+     ],
+     "answer": "A",
+     "why": "I love flowers.",
+     "pts": 2
+    }
+   ]
+  },
+  {
+   "id": "B",
+   "title": "二、判断正误（对选 T，错选 F）",
+   "type": "tf",
+   "questions": [
+    {
+     "id": "g4r-b3-3-B1",
+     "type": "tf",
+     "stem": "Winter is cold.",
+     "answer": "T",
+     "why": "Winter is cold.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-3-B2",
+     "type": "tf",
+     "stem": "We make snowmen in summer.",
+     "answer": "F",
+     "why": "in winter.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-3-B3",
+     "type": "tf",
+     "stem": "There are four seasons.",
+     "answer": "T",
+     "why": "four seasons.",
+     "pts": 1
+    }
+   ]
+  },
+  {
+   "id": "C",
+   "title": "三、填空（根据短文填一个词）",
+   "type": "fill",
+   "questions": [
+    {
+     "id": "g4r-b3-3-C1",
+     "type": "fill",
+     "stem": "We fly ____ in spring.",
+     "answers": [
+      [
+       "kites"
+      ]
+     ],
+     "why": "fly kites.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-3-C2",
+     "type": "fill",
+     "stem": "Summer is ____.",
+     "answers": [
+      [
+       "hot"
+      ]
+     ],
+     "why": "Summer is hot.",
+     "pts": 1
+    },
+    {
+     "id": "g4r-b3-3-C3",
+     "type": "fill",
+     "stem": "We pick ____ in autumn.",
+     "answers": [
+      [
+       "apples"
+      ]
+     ],
+     "why": "pick apples.",
+     "pts": 1
+    }
+   ]
+  }
+ ]
+}
